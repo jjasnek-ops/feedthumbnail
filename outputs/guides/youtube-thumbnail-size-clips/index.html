@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for Clips is a source-video question, not a second Clip upload. Separate the 3840 × 2160 video thumbnail from Clip duration, title, visibility, sharing, and live-stream rules." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-clips/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Clips: Use the Source Video Thumbnail | Feed Thumbnail</title>
+    <style>
+      .clip-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .clip-figure img { display: block; width: 100%; height: auto; }
+      .clip-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .clip-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .clip-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .clip-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .clip-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .clip-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .clip-table { width: 100%; min-width: 850px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .clip-table th, .clip-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .clip-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .clip-table td { color: #56647a; font-size: 13px; }
+      .clip-table td strong { color: var(--ink); }
+      .clip-badge { display: inline-flex; margin: 15px 0 2px; padding: 8px 11px; border-radius: 999px; background: #e7f4d4; color: #466c23; font-size: 12px; font-weight: 800; }
+      .clip-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .clip-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: clip-step; }
+      .clip-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: clip-step; }
+      .clip-steps li::before { content: counter(clip-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .clip-figure { padding: 9px; } .clip-grid { grid-template-columns: 1fr; } .clip-table th, .clip-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · CLIP SHARE CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for Clips: use the source video thumbnail</h1>
+            <p class="answer-lede"><strong>A YouTube Clip is a shareable portion of an existing video, not a second upload with its own documented thumbnail canvas.</strong> YouTube's current custom-thumbnail guidance recommends 3840 × 2160 for regular videos, 16:9, JPG or PNG, and a 640 px minimum width for videos. The Clips page describes a 5–60 second selection, a Clip title, and sharing from the original video, but it does not publish a separate Clip-thumbnail size or upload field.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/10332730?hl=en" rel="noopener">Learn about managing Clips</a> and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, reviewed 2026-11-29.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">What is the YouTube thumbnail size for a Clip?</h2>
+            <div class="clip-grid">
+              <div><strong>Source video</strong><span>Uploaded image: YouTube recommends 3840 × 2160 px for regular videos, 16:9, JPG or PNG, and a 640 px minimum width for videos.</span></div>
+              <div><strong>Clip object</strong><span>A Clip is a 5–60 second portion of the original video, played from the original watch page and shared by link, embed, email, or a social network.</span></div>
+              <div><strong>Clip input</strong><span>You choose a title and a time range. The reviewed Clip workflow does not add a separate image upload or Clip-thumbnail size.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's Clips Help page describes Clips as public portions of an existing video or live stream. On the computer workflow, the creator selects More, chooses Clip, adds a title of up to 140 characters, selects a portion between 5 and 60 seconds, and chooses Share clip. The documented controls are the source video, title, time range, and share destination.</p>
+            <p data-original-evidence="yes">The same workflow does not show a separate custom-thumbnail upload step. That absence is a scope boundary rather than a claim that every receiving platform will display the same preview image. The first-party page gives no Clip-specific pixel dimension, aspect ratio, format, or byte limit. It does give the regular video-thumbnail rules for the source video on the separate thumbnail page.</p>
+            <p data-original-evidence="yes">Therefore, the practical answer to “what is the YouTube thumbnail size for Clips?” is to validate the original video's thumbnail as the documented image source, then validate the Clip's duration, title, visibility, URL, and receiving surface. Do not export a second image at a guessed Clip size and call that an official requirement.</p>
+            <span class="clip-badge">Source video = thumbnail file · Clip = time range and share object</span>
+          </section>
+
+          <section class="guide-section" aria-labelledby="rules-title" id="clip-rules">
+            <div class="section-kicker">WHAT THE CLIPS PAGE DOCUMENTS</div>
+            <h2 id="rules-title">Clips have time, title, and access rules</h2>
+            <p data-original-evidence="yes">The computer instructions say that Clips are between 5 and 60 seconds long and are played on a loop from the original video's watch page. The creator adds a Clip title with a maximum of 140 characters, selects the section with a slider, and shares the result. Those are Clip-object rules; they are not image-file rules.</p>
+            <p data-original-evidence="yes">YouTube says Clips are public and can be watched and shared by people who have access to the Clip and can also watch the original video. It also says Clips can appear on select search, discovery, and analytics surfaces. A Clip's reach and visibility are therefore connected to the original video's access state and to the surface where the link is opened.</p>
+            <p data-original-evidence="yes">The page says that Clips from a particular video are removed when the original video is deleted or set to private. It separately notes that Clips made from unlisted videos remain available. These visibility and lifecycle rules are relevant when a creator sees an old Clip stop working; they are not evidence that a new thumbnail dimension is needed.</p>
+            <p data-original-evidence="yes">The Help page also provides a creator control to prevent viewers from clipping content: YouTube Studio, Settings, Channel, Advanced Settings, Clips, then uncheck Allow viewers to clip my content and Save. That is an account setting, not a thumbnail upload route. A missing Clip button can be a feature, account, video, or rollout question rather than a source-image failure.</p>
+            <div class="clip-callout">A Clip link can be visually disappointing on a social site even when the source video thumbnail is valid. Diagnose the receiving surface's link preview separately from YouTube's documented Clip controls.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="diagram-title" id="diagram">
+            <div class="section-kicker">THE TWO-LAYER MODEL</div>
+            <h2 id="diagram-title">Why a Clip is not a second thumbnail asset</h2>
+            <p data-original-evidence="yes">The main video thumbnail is an uploaded image shown before a viewer chooses the video. A Clip is a bounded playback segment from that video. The Clip workflow points back to the original watch page and asks for a title and time selection; it does not ask the creator to upload a new still image. That is why the source video and Clip should be logged as two different objects.</p>
+            <p data-original-evidence="yes">This does not guarantee that every browser, social network, message app, or Reddit page will render the same card. A receiving service may fetch metadata, cache an image, suppress a preview, or show only a link. YouTube's Clips page documents sharing destinations, but it does not publish an external-card thumbnail contract. Treat any claim about a social preview as a surface observation unless the destination documents its own behavior.</p>
+            <figure class="clip-figure">
+              <img src="/assets/youtube-thumbnail-size-clips.svg" alt="A diagram separating a 3840 by 2160 source video thumbnail from a 5 to 60 second Clip and its share destinations." width="1200" height="680" />
+              <figcaption>Original local diagram. The source video owns the documented custom-thumbnail upload; the Clip adds a time range and share path, not a second image canvas.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The visual's left panel is the file audit: width, height, ratio, format, bytes, crop, and the Studio save state. The right panel is the Clip audit: original video, start and end time, title, public or unlisted access, URL, and destination surface. Keeping these columns separate makes “Clip has no thumbnail” a question about rendering or metadata rather than an excuse to invent a new YouTube thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to diagnose a Clip preview or sharing problem</h2>
+            <p data-original-evidence="yes">Start with the source video. Confirm that the video's custom thumbnail follows the current recommendation: 3840 × 2160 for a regular video, 16:9, JPG or PNG, and at least 640 pixels wide. Record the file bytes and the device used to upload it because the official page describes device-dependent limits.</p>
+            <p data-original-evidence="yes">Then check the Clip object. Confirm that the selected range is between 5 and 60 seconds, the title is within 140 characters, the Clip URL is complete, and the original video is still viewable by the person testing the link. If the source is a live stream, remember that YouTube says Clips appear after the stream finishes and is uploaded as a video.</p>
+            <p data-original-evidence="yes">For a missing Clip button, record the account, device, app or browser, video visibility, live-stream DVR state, and whether the creator has disabled viewer clipping. Do not use a missing button as evidence that the video thumbnail needs a different size. The Clips page documents several feature and access conditions that sit outside the image file.</p>
+            <p>For a missing image in a social card, record the destination, URL, time of sharing, whether the destination follows redirects, and whether it has cached an earlier result. A link preview is a receiving-surface event. It is not the same as opening the Clip on YouTube, and it is not a new YouTube Studio upload slot.</p>
+            <ol class="clip-steps">
+              <li><span><strong>Audit the source image.</strong> Check dimensions, aspect ratio, format, bytes, crop, policy status, and Studio Save result.</span></li>
+              <li><span><strong>Audit the Clip.</strong> Check the original video, 5–60 second range, title length, URL, and public or unlisted access.</span></li>
+              <li><span><strong>Audit the account feature.</strong> Check whether clipping is allowed and whether the video or live stream is eligible for the documented flow.</span></li>
+              <li><span><strong>Audit the destination.</strong> Open the Clip directly, then compare the receiving service's card, cache time, redirect handling, and preview policy.</span></li>
+              <li><span><strong>State the narrow result.</strong> Label the issue source image, Clip lifecycle, access, feature availability, URL, cache, or receiving surface.</span></li>
+            </ol>
+          </section>
+
+          <section class="guide-section" aria-labelledby="live-title" id="live-streams">
+            <div class="section-kicker">LIVE STREAMS AND REMIXING</div>
+            <h2 id="live-title">What changes when the source is live?</h2>
+            <p data-original-evidence="yes">YouTube says Clips can be made from a live stream, but it adds conditions. You cannot create Clips from live streams without DVR or from live streams longer than the DVR timeframe. Clips from a live stream show up after the stream has finished and is uploaded as a video. If a live stream outlasts the DVR timeframe, Clips outside that window may not be playable until the stream ends and the original video is posted.</p>
+            <p data-original-evidence="yes">These rules explain why a creator may have a valid thumbnail but an unavailable live Clip. The source image can be checked as an image file while the Clip waits on live-stream recording, DVR, upload, or access state. Changing the thumbnail dimensions cannot bypass those lifecycle requirements.</p>
+            <p data-original-evidence="yes">The official page also says that viewers can remix a Clip when the source video is eligible for remix, and that a creator who owns the source video can convert the entire Clip into a Short. Remix eligibility is another content-level control. It does not create a separate Clip-thumbnail asset or change the regular video-thumbnail recommendation.</p>
+            <div class="clip-table-wrap">
+              <table class="clip-table">
+                <thead><tr><th>Layer</th><th>Creator or viewer supplies</th><th>What to verify</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Source thumbnail</strong></td><td>Image file for the original video.</td><td>3840 × 2160 recommendation, 16:9, format, bytes, crop, and upload result.</td><td>Do not infer Clip availability from image dimensions.</td></tr>
+                  <tr><td><strong>Clip</strong></td><td>Time range and title.</td><td>5–60 seconds, max 140-character title, URL, original-video access, and share state.</td><td>Do not invent a Clip-image upload size.</td></tr>
+                  <tr><td><strong>Live source</strong></td><td>DVR and completed upload.</td><td>DVR availability, stream length, end of stream, posted original, and access state.</td><td>Do not expect an unavailable live Clip to be fixed by resizing.</td></tr>
+                  <tr><td><strong>Receiving card</strong></td><td>Destination fetch and cache.</td><td>Destination, redirect, cache time, metadata policy, and card rendering.</td><td>Do not call a social-card mismatch a YouTube Studio failure without evidence.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="community-title" id="community">
+            <div class="section-kicker">COMMUNITY QUESTION SIGNALS</div>
+            <h2 id="community-title">Why do people ask whether Clips still show a thumbnail?</h2>
+            <p data-original-evidence="yes">The opened Reddit r/help question asks how to share a YouTube Clip so a receiving post shows a thumbnail instead of only a link. Replies describe a delay or retry behavior in an older Reddit preview workflow. This is a useful surface-reproduction prompt, not official evidence that YouTube promises a Clip-specific image size or that Reddit must render a card.</p>
+            <p data-original-evidence="yes">A separate r/youtube discussion reports that the Clip option disappeared for some viewers and links the change to a possible product transition toward Share with Timestamp. The thread is community evidence about a changing interface, not a replacement for the current YouTube Help page. It should not be used to assert that Clips are universally removed or universally available.</p>
+            <p data-original-evidence="yes">Another Reddit question asks why a video sometimes shows a low-quality frame instead of the actual thumbnail. The replies include multiple theories and no authoritative resolution. That is exactly why the source image, YouTube surface, account state, and receiving card should be recorded separately. A frame-looking card can be a fallback, cache, preview, or surface-specific behavior; it is not automatically a new size requirement.</p>
+            <div class="clip-callout">Reddit can reveal the questions worth testing: missing Clip buttons, link-only cards, and frame-looking fallbacks. It cannot establish a universal thumbnail dimension, lifecycle guarantee, or platform policy.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="local-title" id="local-tool">
+            <div class="section-kicker">THE LOCAL TOOL BOUNDARY</div>
+            <h2 id="local-title">What can Feed Thumbnail check?</h2>
+            <p data-original-evidence="yes">Feed Thumbnail's public thumbnail resizer is a browser-local image workflow. It reads PNG, JPG, or WEBP input, targets a fixed 1280 × 720 canvas, offers crop, fit, padding, or stretch treatments, and exports a JPG. It can prepare the source video's static thumbnail without sending the image to a server.</p>
+            <p data-original-evidence="yes">The public thumbnail downloader is a separate browser-side image workflow. It accepts watch, Shorts, live, embed, and bare video-ID inputs, checks direct YouTube image files, keeps files that load, and reports their natural dimensions. It can inspect source-image variants, but it cannot create a Clip, read Clip analytics, change clipping permission, or control a destination's cached card.</p>
+            <p data-original-evidence="yes">The local tools cannot sign in to YouTube Studio, choose the Clip range, add a Clip title, wait for a live stream to upload, inspect account-specific feature access, or prove that a social network has refreshed its metadata cache. Those actions belong to YouTube and the receiving surface.</p>
+            <p>Use the resizer for the image job, the downloader for direct image-dimension evidence, and YouTube or the destination service for Clip and sharing evidence. Keep the source file and the Clip URL in separate records.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmark-check">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What do LightX, Snappa, and Reddit add?</h2>
+            <p data-original-evidence="yes">The opened LightX YouTube Thumbnail Resizer is an upload-and-edit workflow centered on a practical 1280 × 720 preset. It exposes custom dimensions, pan and scale controls, and JPG or PNG export. It is useful for the source video image, but it does not document YouTube Clip duration, Clip titles, live-stream DVR, or receiving-card behavior.</p>
+            <p data-original-evidence="yes">The opened Snappa YouTube thumbnail article presents 1280 × 720 and 16:9 as common thumbnail guidance, with templates and a YouTube Studio upload discussion. It supports the static image handoff. It is not first-party evidence for a separate Clip-thumbnail file, Clip visibility, or a destination's metadata cache.</p>
+            <p data-original-evidence="yes">The three opened Reddit question signals focus on link-only sharing, missing Clip controls, and frame-looking fallbacks. They are useful reproduction prompts. They are not evidence for an official Clip dimension, a guaranteed thumbnail card, or a universal feature rollout.</p>
+            <p>No search volume, ranking position, click-through rate, traffic, conversion, Clip views, or competitor-performance number is inferred from LightX, Snappa, or Reddit. YouTube Help remains the source for the documented thumbnail and Clips rules.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and Clips</h2>
+            <div class="faq-list">
+              <details open><summary>Do YouTube Clips need a different thumbnail size?</summary><p data-original-evidence="yes">The reviewed Clips page does not publish a separate Clip-thumbnail upload size. Validate the original regular-video thumbnail with YouTube's documented guidance: 3840 × 2160 recommended, 16:9, JPG or PNG, and at least 640 pixels wide for videos.</p></details>
+              <details><summary>Can I upload a custom thumbnail for a Clip?</summary><p data-original-evidence="yes">The reviewed create-and-share flow asks for a Clip title and time range, then offers sharing choices. It does not describe a separate custom-thumbnail upload field.</p></details>
+              <details><summary>How long can a YouTube Clip be?</summary><p data-original-evidence="yes">The computer Help page says Clips are between 5 and 60 seconds and play on a loop from the original video's watch page.</p></details>
+              <details><summary>Why does a shared Clip show only a link?</summary><p>The destination may suppress, delay, or cache its link preview. Open the Clip directly on YouTube, then test the receiving surface separately. Do not infer a new YouTube thumbnail size from a link-only card.</p></details>
+              <details><summary>Does Feed Thumbnail create or test Clips?</summary><p>No. Feed Thumbnail can prepare and inspect local image files and direct thumbnail variants. It cannot sign in, create a Clip, change clipping permissions, verify live-stream DVR, or control an external link-preview cache.</p></details>
+            </div>
+          </section>
+
+          <section class="guide-section source-section" aria-labelledby="sources-title">
+            <div class="section-kicker">SOURCES &amp; SCOPE</div>
+            <h2 id="sources-title">Keep the source video and Clip object separate</h2>
+            <div class="source-notes">
+              <p><a href="https://support.google.com/youtube/answer/10332730?hl=en" rel="noopener">YouTube Help: Learn about managing Clips</a> is the source for the 5–60 second range, 140-character title limit, original-watch-page loop, sharing choices, public access, source-video lifecycle, unlisted behavior, live-stream DVR and upload conditions, remix note, creator permissions, and Clips management. Reviewed 2026-11-29.</p>
+              <p><a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">YouTube Help: Add custom thumbnails on YouTube</a> is the source for the separate regular-video recommendation of 3840 × 2160, 640 px minimum width, 16:9, JPG or PNG, device-dependent byte limits, and the Studio thumbnail route. Reviewed 2026-11-29.</p>
+              <p><a href="/youtube-thumbnail-resizer">Feed Thumbnail's local thumbnail resizer</a> is the source for the 1280 × 720 browser-local workflow, while the <a href="/youtube-thumbnail-downloader">thumbnail downloader</a> is the separate image-variant inspection workflow. Neither can inspect Clip metadata or a receiving service's cache.</p>
+              <p><a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX's YouTube thumbnail resizer</a>, <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa's YouTube thumbnail notes</a>, and the opened <a href="https://www.reddit.com/r/help/comments/nxf8wy/how_do_i_share_my_youtube_clip_so_that_it_shows_a/" rel="noopener">link-only Clip question</a>, <a href="https://www.reddit.com/r/youtube/comments/1rymgip/clipping_option_not_showing_up_any_on_any/" rel="noopener">missing Clip option discussion</a>, and <a href="https://www.reddit.com/r/youtube/comments/1g71qkq/" rel="noopener">frame-looking thumbnail discussion</a> were used as fixed comparison and question-signal sources only.</p>
+            </div>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a></p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
