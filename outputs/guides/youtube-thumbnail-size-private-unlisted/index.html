@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size does not change when a video moves between public, private, and unlisted. Separate the 3840 × 2160 image rule from visibility, search, sharing, and surface checks." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-private-unlisted/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Private vs Unlisted Videos: Same File, Different Access | Feed Thumbnail</title>
+    <style>
+      .privacy-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .privacy-figure img { display: block; width: 100%; height: auto; }
+      .privacy-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .privacy-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .privacy-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .privacy-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .privacy-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .privacy-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .privacy-table { width: 100%; min-width: 850px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .privacy-table th, .privacy-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .privacy-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .privacy-table td { color: #56647a; font-size: 13px; }
+      .privacy-table td strong { color: var(--ink); }
+      .privacy-badge { display: inline-flex; margin: 15px 0 2px; padding: 8px 11px; border-radius: 999px; background: #e7f4d4; color: #466c23; font-size: 12px; font-weight: 800; }
+      .privacy-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .privacy-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: privacy-step; }
+      .privacy-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: privacy-step; }
+      .privacy-steps li::before { content: counter(privacy-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .privacy-figure { padding: 9px; } .privacy-grid { grid-template-columns: 1fr; } .privacy-table th, .privacy-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · ACCESS STATE CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for private vs unlisted videos: same file, different access</h1>
+            <p class="answer-lede"><strong>Changing a video's visibility does not create a new documented thumbnail canvas.</strong> YouTube's current custom-thumbnail guidance recommends 3840 × 2160 for regular videos, 16:9, JPG or PNG, and a 640 px minimum width for videos. Its privacy page separately explains where Public, Private, and Unlisted videos can appear and who can watch them. Treat the image file and the access state as two different checks.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/157177?hl=en" rel="noopener">Change video privacy settings</a>, <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, and <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, reviewed 2026-11-30.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Does YouTube thumbnail size change for private or unlisted videos?</h2>
+            <div class="privacy-grid">
+              <div><strong>Image rule</strong><span>For regular videos, YouTube recommends 3840 × 2160 px, 16:9, JPG or PNG, and a 640 px minimum width for videos.</span></div>
+              <div><strong>Public video</strong><span>Anyone can watch it; it can appear on the channel, in search, and in related or recommended lists.</span></div>
+              <div><strong>Private or unlisted</strong><span>Access changes who can watch and where the video appears. The reviewed privacy page does not introduce a different thumbnail pixel size.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's custom-thumbnail page gives one regular-video image recommendation: 3840 × 2160, JPG or PNG, 16:9, with a minimum width of 640 pixels for videos. The page describes the thumbnail as the preview image used in the embedded player and gives device-dependent byte limits. It does not say that moving a video to Private or Unlisted changes those image dimensions.</p>
+            <p data-original-evidence="yes">The privacy page describes visibility as a control for where the video can appear and who can watch it. Public videos can be seen by anyone and can appear in search and related lists. Private videos are limited to the creator and selected people, while Unlisted videos can be watched and shared by anyone with the link. These are access and distribution rules, not an alternate export preset.</p>
+            <p data-original-evidence="yes">So the practical answer to “what is the YouTube thumbnail size for an unlisted video?” is to use the same documented regular-video image guidance, then test the link with the intended access state. If a thumbnail is absent from search, that may be expected because an Unlisted video generally does not show in search; it is not evidence that the source file needs a new size.</p>
+            <span class="privacy-badge">Same image checks · Different visibility checks</span>
+          </section>
+
+          <section class="guide-section" aria-labelledby="privacy-title" id="privacy-rules">
+            <div class="section-kicker">WHAT VISIBILITY CHANGES</div>
+            <h2 id="privacy-title">Public, Private, and Unlisted are surface rules</h2>
+            <p data-original-evidence="yes">The reviewed privacy instructions tell creators to open YouTube Studio, select Content, open the Visibility control, choose Public, Private, or Unlisted, and Save. The control is attached to the video, while the Edit video settings page lists Thumbnail as a separate video setting. This separation is the first diagnostic checkpoint.</p>
+            <p data-original-evidence="yes">Public videos are posted on the channel and can show in search results and related video lists. A public video can therefore be tested through a channel page, search, recommendations, a watch page, and a direct link. Different surfaces may still update at different times, but the visibility setting permits those surfaces to include the video.</p>
+            <p data-original-evidence="yes">Private videos and playlists can only be seen by the creator and people the creator chooses. The privacy page says private videos do not appear on the channel's Videos tab or in YouTube search results. If a creator checks search and finds nothing, that is consistent with the access state. It is not a thumbnail-size rejection.</p>
+            <p data-original-evidence="yes">Unlisted videos and playlists can be seen and shared by anyone with the link. The page says Unlisted videos do not appear on the channel's Videos tab or in search unless someone adds the video to a public playlist. That exception matters when comparing a direct link with a search result: the link can work while search remains empty.</p>
+            <div class="privacy-callout">Do not use “I cannot find the video in search” as a proxy for “the thumbnail is invalid.” First record Public, Private, or Unlisted, then test a surface that the privacy page says can include the video.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="diagram-title" id="diagram">
+            <div class="section-kicker">THE TWO-LAYER MODEL</div>
+            <h2 id="diagram-title">Why one thumbnail file can look missing</h2>
+            <p data-original-evidence="yes">A thumbnail is an image source attached to a video. Visibility is a rule for access and distribution. When a video changes from Unlisted to Public, the source image does not become a different pixel file merely because more surfaces can now discover the video. Conversely, changing the image file does not make a Private video searchable.</p>
+            <p data-original-evidence="yes">This is a useful distinction when a creator is preparing a video privately, sending an Unlisted review link, or publishing a final Public upload. The file audit can be completed before publishing. The surface audit must be repeated after the visibility change because search, channel placement, related videos, and direct-link access have different conditions.</p>
+            <figure class="privacy-figure">
+              <img src="/assets/youtube-thumbnail-size-private-unlisted.svg" alt="A diagram showing one 3840 by 2160 thumbnail file connected to Public, Unlisted, and Private access states." width="1200" height="680" />
+              <figcaption>Original local diagram. One source image is checked for dimensions and format; visibility decides which surfaces can expose the video.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The visual's left panel is the file path: width, height, ratio, format, bytes, crop, and Studio Save result. The three right-hand states are the access path: Public can be discovered broadly, Unlisted is link-led, and Private is restricted to chosen viewers. Keeping these records separate prevents an access problem from becoming a false YouTube thumbnail size diagnosis.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to test an image without confusing it with visibility</h2>
+            <p data-original-evidence="yes">Start with the image file. Confirm the regular-video recommendation, record the width and height, calculate the aspect ratio, identify JPG or PNG, record bytes, and note the upload device. The official thumbnail page says device limits can differ, so preserve the device context rather than reporting a size without a limit context.</p>
+            <p data-original-evidence="yes">Then record the video's visibility before opening a surface. For Public, check the channel, search, a direct watch URL, and a related or recommendation context when available. For Unlisted, use the exact URL and do not expect normal search indexing. For Private, test only with the creator or selected viewers and do not use a signed-out search result as a file test.</p>
+            <p data-original-evidence="yes">If the image changes after an edit, distinguish a saved-thumbnail result from a surface-propagation result. The thumbnail page says changes may take time to appear on YouTube. A visibility change can also alter which surface you are allowed to inspect. Record both timestamps so that a missing public card is not misread as an upload failure.</p>
+            <p>For a review workflow, Unlisted is a link-access state, not a private replacement for every test. The privacy page says anyone with the link can reshare an Unlisted video. If the content must be limited to selected people, use the Private route and its selected-viewer control. That choice is about access risk and distribution, not thumbnail dimensions.</p>
+            <ol class="privacy-steps">
+              <li><span><strong>Audit the image.</strong> Check dimensions, aspect ratio, format, bytes, crop, policy status, and Studio Save result.</span></li>
+              <li><span><strong>Record visibility.</strong> Write Public, Private, or Unlisted before interpreting a missing surface.</span></li>
+              <li><span><strong>Choose the allowed surface.</strong> Use search and channel checks for Public, the direct URL for Unlisted, and selected access for Private.</span></li>
+              <li><span><strong>Compare timestamps.</strong> Record upload, thumbnail save, visibility save, and the time of each public check.</span></li>
+              <li><span><strong>State the narrow result.</strong> Label the issue image, access, indexing, propagation, or viewer permission only when the evidence supports it.</span></li>
+            </ol>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">ACCESS MATRIX</div>
+            <h2 id="matrix-title">Which surface should you use for each state?</h2>
+            <p data-original-evidence="yes">The privacy page's feature table is more useful than a single search test. It says Public, Unlisted, and Private differ in whether the URL can be shared, whether the video can be added to a channel section, whether it can show in search, related videos, and recommendations, whether it is posted on the channel, whether it appears in the subscriber feed, and whether comments are available.</p>
+            <p data-original-evidence="yes">For an Unlisted review link, a direct URL is the correct first surface because anyone with the link can watch and reshare it. For a Public launch, a channel and search check become meaningful because the page says Public videos can appear there. For a Private review, use the selected-viewer route rather than interpreting a public request as evidence.</p>
+            <div class="privacy-table-wrap">
+              <table class="privacy-table">
+                <thead><tr><th>State</th><th>What the privacy page says</th><th>Useful thumbnail test</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Public</strong></td><td>Anyone can watch; the video can be posted on the channel and appear in search and related lists.</td><td>Direct watch URL, channel, search, and other permitted surfaces.</td><td>Do not assume every surface has refreshed at the same time.</td></tr>
+                  <tr><td><strong>Unlisted</strong></td><td>Anyone with the link can watch and share; the video normally does not appear in search or the channel Videos tab.</td><td>Exact URL with the intended viewer context.</td><td>Do not call search absence a file failure.</td></tr>
+                  <tr><td><strong>Private</strong></td><td>Only the creator and selected people can watch; it is not in the channel Videos tab or search.</td><td>Selected access with the account that is allowed to view it.</td><td>Do not test a private thumbnail through signed-out search.</td></tr>
+                  <tr><td><strong>Thumbnail file</strong></td><td>Separate image setting and regular-video recommendation.</td><td>Dimensions, ratio, format, bytes, crop, save result, and propagation time.</td><td>Do not infer visibility from pixels or pixels from visibility.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="community-title" id="community">
+            <div class="section-kicker">COMMUNITY QUESTION SIGNALS</div>
+            <h2 id="community-title">Why do creators blame thumbnail size for an access problem?</h2>
+            <p data-original-evidence="yes">The opened Reddit search-result discussion describes a creator seeing an incorrect thumbnail in one browser surface while the channel and shared links showed the expected image. The creator temporarily set the video to Unlisted while investigating. This is a useful reproduction prompt, but it does not establish that Unlisted caused the thumbnail mismatch or that a new pixel size would fix it.</p>
+            <p data-original-evidence="yes">A second Reddit signal reports thumbnails randomly disappearing or being replaced by a frame in a feed, then returning after navigation. A third discusses impressions on an Unlisted or scheduled video before it goes live. These reports show why surface, access state, cache, and audience context should be logged separately from the image file.</p>
+            <p data-original-evidence="yes">The safe interpretation is narrower: community reports can identify a browser, search, or visibility reproduction to test. They cannot override YouTube's official access matrix, prove a universal cache rule, or turn an anecdotal fallback image into a new YouTube thumbnail size requirement.</p>
+            <div class="privacy-callout">Use community reports to choose test cases, not to infer policy. The official pages remain the source for image dimensions and visibility behavior.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="local-title" id="local-tool">
+            <div class="section-kicker">THE LOCAL TOOL BOUNDARY</div>
+            <h2 id="local-title">What can Feed Thumbnail check?</h2>
+            <p data-original-evidence="yes">Feed Thumbnail's public thumbnail resizer is a browser-local image workflow. It reads PNG, JPG, or WEBP input, targets a fixed 1280 × 720 canvas, offers crop, fit, padding, or stretch treatments, and exports a JPG. It can prepare the source file regardless of whether the eventual video is Public, Private, or Unlisted.</p>
+            <p data-original-evidence="yes">The public thumbnail downloader is a separate browser-side image workflow. It accepts watch, Shorts, live, embed, and bare video-ID inputs, checks direct YouTube image files, keeps files that load, and reports their natural dimensions. It can inspect a direct image variant, but it cannot determine whether the source video is private, whether a viewer is selected, or whether a search surface is allowed to show an Unlisted video.</p>
+            <p data-original-evidence="yes">The local tools cannot sign in to YouTube Studio, change Visibility, select private viewers, publish an Unlisted link, request indexing, or verify every account and browser context. Those actions belong to YouTube's account and access systems.</p>
+            <p>Use the resizer for the image job and the privacy controls for the access job. Preserve the file record, visibility state, test URL, viewer context, and surface result as separate evidence.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmark-check">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What do LightX, Snappa, and Reddit add?</h2>
+            <p data-original-evidence="yes">The opened LightX YouTube Thumbnail Resizer is an upload-and-edit workflow centered on a practical 1280 × 720 preset. It exposes custom dimensions, pan and scale controls, and JPG or PNG export. It is useful for preparing the source image, but it does not document YouTube's Public, Private, or Unlisted access matrix.</p>
+            <p data-original-evidence="yes">The opened Snappa YouTube thumbnail article presents 1280 × 720 and 16:9 as common YouTube thumbnail guidance, with templates and a YouTube Studio upload discussion. It supports the static image handoff. It is not first-party evidence for search visibility, link-only access, private viewers, or channel placement.</p>
+            <p data-original-evidence="yes">The three opened Reddit question signals focus on an incorrect search thumbnail, a disappearing frame in a feed, and impressions on an Unlisted or scheduled video. They are useful reproduction prompts. They are not evidence for an official dimension, indexation guarantee, cache policy, or visibility rule.</p>
+            <p>No search volume, ranking position, click-through rate, traffic, conversion, impression, or competitor-performance number is inferred from LightX, Snappa, or Reddit. YouTube Help remains the source for the documented thumbnail and visibility rules.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and privacy states</h2>
+            <div class="faq-list">
+              <details open><summary>Does a private or unlisted video need a different thumbnail size?</summary><p data-original-evidence="yes">The reviewed pages do not publish a visibility-specific thumbnail size. Use the regular-video guidance: 3840 × 2160 recommended, 16:9, JPG or PNG, and at least 640 pixels wide for videos, then test the correct access surface.</p></details>
+              <details><summary>Why can an unlisted video work by link but not appear in search?</summary><p data-original-evidence="yes">YouTube says Unlisted videos can be seen and shared by anyone with the link, but normally do not appear in search or the channel Videos tab unless someone adds the video to a public playlist.</p></details>
+              <details><summary>Can I use search to test a private thumbnail?</summary><p data-original-evidence="yes">No. The privacy page says private videos do not appear in YouTube search results. Use the selected-viewer route and the account that is allowed to watch.</p></details>
+              <details><summary>Does changing visibility re-export the thumbnail?</summary><p>The reviewed documentation describes Visibility and Thumbnail as separate controls. It does not describe visibility changes as an image re-export. Record any surface propagation separately.</p></details>
+              <details><summary>Does Feed Thumbnail test private or unlisted access?</summary><p>No. Feed Thumbnail can prepare and inspect local image files and direct thumbnail variants. It cannot sign in, change Visibility, select private viewers, or verify account-specific search and sharing behavior.</p></details>
+            </div>
+          </section>
+
+          <section class="guide-section source-section" aria-labelledby="sources-title">
+            <div class="section-kicker">SOURCES &amp; SCOPE</div>
+            <h2 id="sources-title">Keep the image source and access state separate</h2>
+            <div class="source-notes">
+              <p><a href="https://support.google.com/youtube/answer/157177?hl=en" rel="noopener">YouTube Help: Change video privacy settings</a> is the source for Public, Private, and Unlisted visibility, channel and search appearance, link sharing, selected viewers, comments, playlists, subscriber-feed behavior, and the access matrix. Reviewed 2026-11-30.</p>
+              <p><a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">YouTube Help: Add custom thumbnails on YouTube</a> is the source for the separate regular-video recommendation of 3840 × 2160, 640 px minimum width, 16:9, JPG or PNG, device-dependent byte limits, and the Studio thumbnail route. Reviewed 2026-11-30.</p>
+              <p><a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">YouTube Help: Edit video settings</a> is the source for Thumbnail and Visibility as separate video settings. Reviewed 2026-11-30.</p>
+              <p><a href="/youtube-thumbnail-resizer">Feed Thumbnail's local thumbnail resizer</a> is the source for the 1280 × 720 browser-local workflow, while the <a href="/youtube-thumbnail-downloader">thumbnail downloader</a> is the separate image-variant inspection workflow. Neither can inspect account access or search eligibility.</p>
+              <p><a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX's YouTube thumbnail resizer</a>, <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa's YouTube thumbnail notes</a>, and the opened <a href="https://www.reddit.com/r/youtube/comments/1q5l4lc/search_result_displaying_incorrect_thumbnail_only/" rel="noopener">incorrect search-thumbnail discussion</a>, <a href="https://www.reddit.com/r/youtube/comments/1vb5l3t/thumbnails_randomly_disappear/" rel="noopener">disappearing-thumbnail discussion</a>, and <a href="https://www.reddit.com/r/PartneredYoutube/comments/1pkyd03/getting_impressions_on_unlistedscheduled_video_before_it_goes_live/" rel="noopener">Unlisted impressions discussion</a> were used as fixed comparison and question-signal sources only.</p>
+            </div>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a></p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
