@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube Search API results expose named thumbnail variants such as default, medium, high, standard, and maxres. Separate those response sizes from the 3840 × 2160 upload recommendation." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-search-api/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size in Search API Results: 120 × 90 to maxres 1280 × 720 | Feed Thumbnail</title>
+    <style>
+      .api-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .api-figure img { display: block; width: 100%; height: auto; }
+      .api-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .api-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .api-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .api-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .api-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .api-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .api-table { width: 100%; min-width: 760px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .api-table th, .api-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .api-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .api-table td { color: #56647a; font-size: 13px; }
+      .api-table td strong { color: var(--ink); }
+      .api-badge { display: inline-flex; margin: 15px 0 2px; padding: 8px 11px; border-radius: 999px; background: #e7f4d4; color: #466c23; font-size: 12px; font-weight: 800; }
+      .api-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .api-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: api-step; }
+      .api-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: api-step; }
+      .api-steps li::before { content: counter(api-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .api-figure { padding: 9px; } .api-grid { grid-template-columns: 1fr; } .api-table th, .api-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · SEARCH API RESPONSE CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size in Search API results: 120 × 90 to maxres 1280 × 720</h1>
+            <p class="answer-lede"><strong>A YouTube Data API thumbnail size is a response variant, not a new upload preset.</strong> The Search resource documents named objects such as <code>default</code>, <code>medium</code>, <code>high</code>, <code>standard</code>, and <code>maxres</code>. The regular video thumbnail upload guidance is a separate rule: 3840 × 2160, 16:9, JPG or PNG, with a 640 px minimum width for videos.</p>
+            <p class="source-line">Official sources: <a href="https://developers.google.com/youtube/data/reference/rest/v3/search" rel="noopener">Search resource</a>, <a href="https://developers.google.com/youtube/data/reference/rest/v3/thumbnails" rel="noopener">Thumbnails resource</a>, <a href="https://developers.google.com/youtube/data/reference/rest/v3/search/list" rel="noopener">Search: list</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, reviewed 2026-12-01.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">What is the YouTube thumbnail size in a Search API response?</h2>
+            <div class="api-grid">
+              <div><strong>Upload source</strong><span>Regular video guidance is 3840 × 2160, 16:9, JPG or PNG, and at least 640 px wide.</span></div>
+              <div><strong>Search response</strong><span>The API can expose named image variants with different documented width and height values.</span></div>
+              <div><strong>Important boundary</strong><span><code>maxres</code> at 1280 × 720 is not a promise that the uploaded file was 1280 × 720.</span></div>
+            </div>
+            <p data-original-evidence="yes">The Search resource describes a search result as information about a video, channel, or playlist that matches the request. Its <code>snippet.thumbnails</code> object contains a map of thumbnail images associated with that result. That map is part of the response representation; it is not the form used to upload a custom thumbnail.</p>
+            <p data-original-evidence="yes">For a video or a resource that refers to a video, the official documentation lists <code>default</code> as 120 × 90, <code>medium</code> as 320 × 180, <code>high</code> as 480 × 360, <code>standard</code> as 640 × 480, and <code>maxres</code> as 1280 × 720 when those variants are available. The names identify response sizes, not a single universal aspect ratio.</p>
+            <p data-original-evidence="yes">The custom-thumbnail Help page answers a different question. It recommends 3840 × 2160 for regular video thumbnails, a 16:9 ratio, JPG or PNG, and a 640 px minimum width for videos. A creator should therefore check the source file against Help and check an API response against the variant object it actually returns.</p>
+            <span class="api-badge">Response size ≠ upload canvas</span>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="variant-matrix">
+            <div class="section-kicker">THE RESPONSE MATRIX</div>
+            <h2 id="matrix-title">Default, medium, high, standard, and maxres are not interchangeable</h2>
+            <p data-original-evidence="yes">The documented dimensions are easiest to use as a response matrix. They tell a developer what a returned object is expected to represent, while the URL tells the client where to request the image. They do not tell a creator which file to upload to Studio.</p>
+            <div class="api-table-wrap">
+              <table class="api-table">
+                <thead><tr><th>Key</th><th>Video or video-result size</th><th>Shape</th><th>What to record</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>default</strong></td><td>120 × 90</td><td>4:3</td><td>Small fallback-style response; do not treat it as the source canvas.</td></tr>
+                  <tr><td><strong>medium</strong></td><td>320 × 180</td><td>16:9</td><td>Small widescreen response for a video or video-result resource.</td></tr>
+                  <tr><td><strong>high</strong></td><td>480 × 360</td><td>4:3</td><td>Higher named response that still has a 4:3 shape in the documented video row.</td></tr>
+                  <tr><td><strong>standard</strong></td><td>640 × 480</td><td>4:3</td><td>Available for some videos and resources that refer to videos.</td></tr>
+                  <tr><td><strong>maxres</strong></td><td>1280 × 720</td><td>16:9</td><td>Highest named Search-response size documented for this matrix, when available.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p data-original-evidence="yes">The surprising rows are <code>high</code> and <code>standard</code>. Their documented video dimensions are 4:3, while <code>medium</code> and <code>maxres</code> are 16:9. The API page warns that different resource types can support different sizes and that the same name can mean different dimensions for different resources. Preserve the key and the measured width and height together.</p>
+            <p data-original-evidence="yes">A client should not crop every response to 16:9 just because a regular video upload is recommended at 16:9. If the application is rendering a 4:3 response into a 16:9 card, the layout decision belongs to the application. It is not evidence that YouTube changed the source thumbnail or that the API response is an upload failure.</p>
+            <figure class="api-figure">
+              <img src="/assets/youtube-thumbnail-size-search-api.svg" alt="A diagram separating the 3840 by 2160 uploaded source recommendation from default, medium, high, standard, and maxres Search API response variants." width="1200" height="720" />
+              <figcaption>Original local diagram. The left side is the source-file rule; the right side is the response-size matrix.</figcaption>
+            </figure>
+          </section>
+
+          <section class="guide-section" aria-labelledby="upload-title" id="upload-boundary">
+            <div class="section-kicker">THE UPLOAD BOUNDARY</div>
+            <h2 id="upload-title">Why maxres 1280 × 720 is not the file you must upload</h2>
+            <p data-original-evidence="yes">The word “maximum” in <code>maxres</code> is scoped to the documented thumbnail object for a resource. It does not mean that a creator must export 1280 × 720, and it does not mean that every resource has that object. The Help page’s 3840 × 2160 recommendation is the separate regular-video source rule.</p>
+            <p data-original-evidence="yes">The API documentation also says that an uploaded thumbnail that does not match required dimensions can be resized without changing its aspect ratio. For standard videos, it says the image is not cropped but may include black bars so the size is correct. That statement explains a documented API behavior; it does not turn the response variants into upload presets.</p>
+            <p data-original-evidence="yes">If a developer downloads <code>maxres</code> and then uses that derivative as a new source file, the application has made a workflow choice. It has not discovered the original upload file. A response image can be smaller, differently encoded, unavailable, or generated for a particular resource surface.</p>
+            <div class="api-callout">Use the upload rule to prepare a source. Use the API object to identify a returned derivative. If the two measurements disagree, keep both records instead of “fixing” one to match the other.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="search-title" id="search-limit">
+            <div class="section-kicker">THE SEARCH-SPECIFIC LIMIT</div>
+            <h2 id="search-title">Search results do not expose every higher-resolution thumbnail key</h2>
+            <p data-original-evidence="yes">The Search resource explicitly says that 1080p and higher thumbnail images named <code>fhd</code>, <code>qhd</code>, and <code>uhd</code> are not supported for search results. It points developers toward a resource-specific endpoint, such as <code>videos.list</code>, when higher-resolution thumbnails are needed from an identified resource.</p>
+            <p data-original-evidence="yes">That is a response-shape constraint, not a statement that the creator’s source image was low resolution. Search is a discovery response. Once an application has an identified video ID, it can make a separate decision about whether a resource-specific request is authorized and appropriate.</p>
+            <p data-original-evidence="yes">Do not write code that assumes <code>fhd</code>, <code>qhd</code>, or <code>uhd</code> will appear in every Search item. Read the keys that are present, check the optional width and height fields, and provide a fallback when a named object is absent.</p>
+            <p data-original-evidence="yes">The Search: list documentation describes request parameters and returned search items, but a successful search does not create a permanent resource of its own. A result points to an identifiable video, channel, or playlist. That is another reason to keep search-result rendering separate from source-file storage.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="availability-title" id="availability">
+            <div class="section-kicker">AVAILABILITY AND RESOURCE TYPE</div>
+            <h2 id="availability-title">A named size can be missing or mean something else</h2>
+            <p data-original-evidence="yes">The Thumbnails resource warns that different resource types may support different image sizes. It gives a channel example: a channel’s <code>default</code> image is typically 88 × 88 and its <code>medium</code> image is typically 240 × 240. Those values are not the video row in the Search matrix.</p>
+            <p data-original-evidence="yes">The same documentation says that resources of the same type can still have different thumbnail sizes depending on the resolution of the original image or uploaded content. It also warns that width and height may not be returned for every image object. A robust renderer treats dimensions as response data, not as a hard-coded promise.</p>
+            <p data-original-evidence="yes">This matters when one UI mixes video results, channel results, and playlist results. The key <code>high</code> is not a global pixel contract across that mixed list. The resource type and the returned dimensions must travel with the image URL.</p>
+            <p data-original-evidence="yes">It also matters when a response is cached. A stale URL, a missing variant, or a changed resource can make a card look like a source-file problem. First log the API payload that selected the image, then inspect the browser layout and cache separately.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to measure a Search API thumbnail without confusing layers</h2>
+            <p data-original-evidence="yes">Start with the request context. Record the endpoint, the requested resource type, the video or channel identifier if present, the retrieval time, and the fields returned in <code>snippet.thumbnails</code>. Do not infer the response from a guessed image filename.</p>
+            <ol class="api-steps">
+              <li>Save the raw JSON response for the item under test, removing credentials and private data. Keep the variant keys exactly as returned.</li>
+              <li>For each present variant, record its key, URL, width, height, and HTTP result. Mark missing width or height as missing rather than filling in a remembered default.</li>
+              <li>Compare the response dimensions with the documented matrix and identify whether the item is a video, channel, or playlist result.</li>
+              <li>Use the regular YouTube Help rule separately when checking the creator’s uploaded source file: 3840 × 2160 for a regular video, 16:9, JPG or PNG, and the applicable size limit.</li>
+              <li>Inspect the application card at its actual CSS size. A 120 × 90 response stretched into a large card is a rendering choice, not a new YouTube upload rule.</li>
+            </ol>
+            <p data-original-evidence="yes">This workflow is intentionally read-only. It does not call the Data API from Feed Thumbnail, change a YouTube account, upload a thumbnail, or assert that a particular video has every named variant. Those steps require the caller’s own API credentials or account authorization.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="local-tool">
+            <div class="section-kicker">LOCAL TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public Feed Thumbnail resizer provides a browser-local 1280 × 720 preparation path and exports a local image. That is useful for a practical 16:9 handoff, but it does not call the YouTube Data API or know which response variant a Search request will return.</p>
+            <p data-original-evidence="yes">The public downloader accepts standard watch, Shorts, live, embed, and bare video-ID inputs in the browser. It requests direct image files and reports dimensions for files that load. That can document an exposed image URL; it cannot prove that the URL came from a Search API item or that a missing key is unavailable for every resource.</p>
+            <p data-original-evidence="yes">Use the local tools to prepare or inspect an image, then preserve the API response as a separate evidence layer. The app does not require a YouTube Studio sign-in for these local operations, and no account-specific or API-key test was attempted for this guide.</p>
+            <p>Open the <a href="/youtube-thumbnail-resizer">thumbnail resizer</a> for a local 16:9 canvas, the <a href="/youtube-thumbnail-downloader">thumbnail downloader</a> for a loaded public image, and the <a href="/youtube-thumbnail-size">general thumbnail size notes</a> for the regular upload recommendation.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to this API question</h2>
+            <p data-original-evidence="yes">The opened LightX YouTube Thumbnail Resizer page focuses on uploading, resizing, custom dimensions, pan and scale controls, and JPG or PNG download. Its practical 1280 × 720 preset helps with a source-file handoff, but it does not document the Search resource’s variant keys or optional fields.</p>
+            <p data-original-evidence="yes">The opened Snappa YouTube thumbnail-size page focuses on 1280 × 720, 16:9, templates, and a YouTube upload discussion. It is a static design reference, not official evidence that a Search API item will contain <code>maxres</code> or that a key will have the same dimensions for a channel.</p>
+            <p data-original-evidence="yes">The reviewed Reddit discussions are useful question signals. One web-scraping thread asks how custom thumbnails relate to the default image URLs returned by the API; another reports a page serving a smaller derivative even though a 1280 × 720 version was available; a third discusses confusing metadata around thumbnail resolution. These are community observations, not authority for API guarantees or platform performance.</p>
+            <p data-original-evidence="yes">Direct requests to the selected Reddit pages returned 200 during this run, but the article does not turn those posts into a measurement or a promise. The official Google documentation remains the source for the response matrix, while Reddit helps surface the practical confusion that the guide separates.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and Search API questions</h2>
+            <h3>Is maxres 1280 × 720 the YouTube upload size?</h3>
+            <p>No. It is a documented response variant for some video-related resources. The regular video upload guidance is a separate 3840 × 2160, 16:9 recommendation.</p>
+            <h3>Why is the high API variant 480 × 360?</h3>
+            <p>The official video row documents that value. The API warns that different names and resource types can have different dimensions, so do not force every variant into a 16:9 CSS box without an intentional layout rule.</p>
+            <h3>Can every Search result return fhd, qhd, or uhd?</h3>
+            <p>No. The Search resource says 1080p and higher keys are not supported for search results. If an identified resource needs a higher-resolution request, follow the documented resource-specific route and your own authorization rules.</p>
+            <h3>Should code assume width and height are always present?</h3>
+            <p>No. The Thumbnails resource says width and height may not be returned for every image object. Treat those fields as optional and keep a fallback layout.</p>
+            <h3>Does a local 1280 × 720 export prove that the API will return maxres?</h3>
+            <p>No. A local export proves what the local browser tool created. It does not prove that a specific Search item has a maxres object or that a resource-specific response will expose the same file.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Keep the evidence layers named</h2>
+            <p data-original-evidence="yes">The Search resource, Thumbnails resource, and Search: list documentation provide the API statements on this page. YouTube Help provides the separate custom-thumbnail source-file guidance. LightX, Snappa, Reddit, and Feed Thumbnail pages are comparison or implementation evidence, not substitutes for Google’s API documentation.</p>
+            <p data-original-evidence="yes">No API key, OAuth flow, YouTube Studio account, private video, upload, or channel-ownership test was used. The guide reports documented dimensions and a local page workflow; it does not estimate API availability, search ranking, click-through rate, cache lifetime, or image quality.</p>
+            <p class="source-line">Primary references: <a href="https://developers.google.com/youtube/data/reference/rest/v3/search" rel="noopener">Search</a>, <a href="https://developers.google.com/youtube/data/reference/rest/v3/thumbnails" rel="noopener">Thumbnails</a>, <a href="https://developers.google.com/youtube/data/reference/rest/v3/search/list" rel="noopener">Search: list</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">YouTube custom thumbnails</a>. Reviewed 2026-12-01.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube thumbnail size in Search API results</title>
+  <desc id="desc">A diagram separates the 3840 by 2160 uploaded source recommendation from the default, medium, high, standard, and maxres thumbnail variants returned by a YouTube Search API response.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#29375a"/>
+    </linearGradient>
+    <linearGradient id="source" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff795f"/>
+      <stop offset="1" stop-color="#ffb35d"/>
+    </linearGradient>
+    <linearGradient id="api" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fe0cf"/>
+      <stop offset="1" stop-color="#4f9bd8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050a17" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" rx="32" fill="url(#bg)"/>
+  <text x="64" y="72" fill="#f7f9fc" font-family="Arial, sans-serif" font-size="31" font-weight="700">One upload, several API response sizes</text>
+  <text x="64" y="108" fill="#aebbd2" font-family="Arial, sans-serif" font-size="16">A Search result variant is a delivery size, not a new thumbnail canvas.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="160" width="330" height="410" rx="24" fill="#172238" stroke="#ff9a73" stroke-width="2"/>
+    <rect x="92" y="196" width="274" height="154" rx="15" fill="url(#source)"/>
+    <rect x="112" y="218" width="92" height="54" rx="9" fill="#fff3d9" opacity=".92"/>
+    <circle cx="314" cy="244" r="31" fill="#172238" opacity=".85"/>
+    <path d="M304 227l24 17-24 17z" fill="#ffb35d"/>
+    <text x="92" y="397" fill="#ffb35d" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">UPLOADED SOURCE</text>
+    <text x="92" y="434" fill="#f7f9fc" font-family="Arial, sans-serif" font-size="28" font-weight="700">3840 × 2160</text>
+    <text x="92" y="466" fill="#d4deed" font-family="Arial, sans-serif" font-size="16">16:9 · JPG / PNG</text>
+    <text x="92" y="514" fill="#aebbd2" font-family="Arial, sans-serif" font-size="14">YouTube Help image guidance</text>
+    <text x="92" y="540" fill="#aebbd2" font-family="Arial, sans-serif" font-size="14">for a regular video thumbnail.</text>
+  </g>
+
+  <path d="M424 363h56" stroke="#ffb35d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M466 347l22 16-22 16" fill="none" stroke="#ffb35d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g filter="url(#shadow)">
+    <rect x="512" y="160" width="624" height="410" rx="24" fill="#172238" stroke="#74cfe0" stroke-width="2"/>
+    <text x="546" y="207" fill="#7fe0cf" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">SEARCH API RESPONSE</text>
+    <text x="546" y="240" fill="#f7f9fc" font-family="Arial, sans-serif" font-size="18" font-weight="700">snippet.thumbnails</text>
+    <text x="546" y="269" fill="#aebbd2" font-family="Arial, sans-serif" font-size="14">Fields can be absent; names are not upload presets.</text>
+    <line x1="546" y1="294" x2="1098" y2="294" stroke="#40506d"/>
+    <text x="560" y="322" fill="#8fa2bf" font-family="Arial, sans-serif" font-size="12" font-weight="700">KEY</text>
+    <text x="748" y="322" fill="#8fa2bf" font-family="Arial, sans-serif" font-size="12" font-weight="700">DOCUMENTED SIZE</text>
+    <text x="964" y="322" fill="#8fa2bf" font-family="Arial, sans-serif" font-size="12" font-weight="700">SHAPE</text>
+    <g font-family="Arial, sans-serif" font-size="15">
+      <text x="560" y="356" fill="#f7f9fc">default</text><text x="748" y="356" fill="#ffb35d">120 × 90</text><text x="964" y="356" fill="#aebbd2">4:3</text>
+      <text x="560" y="393" fill="#f7f9fc">medium</text><text x="748" y="393" fill="#ffb35d">320 × 180</text><text x="964" y="393" fill="#aebbd2">16:9</text>
+      <text x="560" y="430" fill="#f7f9fc">high</text><text x="748" y="430" fill="#ffb35d">480 × 360</text><text x="964" y="430" fill="#aebbd2">4:3</text>
+      <text x="560" y="467" fill="#f7f9fc">standard</text><text x="748" y="467" fill="#ffb35d">640 × 480</text><text x="964" y="467" fill="#aebbd2">4:3</text>
+      <text x="560" y="504" fill="#f7f9fc">maxres</text><text x="748" y="504" fill="#7fe0cf">1280 × 720</text><text x="964" y="504" fill="#aebbd2">16:9</text>
+    </g>
+    <line x1="546" y1="528" x2="1098" y2="528" stroke="#40506d"/>
+    <text x="546" y="553" fill="#aebbd2" font-family="Arial, sans-serif" font-size="13">Search results do not support fhd, qhd, or uhd keys.</text>
+  </g>
+
+  <rect x="64" y="620" width="1072" height="44" rx="22" fill="#0d1526" stroke="#334361"/>
+  <text x="600" y="648" text-anchor="middle" fill="#d4deed" font-family="Arial, sans-serif" font-size="15">Measure the response object you received · do not confuse it with the source file you upload</text>
+</svg>
