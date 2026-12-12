@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A scheduled YouTube video uses the regular thumbnail source guidance. Separate the 3840 × 2160 image rule from the private waiting state, publish date, and optional Premiere workflow." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-scheduled-video/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Scheduled Videos: Same File, Future Publish State | Feed Thumbnail</title>
+    <style>
+      .schedule-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .schedule-figure img { display: block; width: 100%; height: auto; }
+      .schedule-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .schedule-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .schedule-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .schedule-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .schedule-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .schedule-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .schedule-table { width: 100%; min-width: 760px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .schedule-table th, .schedule-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .schedule-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .schedule-table td { color: #56647a; font-size: 13px; }
+      .schedule-table td strong { color: var(--ink); }
+      .schedule-badge { display: inline-flex; margin: 15px 0 2px; padding: 8px 11px; border-radius: 999px; background: #e7f4d4; color: #466c23; font-size: 12px; font-weight: 800; }
+      .schedule-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .schedule-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: schedule-step; }
+      .schedule-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: schedule-step; }
+      .schedule-steps li::before { content: counter(schedule-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .schedule-figure { padding: 9px; } .schedule-grid { grid-template-columns: 1fr; } .schedule-table th, .schedule-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · SCHEDULED VIDEO CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for scheduled videos: same file, future publish state</h1>
+            <p class="answer-lede"><strong>Scheduling a video changes when it becomes public, not the regular thumbnail canvas.</strong> YouTube’s upload instructions say a scheduled video is private until its chosen publish date. Its custom-thumbnail guidance separately recommends 3840 × 2160 for regular videos, 16:9, JPG or PNG, and a 640 px minimum width for videos.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/57407?view=Schedule" rel="noopener">Upload YouTube videos</a>, <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, <a href="https://support.google.com/youtube/answer/157177?hl=en" rel="noopener">Change video privacy settings</a>, and <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, reviewed 2026-12-12.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">What is the YouTube thumbnail size for a scheduled video?</h2>
+            <div class="schedule-grid">
+              <div><strong>Source file</strong><span>For a regular video, use the documented 3840 × 2160, 16:9, JPG or PNG guidance, with a 640 px minimum width.</span></div>
+              <div><strong>Scheduled state</strong><span>YouTube says the video is private until the selected date and time. That is a publish-state rule, not a new image rule.</span></div>
+              <div><strong>After publish</strong><span>Check the public watch page and other surfaces after the chosen time. Do not use a private waiting state to diagnose public visibility.</span></div>
+            </div>
+            <p data-original-evidence="yes">The reviewed upload page describes Schedule as a way to publish a video later. It says the video will be private until the chosen date and time, and that the creator can also set the video as a Premiere. The page does not introduce a scheduled-video thumbnail canvas.</p>
+            <p data-original-evidence="yes">The custom-thumbnail page gives the regular video image guidance separately: 3840 × 2160 pixels, a 640 px minimum width for videos, JPG or PNG, and an aspect ratio of 16:9. Those measurements belong to the source image attached to the video, not to the calendar state.</p>
+            <p data-original-evidence="yes">So the practical answer to “what is the YouTube thumbnail size for a scheduled video?” is to prepare the same regular-video source image, save it with the video, and then test the scheduled workflow as a private-before-publish and public-after-publish sequence.</p>
+            <span class="schedule-badge">Same image rule · Future publish state</span>
+          </section>
+
+          <section class="guide-section" aria-labelledby="layers-title" id="two-layers">
+            <div class="section-kicker">THE TWO-LAYER MODEL</div>
+            <h2 id="layers-title">Scheduling is a timing layer, not a thumbnail-size layer</h2>
+            <p data-original-evidence="yes">A thumbnail is an image source attached to the video. Scheduling is a rule for when the video changes from a private waiting state to a future public publish state. Treating both as one “thumbnail size” setting makes it easy to test the wrong surface.</p>
+            <p data-original-evidence="yes">Before the scheduled time, a signed-out viewer should not be used as a public search or channel test. The privacy page says private videos are limited to the creator and selected people and do not appear in the channel’s Videos tab or in YouTube search results. That absence is expected for the waiting state.</p>
+            <p data-original-evidence="yes">After the scheduled time, the creator can test the public watch URL, channel placement, search eligibility, and other surfaces that are allowed by the public state. Those checks answer distribution questions. They do not retroactively change the pixel dimensions of the source image.</p>
+            <figure class="schedule-figure">
+              <img src="/assets/youtube-thumbnail-size-scheduled-video.svg" alt="A diagram showing one regular thumbnail source connected to upload, a private waiting state, and a future public publish date." width="1200" height="680" />
+              <figcaption>Original local diagram. The source file is checked once; the scheduled and public surface checks happen at different times.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The diagram’s left panel is the file path: width, height, ratio, format, bytes, and saved thumbnail. The right panel is the timing path: upload, private waiting state, and public publish. An optional Premiere is shown as a publish-format choice, not as a second thumbnail canvas.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="state-matrix">
+            <div class="section-kicker">THE STATE MATRIX</div>
+            <h2 id="matrix-title">What to test before and after the scheduled time</h2>
+            <p data-original-evidence="yes">The useful test changes with the video’s state. A private scheduled video can be inspected by the creator or selected viewers who have access, while the public test belongs after the scheduled time. Record the state and timestamp with every observation.</p>
+            <div class="schedule-table-wrap">
+              <table class="schedule-table">
+                <thead><tr><th>Moment</th><th>Documented state</th><th>Useful check</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>After upload</strong></td><td>Video settings and thumbnail are saved in the upload workflow.</td><td>Record the local file dimensions, format, bytes, and Save result.</td><td>Do not claim public search or channel placement.</td></tr>
+                  <tr><td><strong>Before publish date</strong></td><td>Scheduled video is private until the chosen date and time.</td><td>Use authorized creator-side or selected-viewer checks.</td><td>Do not treat an empty signed-out search as a file rejection.</td></tr>
+                  <tr><td><strong>At or after publish</strong></td><td>The video is intended to become public at the scheduled time.</td><td>Record the public watch URL, channel, search, and surface timestamps.</td><td>Do not assume every cache or recommendation updates simultaneously.</td></tr>
+                  <tr><td><strong>Optional Premiere</strong></td><td>The upload page allows a public video to be set as an instant Premiere.</td><td>Keep the Premiere landing and reminder behavior separate.</td><td>Do not call it a different thumbnail-size recommendation.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p data-original-evidence="yes">This matrix combines the reviewed upload and privacy instructions with a reproducible diagnostic order. It does not promise a universal publishing delay, search indexing time, cache lifetime, or recommendation result. Those are separate product surfaces and should be logged as observations.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to prepare and check a scheduled thumbnail</h2>
+            <p data-original-evidence="yes">Start with the image file before opening a public-surface question. Confirm the regular-video recommendation, record width and height, calculate the ratio, identify JPG or PNG, record bytes, and preserve the device used for upload. The official Help page describes device-dependent limits, so keep that context with the file record.</p>
+            <ol class="schedule-steps">
+              <li>Prepare the regular-video source and record the dimensions, ratio, format, bytes, and local export path.</li>
+              <li>Upload the video and confirm the selected thumbnail in the video settings workflow. Do not use a public search result as the upload receipt.</li>
+              <li>Choose Schedule, record the selected date and time, and note that the video is private until that point.</li>
+              <li>Before publishing, test only with the creator or viewers who are authorized to see the private video. Keep screenshots and timestamps scoped to that state.</li>
+              <li>After the scheduled time, test the public watch page and selected discovery surfaces. If the image appears stale, separate propagation or cache evidence from the source-file record.</li>
+            </ol>
+            <p data-original-evidence="yes">This workflow is intentionally account-aware without attempting an account action. Feed Thumbnail can prepare and inspect the image locally, but it cannot sign in to Studio, select a publish date, change visibility, or confirm that a scheduled upload actually went public.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="pitfalls-title" id="pitfalls">
+            <div class="section-kicker">COMMON MISREADS</div>
+            <h2 id="pitfalls-title">Why a scheduled thumbnail can look missing</h2>
+            <p data-original-evidence="yes">A scheduled video is private until its publish date. If a signed-out viewer cannot find it in search, that result is consistent with the scheduled state. It is not evidence that the source file needs a different YouTube thumbnail size.</p>
+            <p data-original-evidence="yes">If the video is public but a thumbnail change is not visible immediately, the custom-thumbnail Help page notes that changes may take time to appear. Record the Save time and the public-surface check time instead of exporting a new file automatically.</p>
+            <p data-original-evidence="yes">If a scheduled video cannot be watched by the creator before publish, check the account surface and authorization first. A private or scheduled state can limit what a different account sees. Do not turn a permissions or workflow problem into a pixel-dimension claim.</p>
+            <div class="schedule-callout">A green local dimension check proves what the file contains. It does not prove that the scheduled video is visible, that it has published, or that every public surface has refreshed.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="local-tool">
+            <div class="section-kicker">LOCAL TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public Feed Thumbnail resizer provides a browser-local 1280 × 720 preparation path and exports a local image. It is useful for a repeatable 16:9 handoff, but it does not schedule a video or attach the file to YouTube Studio.</p>
+            <p data-original-evidence="yes">The public downloader accepts standard watch, Shorts, live, embed, and bare video-ID inputs in the browser. It requests direct image files and reports dimensions for files that load. That is evidence about an exposed image URL, not a proof that a private scheduled video is accessible to a particular viewer.</p>
+            <p data-original-evidence="yes">Use the local tools for source preparation, then keep the scheduled-state and public-state checks separate. No YouTube Studio sign-in, upload, ownership test, or publish-date change was attempted for this guide.</p>
+            <p>Open the <a href="/youtube-thumbnail-resizer">thumbnail resizer</a> for a local 16:9 canvas, the <a href="/youtube-thumbnail-downloader">thumbnail downloader</a> for a loaded public image, and the <a href="/youtube-thumbnail-size">general thumbnail size notes</a> for the regular source recommendation.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the scheduled-video question</h2>
+            <p data-original-evidence="yes">The opened LightX YouTube Thumbnail Resizer page focuses on uploading, resizing, custom dimensions, pan and scale controls, and JPG or PNG download. It helps prepare the source file, but it does not document YouTube’s scheduled-private state or publish timing.</p>
+            <p data-original-evidence="yes">The opened Snappa YouTube thumbnail-size page focuses on 1280 × 720, 16:9, templates, and a YouTube upload discussion. It supports manual asset creation, but it is not first-party evidence for scheduled visibility, private access, or the publish-date workflow.</p>
+            <p data-original-evidence="yes">The reviewed Reddit question signals include a NewTubers scheduling thread that mentions selecting a thumbnail before choosing Schedule, a YouTube thread about not being able to watch scheduled videos ahead of time, and a NewTubers thread about using a scheduled upload as a thumbnail preview. These reports surface real confusion, but they are not authority for YouTube’s dimensions or account behavior.</p>
+            <p data-original-evidence="yes">Direct requests to the selected Reddit pages returned 200 during this run. They are recorded as community question signals only; no impression, ranking, cache, or thumbnail-quality claim is attributed to Reddit.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and scheduled-video questions</h2>
+            <h3>Does scheduling require a different thumbnail size?</h3>
+            <p>No separate scheduled-video canvas is documented in the reviewed upload instructions. Use the regular video source guidance, then test the scheduled state and public state separately.</p>
+            <h3>Can a scheduled video appear in public search before its date?</h3>
+            <p>The upload page says a scheduled video is private until the chosen date and time. Do not use a signed-out search result as a pre-publish thumbnail test.</p>
+            <h3>Is a scheduled video the same as a Premiere?</h3>
+            <p>Not exactly. YouTube’s upload workflow allows a scheduled video to be set as a Premiere, but the article treats that as a publish-format choice, not a different image canvas.</p>
+            <h3>Can Feed Thumbnail check whether a scheduled video published?</h3>
+            <p>No. It can prepare a local source image and inspect a loaded public image URL. It cannot sign in, schedule, publish, or verify a channel’s private-to-public transition.</p>
+            <h3>What if the thumbnail looks wrong after publication?</h3>
+            <p>Record the file, Save time, publish time, surface, and viewer context. The Help page says changes may take time to appear; do not assume a new export is the first fix.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Keep the file, timing, and surface evidence named</h2>
+            <p data-original-evidence="yes">The upload page supplies the scheduled-private-until-date statement and the optional Premiere route. The custom-thumbnail page supplies the regular image recommendation. The privacy and edit-settings pages supply the separation between visibility and thumbnail controls. LightX, Snappa, Reddit, and Feed Thumbnail pages are comparison or implementation evidence, not substitutes for YouTube’s own documentation.</p>
+            <p data-original-evidence="yes">No API key, OAuth flow, YouTube Studio account, upload, scheduled publish, or channel-ownership test was used. This guide does not estimate search indexing, recommendation performance, cache lifetime, or whether a particular account’s video published successfully.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/57407?view=Schedule" rel="noopener">Upload YouTube videos</a>, <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">custom thumbnails</a>, <a href="https://support.google.com/youtube/answer/157177?hl=en" rel="noopener">privacy settings</a>, and <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">video settings</a>. Reviewed 2026-12-12.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
