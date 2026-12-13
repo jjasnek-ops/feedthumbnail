@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube channel membership badges are not video thumbnails. Compare the 3840 × 2160 video source guidance with the badge minimum of 32 × 32 and custom emoji guidance." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-membership-badge/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size vs Membership Badge Size: 32 × 32 Is Not a Thumbnail | Feed Thumbnail</title>
+    <style>
+      .member-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .member-figure img { display: block; width: 100%; height: auto; }
+      .member-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .member-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .member-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .member-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .member-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .member-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .member-table { width: 100%; min-width: 760px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .member-table th, .member-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .member-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .member-table td { color: #56647a; font-size: 13px; }
+      .member-table td strong { color: var(--ink); }
+      .member-badge { display: inline-flex; margin: 15px 0 2px; padding: 8px 11px; border-radius: 999px; background: #e7f4d4; color: #466c23; font-size: 12px; font-weight: 800; }
+      .member-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .member-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: member-step; }
+      .member-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: member-step; }
+      .member-steps li::before { content: counter(member-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .member-figure { padding: 9px; } .member-grid { grid-template-columns: 1fr; } .member-table th, .member-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · MEMBERSHIP ASSET CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size vs membership badge size: 32 × 32 is not a thumbnail</h1>
+            <p class="answer-lede"><strong>A channel membership badge is a tiny identity asset, not a video preview image.</strong> YouTube’s Memberships page gives custom badges a minimum of 32 × 32 pixels, JPEG or PNG format, and a file size under 1 MB. Its custom-thumbnail page separately recommends 3840 × 2160 for regular video thumbnails, 16:9, JPG or PNG, and a 640 px minimum width for videos.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/7544492?hl=en" rel="noopener">Channel memberships levels and perks</a> and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, reviewed 2026-12-13.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">What is the YouTube thumbnail size for a membership badge?</h2>
+            <div class="member-grid">
+              <div><strong>Regular video thumbnail</strong><span>3840 × 2160 guidance, 16:9, JPG or PNG, and a 640 px minimum width for videos.</span></div>
+              <div><strong>Custom channel badge</strong><span>Minimum 32 × 32 pixels, JPEG or PNG, and less than 1 MB on the Memberships page.</span></div>
+              <div><strong>Custom membership emoji</strong><span>48 × 48 preferred to 480 × 480, less than 1 MB; GIF is displayed as a static image.</span></div>
+            </div>
+            <p data-original-evidence="yes">The Memberships Help page lists custom channel badges under membership perks. Its badge specifications say JPEG or PNG, less than 1 MB, and a minimum image dimension of 32 × 32 pixels. These are the specifications for a member badge, not the preview image attached to a video.</p>
+            <p data-original-evidence="yes">The same page lists custom channel emojis separately. It prefers JPEG, PNG, and GIF files, gives a preferred range of 48 × 48 to 480 × 480 pixels, and keeps the file under 1 MB. It also notes that GIF files are displayed as a static image rather than an animation.</p>
+            <p data-original-evidence="yes">The custom-thumbnail Help page answers the video question separately. It recommends 3840 × 2160 for videos, a 640 px minimum width, JPG or PNG, and an aspect ratio of 16:9. A 32 × 32 badge therefore cannot be used as evidence for a video thumbnail canvas, and a 3840 × 2160 thumbnail is not a sensible badge specification.</p>
+            <span class="member-badge">Different YouTube object · Different image rule</span>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="asset-matrix">
+            <div class="section-kicker">THE ASSET MATRIX</div>
+            <h2 id="matrix-title">Keep the video, badge, and emoji rows separate</h2>
+            <p data-original-evidence="yes">The word “thumbnail” often becomes a shortcut for any image shown near YouTube content. The official pages reviewed here use different workflows: a video thumbnail is selected in the video settings flow, while a badge or emoji is uploaded under channel Memberships perks. The upload location is evidence about the object being configured.</p>
+            <div class="member-table-wrap">
+              <table class="member-table">
+                <thead><tr><th>Object</th><th>Documented size</th><th>File rule</th><th>Use</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Regular video thumbnail</strong></td><td>3840 × 2160 recommendation; 16:9</td><td>JPG or PNG; 640 px minimum width for videos</td><td>Preview image for the video</td></tr>
+                  <tr><td><strong>Custom channel badge</strong></td><td>Minimum 32 × 32</td><td>JPEG or PNG; less than 1 MB</td><td>Membership loyalty identity</td></tr>
+                  <tr><td><strong>Custom channel emoji</strong></td><td>48 × 48 preferred to 480 × 480</td><td>JPEG, PNG, or GIF preferred; less than 1 MB</td><td>Membership chat and comment perk</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p data-original-evidence="yes">The dimensions in the table are not interchangeable presets. A thumbnail is designed to remain legible as a video preview across surfaces. A badge is designed to identify a member at a very small display size. An emoji is a membership perk with its own preferred range and display behavior.</p>
+            <p data-original-evidence="yes">The Memberships page also explains that emojis can appear at different sizes on mobile devices and computer monitors. A source file that meets the upload specification can still need a simple shape, strong contrast, and a readable silhouette at the rendered size. That is a design observation, not a new thumbnail-size rule.</p>
+            <figure class="member-figure">
+              <img src="/assets/youtube-thumbnail-size-membership-badge.svg" alt="A diagram comparing a 3840 by 2160 video thumbnail source with a 32 by 32 minimum membership badge and a 48 to 480 pixel custom emoji range." width="1200" height="680" />
+              <figcaption>Original local diagram. The large preview canvas and tiny membership identity assets belong to different YouTube workflows.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The visual makes the scale difference explicit without implying that every display surface has one fixed render size. The left panel is the video source rule; the right panel is the Memberships specification for badges and emojis.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to choose the right image check</h2>
+            <p data-original-evidence="yes">Start by naming the YouTube object. If the upload is attached to an individual video, use the custom-thumbnail guidance. If it is attached to a channel membership perk, use the Memberships badge or emoji specification. Do not let the file name or a generic image editor decide the object for you.</p>
+            <ol class="member-steps">
+              <li>Write down whether the asset is a video thumbnail, a custom channel badge, or a custom channel emoji.</li>
+              <li>Apply the matching dimensions, ratio, format, and file-size rule from the first-party page for that object.</li>
+              <li>Export a source file that is simple enough for the smallest intended display, especially for badges and emojis.</li>
+              <li>Record the local width, height, format, bytes, and export result. Keep this file audit separate from membership eligibility or channel access.</li>
+              <li>After an authorized upload, inspect the relevant YouTube surface. A local green check does not prove that a membership perk was published or that a video thumbnail was selected.</li>
+            </ol>
+            <p data-original-evidence="yes">This workflow is intentionally account-neutral. Feed Thumbnail can prepare and measure local images, but it cannot open Memberships, verify channel eligibility, upload a badge or emoji, or change a video thumbnail on behalf of a channel owner.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="design-title" id="design-boundary">
+            <div class="section-kicker">DESIGN BOUNDARY</div>
+            <h2 id="design-title">Why a thumbnail tool is not a membership-asset tool</h2>
+            <p data-original-evidence="yes">The public Feed Thumbnail resizer provides a browser-local 1280 × 720 canvas and exports a local image. That is useful for preparing a 16:9 video source, but it does not create a 32 × 32 badge or manage the Memberships upload flow.</p>
+            <p data-original-evidence="yes">The public downloader accepts standard watch, Shorts, live, embed, and bare video-ID inputs in the browser. It reports dimensions for direct image files that load. It cannot identify whether an image is a custom channel badge, a membership emoji, or a video thumbnail without the surrounding YouTube object context.</p>
+            <p data-original-evidence="yes">A creator can use a general image editor for a badge or emoji, but the first-party specification still matters. A square export that looks good at 480 × 480 may need a different silhouette at the 24-point display sizes described for membership emojis. That is a design test, not a reason to apply the video thumbnail canvas.</p>
+            <div class="member-callout">A 32 × 32 badge passing the Memberships minimum does not pass the video-thumbnail question. A 3840 × 2160 thumbnail passing the video rule does not make it a useful membership badge.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to this asset question</h2>
+            <p data-original-evidence="yes">The opened LightX YouTube Thumbnail Resizer page focuses on uploading, resizing, custom dimensions, pan and scale controls, and JPG or PNG download. Its practical 1280 × 720 preset supports video-thumbnail preparation, but it does not document YouTube Memberships badge or emoji specifications.</p>
+            <p data-original-evidence="yes">The opened Snappa YouTube thumbnail-size page focuses on 1280 × 720, 16:9, templates, and a YouTube upload discussion. It is a design reference for a large preview image, not first-party evidence for the 32 × 32 badge minimum or the 48–480 emoji range.</p>
+            <p data-original-evidence="yes">The reviewed Reddit question signals include a NewTubers post asking what membership badges are and how they display, a Letsplay discussion about custom emojis not appearing on one surface, and a PartneredYoutube post reporting how small comment badges can look. These are useful user questions, but they are not authority for the official file specifications or channel eligibility.</p>
+            <p data-original-evidence="yes">Direct requests to the selected Reddit pages returned 200 during this run. They are recorded as community question signals only; no Reddit observation is used to infer a membership conversion rate, display guarantee, or image-quality threshold.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and membership-asset questions</h2>
+            <h3>Is 32 × 32 a YouTube thumbnail size?</h3>
+            <p>It is the minimum dimension listed for a custom channel membership badge. It is not the regular video thumbnail recommendation.</p>
+            <h3>What size should a regular YouTube video thumbnail use?</h3>
+            <p>The reviewed custom-thumbnail page recommends 3840 × 2160 for videos, 16:9, JPG or PNG, and a 640 px minimum width for videos.</p>
+            <h3>What size should a custom membership emoji use?</h3>
+            <p>The Memberships page gives 48 × 48 to 480 × 480 as the preferred range, keeps the file under 1 MB, and says GIF files are displayed as static images.</p>
+            <h3>Can Feed Thumbnail upload membership badges?</h3>
+            <p>No. It can prepare and measure local images. It cannot sign in to YouTube Studio, verify membership eligibility, or upload a badge or emoji.</p>
+            <h3>Why do badges look smaller than the file I uploaded?</h3>
+            <p>The Memberships page describes display differences across mobile devices and computer monitors. A rendered badge or emoji can be much smaller than its source file; that is a display-context question, not evidence that the upload dimensions were changed.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Keep the object and its specification named</h2>
+            <p data-original-evidence="yes">The Memberships Help page supplies the badge and emoji specifications, file formats, file-size boundary, and device-display notes. The custom-thumbnail Help page supplies the separate regular-video image guidance. LightX, Snappa, Reddit, and Feed Thumbnail pages are comparison or implementation evidence, not substitutes for YouTube’s own object-specific documentation.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, membership enrollment, channel eligibility check, upload, or account-specific display test was used. This guide does not estimate membership revenue, conversion, reach, badge visibility on every surface, or performance impact.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/7544492?hl=en" rel="noopener">channel memberships levels and perks</a> and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">custom thumbnails</a>. Reviewed 2026-12-13.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
