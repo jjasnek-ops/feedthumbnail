@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for Made for Kids videos: keep the regular 16:9 source guidance separate from audience settings and dynamic thumbnail eligibility." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-made-for-kids/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Made for Kids Videos: Audience Setting Is Not a Canvas | Feed Thumbnail</title>
+    <style>
+      .kids-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .kids-figure img { display: block; width: 100%; height: auto; }
+      .kids-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .kids-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .kids-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .kids-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .kids-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .kids-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .kids-table { width: 100%; min-width: 760px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .kids-table th, .kids-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .kids-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .kids-table td { color: #56647a; font-size: 13px; }
+      .kids-table td strong { color: var(--ink); }
+      .kids-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .kids-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: kids-step; }
+      .kids-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: kids-step; }
+      .kids-steps li::before { content: counter(kids-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .kids-figure { padding: 9px; } .kids-grid { grid-template-columns: 1fr; } .kids-table th, .kids-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · AUDIENCE SETTING CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for Made for Kids videos: audience setting is not a canvas</h1>
+            <p class="answer-lede"><strong>There is no separate numeric thumbnail canvas just because a video is marked Made for Kids.</strong> The regular custom-thumbnail guidance still describes the image file: 16:9, JPG or PNG, a 640 px minimum width for videos, and a 3840 × 2160 recommendation. “Made for Kids” is an audience setting that changes features and eligibility around the video, not a replacement for the image dimensions.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, <a href="https://support.google.com/youtube/answer/9527654?hl=en" rel="noopener">Set your channel or video’s audience</a>, and <a href="https://support.google.com/youtube/answer/18997321?hl=en" rel="noopener">Use Dynamic Thumbnails</a>, reviewed 2026-12-14.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">What is the YouTube thumbnail size for Made for Kids content?</h2>
+            <div class="kids-grid">
+              <div><strong>Image source</strong><span>Use the regular video-thumbnail rule: 16:9, JPG or PNG, with YouTube’s current 3840 × 2160 recommendation and 640 px minimum width for videos.</span></div>
+              <div><strong>Audience field</strong><span>Choose Made for Kids or Not Made for Kids in YouTube Studio. This is a content-audience declaration, not a pixel dimension.</span></div>
+              <div><strong>Dynamic thumbnails</strong><span>The current Dynamic Thumbnails Help page says Made for Kids videos are not eligible for that feature.</span></div>
+            </div>
+            <p data-original-evidence="yes">The custom-thumbnail Help page and the audience Help page answer different questions. The first describes the image attached to a video. The second describes how a creator identifies the intended audience at channel or video level and what features can be restricted. Neither page introduces a Made for Kids-specific replacement for the regular thumbnail dimensions.</p>
+            <p data-original-evidence="yes">The audience page says that setting content as Made for Kids restricts or disables features including comments, cards or end screens, video watermarks, notification bells, personalized advertising, and other viewer or creator functions. Those are surface and feature outcomes; they do not change the width, height, aspect ratio, or file format of the thumbnail source.</p>
+            <p data-original-evidence="yes">The Dynamic Thumbnails page adds a separate eligibility boundary. It lists Made for Kids videos among the video types that are not eligible for Dynamic Thumbnails. A video can therefore have a correctly prepared custom thumbnail file and still be ineligible for a particular thumbnail experiment.</p>
+            <div class="kids-callout">Do three checks in order: identify the image object, validate the source file, then check the video’s audience and feature eligibility. Do not turn an audience label into a new pixel rule.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THE THREE-WAY SPLIT</div>
+            <h2 id="matrix-title">Keep dimensions, audience, and experiments separate</h2>
+            <p data-original-evidence="yes">A common upload mistake is to treat every warning near a YouTube video as an image warning. The first-party pages reviewed here describe three independent objects: the thumbnail file, the audience setting, and an optional experiment. Their controls may appear near each other in Studio, but they have different evidence and different failure modes.</p>
+            <div class="kids-table-wrap">
+              <table class="kids-table">
+                <thead><tr><th>Check</th><th>What it answers</th><th>What to record</th><th>What it does not prove</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Thumbnail source</strong></td><td>Can this image be prepared for a regular video thumbnail?</td><td>Width, height, ratio, format, bytes, and local export result</td><td>Audience classification or experiment access</td></tr>
+                  <tr><td><strong>Audience setting</strong></td><td>Is the video or channel marked Made for Kids?</td><td>Studio audience choice and any platform-set restriction</td><td>A different thumbnail size or a legal audience determination from the image alone</td></tr>
+                  <tr><td><strong>Dynamic Thumbnails</strong></td><td>Can this video use the current continuous optimization feature?</td><td>Video type, feature access, and current YouTube eligibility</td><td>That the local thumbnail is too small or visually poor</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="kids-figure">
+              <img src="/assets/youtube-thumbnail-size-made-for-kids.svg" alt="Diagram separating the 16 by 9 video thumbnail source from the Made for Kids audience setting and the Dynamic Thumbnails eligibility boundary." width="1200" height="680" />
+              <figcaption>Original local diagram. A source image, an audience declaration, and a feature-eligibility result are separate checks.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The diagram intentionally keeps the large 16:9 source on the left and the Studio audience setting in the middle. The red eligibility panel is not a claim that every Made for Kids video loses every thumbnail function; it records the narrower official statement that Made for Kids videos are not eligible for Dynamic Thumbnails.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to prepare and audit a Made for Kids thumbnail</h2>
+            <p data-original-evidence="yes">Start with the asset, not with the label. Feed Thumbnail can inspect a local image and prepare a browser-local 1280 × 720 working canvas. That canvas is a practical editing surface; it is not a replacement for YouTube’s current first-party 3840 × 2160 recommendation or a guarantee of Studio acceptance.</p>
+            <ol class="kids-steps">
+              <li>Identify the object as a regular video thumbnail, a Shorts thumbnail, a channel asset, or another image. Do not infer the object from a file name.</li>
+              <li>For a regular video, check the local file for a 16:9 ratio, JPG or PNG format, readable composition, and the dimensions and byte limit appropriate to the current YouTube upload flow.</li>
+              <li>In YouTube Studio, set the audience accurately at the channel or video level. A thumbnail image cannot decide whether content is Made for Kids.</li>
+              <li>After the authorized upload, verify the saved thumbnail and the audience status separately. A local green check proves only the local file check.</li>
+              <li>If you are planning Dynamic Thumbnails, check the current feature page before designing an experiment. Made for Kids videos are currently listed as ineligible for that feature.</li>
+            </ol>
+            <p data-original-evidence="yes">This workflow does not make an audience classification for a creator and does not provide legal advice. YouTube’s own audience page asks creators to identify the audience accurately and notes that its systems may override a setting in cases of error or abuse. If the audience status is unclear, use the platform’s guidance or qualified counsel rather than changing image dimensions as a workaround.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer can accept a local image, place it on a browser-local 1280 × 720 canvas, and export an image for inspection. It can help a creator prepare the regular video-thumbnail source; it cannot set a YouTube audience, verify a channel, or decide whether content is Made for Kids.</p>
+            <p data-original-evidence="yes">The public downloader can resolve supported video URL forms and report dimensions for direct image files that load. That is useful for comparing a downloaded thumbnail’s source geometry, but the image itself does not reveal the video’s audience setting or Dynamic Thumbnails eligibility.</p>
+            <p data-original-evidence="yes">No account-specific YouTube Studio action was used for this guide. There was no sign-in, audience change, thumbnail upload, feature experiment, appeal, or channel-eligibility test. The verified claims are limited to the public first-party documentation and the publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to this question</h2>
+            <p data-original-evidence="yes">The opened LightX YouTube Thumbnail Resizer page presents upload, resize, custom dimensions, pan and scale controls, and JPG or PNG download language. Its practical 1280 × 720 workflow helps prepare a large preview image, but it does not determine a YouTube audience setting or Dynamic Thumbnails eligibility.</p>
+            <p data-original-evidence="yes">The opened Snappa YouTube thumbnail-size page focuses on 1280 × 720, 16:9, templates, and the visual design workflow. It is useful for composition decisions, not first-party authority for Made for Kids classification or the current Dynamic Thumbnails restriction.</p>
+            <p data-original-evidence="yes">The reviewed Reddit thumbnail discussion signals show why creators ask about feature access and image tests in the same conversation. The community page is a question signal only; it is not used to infer an audience classification, a YouTube dimension rule, a feature guarantee, or a performance result.</p>
+            <p data-original-evidence="yes">Direct requests to the selected LightX, Snappa, Reddit, Feed Thumbnail, and YouTube Help pages returned HTTP 200 during this run. The public checks establish reachability, not endorsement or account-specific behavior.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and Made for Kids questions</h2>
+            <h3>Does Made for Kids require a different YouTube thumbnail size?</h3>
+            <p>No separate numeric canvas was found in the reviewed first-party documentation. Use the regular thumbnail guidance for the image object, then treat the audience setting as a separate Studio check.</p>
+            <h3>Can a Made for Kids video still have a custom thumbnail?</h3>
+            <p>This guide does not perform an account-specific upload. The official custom-thumbnail page and the audience page describe separate controls; a Made for Kids label should not be treated as a new pixel rule.</p>
+            <h3>Can Made for Kids videos use Dynamic Thumbnails?</h3>
+            <p>The current Dynamic Thumbnails Help page lists Made for Kids videos as not eligible. Check the current feature page because eligibility is a platform feature rule, not a local image measurement.</p>
+            <h3>Can the thumbnail image tell me whether a video is Made for Kids?</h3>
+            <p>No. An image can be colorful, family-friendly, or child-directed in appearance, but the audience setting is a separate creator and platform workflow. Do not classify an audience from pixels alone.</p>
+            <h3>What should I record in a local audit?</h3>
+            <p>Record the image width, height, ratio, format, bytes, export result, source URL if relevant, and the separate Studio audience and feature status. Keep the local file record separate from account actions.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Name the image rule and audience rule separately</h2>
+            <p data-original-evidence="yes">The custom-thumbnail Help page supplies the regular video-thumbnail source guidance. The audience Help page supplies the Made for Kids setting and feature restrictions. The Dynamic Thumbnails Help page supplies the current ineligibility note. These are three different first-party evidence paths and should remain separately cited in a production checklist.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as implementation or community comparison evidence only. No search volume, ranking, click-through rate, traffic, revenue, membership, reach, or experiment-performance estimate was made.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">custom thumbnails</a>, <a href="https://support.google.com/youtube/answer/9527654?hl=en" rel="noopener">audience settings</a>, and <a href="https://support.google.com/youtube/answer/18997321?hl=en" rel="noopener">Dynamic Thumbnails</a>. Reviewed 2026-12-14.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>

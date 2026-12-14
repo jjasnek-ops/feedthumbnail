@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube thumbnail size and Made for Kids status</title>
+  <desc id="desc">A diagram separating the 16 by 9 video thumbnail source from the Made for Kids audience setting and the dynamic thumbnail eligibility boundary.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7fbff"/>
+      <stop offset="1" stop-color="#eaf1ff"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ff8d74"/>
+      <stop offset="1" stop-color="#ff5f69"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d8f5e8"/>
+      <stop offset="1" stop-color="#bce8d2"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#64748b" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="680" rx="34" fill="url(#bg)"/>
+  <text x="64" y="72" fill="#132238" font-family="Arial, sans-serif" font-size="28" font-weight="800">YOUTUBE THUMBNAIL SIZE ≠ AUDIENCE SETTING</text>
+  <text x="64" y="108" fill="#5d6b80" font-family="Arial, sans-serif" font-size="17">Made for Kids changes feature eligibility; it does not create a second thumbnail canvas.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="160" width="490" height="392" rx="24" fill="#ffffff"/>
+    <rect x="92" y="190" width="434" height="244" rx="12" fill="#14253b"/>
+    <rect x="112" y="210" width="394" height="204" rx="8" fill="url(#coral)"/>
+    <circle cx="196" cy="287" r="46" fill="#ffe2c7"/>
+    <path d="M162 373c14-46 109-48 137 0" fill="#132238" opacity=".9"/>
+    <path d="M272 268h153v56H272z" fill="#ffffff" opacity=".9"/>
+    <text x="288" y="302" fill="#132238" font-family="Arial, sans-serif" font-size="25" font-weight="900">YOUR HOOK</text>
+    <text x="92" y="474" fill="#132238" font-family="Arial, sans-serif" font-size="17" font-weight="800">REGULAR VIDEO IMAGE</text>
+    <text x="92" y="507" fill="#5d6b80" font-family="Arial, sans-serif" font-size="16">16:9 · 3840 × 2160 guidance · JPG or PNG</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="584" y="160" width="250" height="392" rx="24" fill="#ffffff"/>
+    <rect x="612" y="190" width="194" height="66" rx="12" fill="url(#mint)"/>
+    <circle cx="645" cy="223" r="17" fill="#2f9567"/>
+    <path d="m637 223 6 6 11-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="675" y="219" fill="#1d513b" font-family="Arial, sans-serif" font-size="15" font-weight="800">AUDIENCE</text>
+    <text x="675" y="240" fill="#1d513b" font-family="Arial, sans-serif" font-size="15" font-weight="800">MADE FOR KIDS</text>
+    <text x="612" y="305" fill="#132238" font-family="Arial, sans-serif" font-size="19" font-weight="800">A Studio setting</text>
+    <text x="612" y="337" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">It can restrict comments,</text>
+    <text x="612" y="362" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">cards, end screens, and</text>
+    <text x="612" y="387" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">personalized advertising.</text>
+    <path d="M630 437h160" stroke="#dce2eb" stroke-width="2"/>
+    <text x="612" y="478" fill="#ff665f" font-family="Arial, sans-serif" font-size="15" font-weight="800">NOT A PIXEL RULE</text>
+    <text x="612" y="509" fill="#5d6b80" font-family="Arial, sans-serif" font-size="14">Keep object checks separate.</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="864" y="160" width="272" height="392" rx="24" fill="#ffffff"/>
+    <circle cx="1000" cy="245" r="55" fill="#ffe8e4"/>
+    <path d="M972 216 1028 272M1028 216 972 272" stroke="#e6555d" stroke-width="12" stroke-linecap="round"/>
+    <text x="900" y="348" fill="#132238" font-family="Arial, sans-serif" font-size="19" font-weight="800">DYNAMIC THUMBNAILS</text>
+    <text x="900" y="383" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">Official eligibility note:</text>
+    <text x="900" y="410" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">Made for Kids videos are</text>
+    <text x="900" y="435" fill="#e6555d" font-family="Arial, sans-serif" font-size="15" font-weight="800">not eligible.</text>
+    <path d="M900 471h198" stroke="#dce2eb" stroke-width="2"/>
+    <text x="900" y="508" fill="#5d6b80" font-family="Arial, sans-serif" font-size="14">Eligibility ≠ image dimensions.</text>
+  </g>
+
+  <path d="M554 356h30M834 356h30" stroke="#8090a7" stroke-width="4" stroke-linecap="round"/>
+  <path d="m574 346 12 10-12 10M854 346l12 10-12 10" fill="none" stroke="#8090a7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="620" fill="#68758a" font-family="Arial, sans-serif" font-size="15">Original Feed Thumbnail diagram · source dimensions, audience status, and feature eligibility are three different checks.</text>
+</svg>
