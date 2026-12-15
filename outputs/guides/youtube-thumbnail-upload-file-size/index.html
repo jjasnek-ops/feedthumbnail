@@ -46,8 +46,9 @@
           <section class="guide-hero" aria-labelledby="article-title">
             <div class="eyebrow">UPLOAD LIMITS · FIELD NOTE</div>
             <h1 id="article-title">Which YouTube thumbnail file size limit applies to your upload?</h1>
-            <p class="answer-lede"><strong>Use the upload device and content type together.</strong> YouTube Help lists a 2 MB limit for video thumbnails uploaded on mobile, 10 MB for podcast thumbnails uploaded on mobile, and 50 MB for video, Shorts, and podcast thumbnails uploaded on desktop. Its current help page says custom Shorts thumbnails can only be added in YouTube Studio on a computer.</p>
-            <p class="source-line">Official source: <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube - Computer - YouTube Help</a>, “Image size &amp; resolution”; reviewed 2026-09-30.</p>
+            <p class="answer-lede"><strong>Use the upload device and content type together.</strong> The current YouTube Help page lists a 50 MB limit for video thumbnails uploaded on mobile, 10 MB for podcast thumbnails uploaded on mobile, and 50 MB for video, Shorts, and podcast thumbnails uploaded on desktop. Its current help page says custom Shorts thumbnails can only be added in YouTube Studio on a computer.</p>
+            <p class="source-line">Official source: <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube - YouTube Help</a>, “Image size &amp; resolution”; reviewed 2026-12-15.</p>
+            <p class="source-line"><strong>Documentation update:</strong> the current mobile video row is 50 MB. See the <a href="/guides/youtube-thumbnail-size-mobile-limit-update/">2026 file-limit update</a> for the route comparison and the local resizer correction.</p>
           </section>
 
           <section class="guide-section" aria-labelledby="limits-title" id="official-upload-limits">
@@ -58,13 +59,13 @@
               <table class="limit-table">
                 <thead><tr><th scope="col">Upload context</th><th scope="col">YouTube Help file-size guidance</th><th scope="col">What the page specifies</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Mobile · video thumbnail</th><td><strong>Under 2 MB</strong></td><td>Mobile video-thumbnail upload.</td></tr>
+                  <tr><th scope="row">Mobile · video thumbnail</th><td><strong>Under 50 MB</strong></td><td>Mobile video-thumbnail upload.</td></tr>
                   <tr><th scope="row">Mobile · podcast thumbnail</th><td><strong>Under 10 MB</strong></td><td>Mobile podcast-thumbnail upload.</td></tr>
                   <tr><th scope="row">Desktop · video, Shorts, or podcast thumbnail</th><td><strong>Under 50 MB</strong></td><td>The desktop row names all three thumbnail types.</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="source-line">Source for every row: <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">YouTube Help</a>, “Image size &amp; resolution”; reviewed 2026-09-30. The help page also recommends square artwork for podcast playlists and a 9:16 ratio for Shorts.</p>
+            <p class="source-line">Source for every row: <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">YouTube Help</a>, “Image size &amp; resolution”; reviewed 2026-12-15. The current page also recommends square artwork for podcast playlists and a 9:16 ratio for Shorts.</p>
           </section>
 
           <section class="guide-section" aria-labelledby="route-title" id="source-backed-route">
@@ -76,7 +77,7 @@
               <figcaption>Original route diagram based on the device-and-thumbnail-type rows in YouTube Help.</figcaption>
             </figure>
             <ol class="route-steps">
-              <li><span><strong>For a regular video thumbnail uploaded from a phone,</strong> check the mobile video row. Our local resizer is designed around that under-2-MB check and exports a JPG from its 16:9 canvas.</span></li>
+              <li><span><strong>For a regular video thumbnail uploaded from a phone,</strong> check the mobile video row. Our local resizer now uses that under-50-MB check and exports a JPG from its 16:9 canvas.</span></li>
               <li><span><strong>For a regular video thumbnail uploaded from a computer,</strong> use the desktop row. The official file-size ceiling is different from the mobile video value; a small file is allowed by that size rule, but the ceiling itself is not a quality target.</span></li>
               <li><span><strong>For podcast artwork,</strong> use the podcast row for the device you will upload from. YouTube Help recommends a 1:1 image for podcast playlists; the Feed Thumbnail resizer is a 16:9 video-thumbnail tool, so it is not a podcast-artwork preset.</span></li>
               <li><span><strong>For a Shorts thumbnail,</strong> the current YouTube Help page says adding a custom one is available in YouTube Studio on a computer, and its desktop size row includes Shorts. The same page separately recommends a 9:16 ratio.</span></li>
@@ -89,7 +90,7 @@
             <div class="section-kicker">CREATOR QUESTIONS</div>
             <h2 id="questions-title">Which file-size question should you ask?</h2>
             <div class="faq-grid">
-              <details open><summary>Is 2 MB the limit for every YouTube thumbnail?</summary><p>No. YouTube Help separates mobile from desktop uploads and also lists a different mobile limit for podcast thumbnails. Pick the row that matches both the upload device and the content type.</p></details>
+              <details open><summary>Is 50 MB the limit for every YouTube thumbnail?</summary><p>No. The current YouTube Help page separates mobile from desktop uploads and lists a different 10 MB mobile limit for podcast thumbnails. Pick the row that matches both the upload device and the content type.</p></details>
               <details><summary>Can I add a custom Shorts thumbnail from my phone?</summary><p>The current YouTube Help page says custom Shorts thumbnails are currently only available to add in YouTube Studio on a computer. Its desktop file-size row includes Shorts.</p></details>
               <details><summary>Does “under the limit” guarantee that YouTube will accept my image?</summary><p>No. A local file-size check only checks file size. Review YouTube Help’s separate image-size, format, aspect-ratio, account, and upload instructions for your situation.</p></details>
             </div>

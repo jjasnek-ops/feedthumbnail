@@ -1,7 +1,7 @@
 (() => {
   const TARGET_WIDTH = 1280;
   const TARGET_HEIGHT = 720;
-  const MOBILE_LIMIT_BYTES = 2 * 1024 * 1024;
+  const MOBILE_LIMIT_BYTES = 50 * 1024 * 1024;
   const QUALITY_STEPS = [0.92, 0.84, 0.76, 0.68, 0.60, 0.52, 0.44, 0.36, 0.28, 0.20, 0.14];
 
   const input = document.getElementById('resizerImage');
@@ -158,7 +158,7 @@
 
     const underLimit = chosenBlob.size <= MOBILE_LIMIT_BYTES;
     outputSize.textContent = formatBytes(chosenBlob.size);
-    outputCheck.textContent = underLimit ? 'Under 2 MB' : 'Still over 2 MB';
+    outputCheck.textContent = underLimit ? 'Under 50 MB' : 'Still over 50 MB';
     outputCheck.dataset.tone = underLimit ? 'good' : 'warn';
     setStatus(underLimit ? `Ready to save. Local quality setting: ${Math.round(chosenQuality * 100)}%.` : 'The lowest tested quality is still over the mobile limit.', underLimit ? 'success' : 'error');
 

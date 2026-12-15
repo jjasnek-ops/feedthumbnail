@@ -16,7 +16,7 @@
   <rect class="card" x="400" y="151" width="248" height="88" rx="16"/><text class="body dark" x="424" y="187">Podcast artwork</text><text class="small muted" x="424" y="213">Help recommends square art</text>
   <rect class="card" x="400" y="265" width="248" height="88" rx="16"/><text class="body dark" x="424" y="301">Shorts thumbnail</text><text class="small muted" x="424" y="327">Add it in Studio on a computer</text>
   <path class="line" d="M648 81h38m0 0v-27h33m-33 27v28h33M648 195h38m0 0v-27h33m-33 27v28h33M648 309h71"/>
-  <rect class="card" x="719" y="20" width="443" height="104" rx="16"/><text class="label coral" x="743" y="49">MOBILE · VIDEO</text><text class="head dark" x="743" y="84">Under 2 MB</text><text class="small muted" x="930" y="83">YouTube Help</text>
+  <rect class="card" x="719" y="20" width="443" height="104" rx="16"/><text class="label coral" x="743" y="49">MOBILE · VIDEO</text><text class="head dark" x="743" y="84">Under 50 MB</text><text class="small muted" x="930" y="83">YouTube Help</text>
   <rect class="card" x="719" y="134" width="443" height="104" rx="16"/><text class="label coral" x="743" y="163">MOBILE · PODCAST</text><text class="head dark" x="743" y="198">Under 10 MB</text><text class="small muted" x="930" y="197">YouTube Help</text>
   <rect class="card" x="719" y="248" width="443" height="104" rx="16"/><text class="label coral" x="743" y="277">DESKTOP · VIDEO, SHORTS, PODCAST</text><text class="head dark" x="743" y="312">Under 50 MB</text><text class="small muted" x="930" y="311">YouTube Help</text>
   <rect x="38" y="404" width="1124" height="70" rx="15" fill="#fff3ee" stroke="#ffd4c9" stroke-width="2"/>

@@ -77,7 +77,7 @@
               <table class="banner-table">
                 <thead><tr><th>Asset</th><th>First-party dimensions and ratio</th><th>Upload or display boundary</th><th>Do not infer</th></tr></thead>
                 <tbody>
-                  <tr><td><strong>Regular video thumbnail</strong></td><td>3840 × 2160 recommended; 16:9; minimum width 640 px for videos.</td><td>JPG or PNG guidance; mobile video thumbnail limit 2 MB and desktop limit 50 MB on the reviewed page.</td><td>Do not use its 16:9 canvas as the channel banner's safe area.</td></tr>
+                  <tr><td><strong>Regular video thumbnail</strong></td><td>3840 × 2160 recommended; 16:9; minimum width 640 px for videos.</td><td>JPG or PNG guidance; current mobile video thumbnail limit 50 MB and desktop limit 50 MB.</td><td>Do not use its 16:9 canvas as the channel banner's safe area.</td></tr>
                   <tr><td><strong>Channel banner</strong></td><td>Minimum 2048 × 1152 at 16:9; 2560 × 1440 recommended, especially for TV.</td><td>1235 × 338 safe area at the minimum dimension; 6 MB or smaller; crop changes across devices.</td><td>Do not assume the whole 2560 × 1440 image will be visible on mobile or desktop.</td></tr>
                   <tr><td><strong>Profile picture</strong></td><td>Square or round visual; the branding page says it renders at 98 × 98 px.</td><td>JPG, GIF, BMP, or PNG; no animated GIF; no more than 15 MB.</td><td>Do not use a profile icon as a banner-safe-area measurement.</td></tr>
                   <tr><td><strong>Video watermark</strong></td><td>Minimum 150 × 150 px; square.</td><td>Less than 1 MB; display timing is configured separately.</td><td>Do not treat the watermark minimum as a thumbnail or banner export preset.</td></tr>
@@ -86,7 +86,7 @@
               </table>
             </div>
             <p data-original-evidence="yes">The table keeps four image jobs visible at once: video preview, channel background, profile identity, and video watermark. The fact that the branding page lists a 98 × 98 rendered profile picture and a square 150 × 150 watermark is a reminder that “YouTube image size” is not one universal preset. The upload control and display surface decide which measurement matters.</p>
-            <p data-original-evidence="yes">The video page has its own device-dependent byte limits: the reviewed page says 2 MB for video thumbnails on mobile and 50 MB for video, Shorts, and podcast thumbnails on desktop. The banner page gives a different 6 MB or smaller boundary. These limits cannot be compared as if they were interchangeable compression targets because they belong to different upload workflows.</p>
+            <p data-original-evidence="yes">The video page has its own device-dependent byte limits: the current page says 50 MB for video thumbnails on mobile and 50 MB for video, Shorts, and podcast thumbnails on desktop. The banner page gives a different 6 MB or smaller boundary. These limits cannot be compared as if they were interchangeable compression targets because they belong to different upload workflows.</p>
             <p data-original-evidence="yes">For a banner, plan the full canvas and then design the center first. For a video thumbnail, plan the frame that must read as a small preview and then test it in the watch and embedded-player contexts. A large source file does not remove the need to test the rendered surface.</p>
           </section>
 
