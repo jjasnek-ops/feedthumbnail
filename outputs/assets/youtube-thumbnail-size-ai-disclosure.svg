@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube thumbnail size and AI disclosure boundary</title>
+  <desc id="desc">A diagram separating the custom thumbnail image specification, AI-assisted thumbnail production help, and disclosure of realistic AI-generated or meaningfully altered video content.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f7fbff"/><stop offset="1" stop-color="#eaf1ff"/></linearGradient>
+    <linearGradient id="blue" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#6c91ff"/><stop offset="1" stop-color="#4968de"/></linearGradient>
+    <linearGradient id="mint" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#d8f5e8"/><stop offset="1" stop-color="#bce8d2"/></linearGradient>
+    <linearGradient id="coral" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ff8d74"/><stop offset="1" stop-color="#ff5f69"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#64748b" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1200" height="680" rx="34" fill="url(#bg)"/>
+  <text x="64" y="70" fill="#132238" font-family="Arial, sans-serif" font-size="28" font-weight="800">YOUTUBE THUMBNAIL SIZE ≠ AI DISCLOSURE</text>
+  <text x="64" y="106" fill="#5d6b80" font-family="Arial, sans-serif" font-size="17">The image file, production assistance, and video content are separate checks.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="64" y="155" width="330" height="390" rx="24" fill="#ffffff"/>
+    <rect x="94" y="190" width="270" height="152" rx="12" fill="#14253b"/>
+    <rect x="110" y="206" width="238" height="120" rx="8" fill="url(#blue)"/>
+    <circle cx="165" cy="258" r="28" fill="#ffe2c7"/>
+    <path d="M142 303c13-32 63-33 80 0" fill="#132238" opacity=".9"/>
+    <text x="232" y="265" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="900">HOOK</text>
+    <text x="94" y="387" fill="#132238" font-family="Arial, sans-serif" font-size="19" font-weight="800">IMAGE FILE</text>
+    <text x="94" y="421" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">3840 × 2160 guidance</text>
+    <text x="94" y="446" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">16:9 · JPG or PNG</text>
+    <path d="M94 480h270" stroke="#dce2eb" stroke-width="2"/>
+    <text x="94" y="516" fill="#2f4c9b" font-family="Arial, sans-serif" font-size="14" font-weight="800">SIZE CHECK</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="435" y="155" width="330" height="390" rx="24" fill="#ffffff"/>
+    <circle cx="600" cy="247" r="58" fill="url(#mint)"/>
+    <path d="M571 249h58M600 220v58" stroke="#2f9567" stroke-width="10" stroke-linecap="round"/>
+    <text x="465" y="355" fill="#132238" font-family="Arial, sans-serif" font-size="19" font-weight="800">AI THUMBNAIL HELP</text>
+    <text x="465" y="389" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">Official example: production</text>
+    <text x="465" y="414" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">assistance can create or</text>
+    <text x="465" y="439" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">improve a thumbnail.</text>
+    <rect x="465" y="475" width="270" height="40" rx="20" fill="#e7f4d4"/>
+    <text x="513" y="500" fill="#466c23" font-family="Arial, sans-serif" font-size="14" font-weight="800">NOT A PIXEL RULE</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="806" y="155" width="330" height="390" rx="24" fill="#ffffff"/>
+    <circle cx="971" cy="247" r="58" fill="#ffe8e4"/>
+    <path d="M940 218 1002 280M1002 218 940 280" stroke="#e6555d" stroke-width="11" stroke-linecap="round"/>
+    <text x="836" y="355" fill="#132238" font-family="Arial, sans-serif" font-size="19" font-weight="800">REALISTIC VIDEO CONTENT</text>
+    <text x="836" y="389" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">Realistic AI generation or</text>
+    <text x="836" y="414" fill="#5d6b80" font-family="Arial, sans-serif" font-size="15">meaningful alteration is a</text>
+    <text x="836" y="439" fill="#e6555d" font-family="Arial, sans-serif" font-size="15" font-weight="800">separate disclosure check.</text>
+    <rect x="836" y="475" width="270" height="40" rx="20" fill="#fff1eb"/>
+    <text x="904" y="500" fill="#8c4d40" font-family="Arial, sans-serif" font-size="14" font-weight="800">CONTENT CHECK</text>
+  </g>
+
+  <path d="M394 350h41M765 350h41" stroke="#8090a7" stroke-width="4" stroke-linecap="round"/>
+  <path d="m421 340 12 10-12 10M792 340l12 10-12 10" fill="none" stroke="#8090a7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="620" fill="#68758a" font-family="Arial, sans-serif" font-size="15">Original Feed Thumbnail diagram · an AI-assisted thumbnail workflow does not supply a disclosure decision for the video.</text>
+</svg>

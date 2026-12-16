@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size and AI disclosure are separate checks: keep the custom image specification separate from YouTube's disclosure guidance for realistic AI-generated or meaningfully altered video content." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-ai-disclosure/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size and AI Disclosure: A Thumbnail Is Not the Video Label | Feed Thumbnail</title>
+    <style>
+      .ai-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .ai-figure img { display: block; width: 100%; height: auto; }
+      .ai-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .ai-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .ai-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .ai-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .ai-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .ai-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .ai-table { width: 100%; min-width: 760px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .ai-table th, .ai-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .ai-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .ai-table td { color: #56647a; font-size: 13px; }
+      .ai-table td strong { color: var(--ink); }
+      .ai-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .ai-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: ai-step; }
+      .ai-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: ai-step; }
+      .ai-steps li::before { content: counter(ai-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .ai-figure { padding: 9px; } .ai-grid { grid-template-columns: 1fr; } .ai-table th, .ai-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · AI DISCLOSURE CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size and AI disclosure: a thumbnail is not the video label</h1>
+            <p class="answer-lede"><strong>Keep two questions separate.</strong> YouTube’s custom-thumbnail page describes the image file: 3840 × 2160 for videos as a recommendation, 16:9, JPG or PNG, and a 640 px minimum width for videos. Its AI-disclosure page separately addresses realistic AI-generated or meaningfully altered video content. The AI page lists production assistance such as creating or improving a thumbnail among examples creators do not have to disclose by itself.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a> and <a href="https://support.google.com/youtube/answer/14328491?hl=en" rel="noopener">Disclosing use of GenAI content</a>, reviewed 2026-12-16.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Does an AI-generated thumbnail change the YouTube thumbnail size?</h2>
+            <div class="ai-grid">
+              <div><strong>Image rule</strong><span>Use the regular object-specific thumbnail guidance: 3840 × 2160 recommendation for videos, 16:9, JPG or PNG, and a 640 px minimum width for videos.</span></div>
+              <div><strong>Thumbnail assistance</strong><span>YouTube’s AI page lists production assistance such as creating or improving a thumbnail among examples creators do not have to disclose by itself.</span></div>
+              <div><strong>Video content</strong><span>Realistic AI-generated or meaningfully altered video content is a separate disclosure question in YouTube Studio.</span></div>
+            </div>
+            <p data-original-evidence="yes">The custom-thumbnail Help page and the AI-disclosure Help page describe different controls. The first tells a creator how to prepare and add a custom image. The second explains when realistic AI-generated or meaningfully altered content in the video must be disclosed. Neither page introduces an AI-specific pixel canvas for a thumbnail.</p>
+            <p data-original-evidence="yes">YouTube’s AI page includes “production assistance, like using generative AI tools to create or improve a video outline, script, thumbnail, title or infographic” among examples creators do not have to disclose. The wording is about production assistance; it is not a promise that every video containing AI-generated or meaningfully altered footage is exempt.</p>
+            <p data-original-evidence="yes">The same AI page says creators must disclose realistic AI-generated or meaningfully altered content when it appears realistic, with examples such as making a real person appear to say or do something they did not, altering footage of a real event or place, or generating a realistic scene that did not occur. Those examples concern the video’s content and viewer interpretation, not the thumbnail’s width or height.</p>
+            <div class="ai-callout">An AI-assisted thumbnail can pass a local size check and still require a separate review of the video. A disclosure decision cannot be inferred from the thumbnail file, its pixels, or its file name.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THE THREE-WAY SPLIT</div>
+            <h2 id="matrix-title">Keep file, assistance, and content in separate rows</h2>
+            <p data-original-evidence="yes">Creators often see the thumbnail control near title, description, audience, and altered-content controls in Studio. That proximity can make an image check look like a policy decision. The first-party pages support a more useful separation.</p>
+            <div class="ai-table-wrap">
+              <table class="ai-table">
+                <thead><tr><th>Check</th><th>Current first-party evidence</th><th>What to record</th><th>What it does not prove</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Thumbnail file</strong></td><td>Video recommendation 3840 × 2160; 16:9; JPG or PNG; 640 px minimum width for videos</td><td>Width, height, ratio, format, bytes, export result</td><td>Whether AI disclosure is required</td></tr>
+                  <tr><td><strong>AI production assistance</strong></td><td>Creating or improving a thumbnail is listed as production assistance that creators do not have to disclose by itself</td><td>Which tool made or edited the image and whether the video itself was changed</td><td>A blanket exemption for realistic altered video content</td></tr>
+                  <tr><td><strong>Video disclosure</strong></td><td>Realistic AI-generated or meaningfully altered video content may require disclosure</td><td>What the video depicts, how it was generated or altered, and the Studio disclosure state</td><td>A new thumbnail dimension or a local export failure</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="ai-figure">
+              <img src="/assets/youtube-thumbnail-size-ai-disclosure.svg" alt="Diagram separating the YouTube thumbnail image specification, AI-assisted thumbnail production help, and disclosure of realistic AI-generated or meaningfully altered video content." width="1200" height="680" />
+              <figcaption>Original local diagram. The thumbnail file, production assistance, and video disclosure are three different evidence paths.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The visual does not label a thumbnail as safe or unsafe. It shows why a local image tool cannot decide a video disclosure question: the image file is one object, the editing assistance is another record, and the content shown in the video is the disclosure subject described by the AI Help page.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="scenarios-title" id="scenarios">
+            <div class="section-kicker">PRACTICAL SCENARIOS</div>
+            <h2 id="scenarios-title">When the thumbnail and video checks diverge</h2>
+            <p data-original-evidence="yes"><strong>Scenario one: AI helps with a thumbnail only.</strong> A creator uses a generative tool to remove a background, propose a title treatment, or improve a thumbnail composition, while the video itself contains ordinary recorded footage. YouTube’s AI page names thumbnail production assistance among examples creators do not have to disclose by itself. The image still needs to follow custom-thumbnail guidance and Community Guidelines.</p>
+            <p data-original-evidence="yes"><strong>Scenario two: the video contains a realistic synthetic scene.</strong> The creator uploads an ordinary 16:9 thumbnail, but the video includes a realistic AI-generated place, event, or person. The thumbnail’s correct size does not answer the altered-content question. Review the AI disclosure guidance and the actual video content separately.</p>
+            <p data-original-evidence="yes"><strong>Scenario three: the thumbnail itself misrepresents the video.</strong> A file can have valid pixels and still create a misleading viewer expectation. This guide does not create a new policy test; it points back to YouTube’s thumbnail Community Guidelines and the content-disclosure guidance rather than treating dimensions as a policy clearance.</p>
+            <p data-original-evidence="yes"><strong>Scenario four: Ask Studio suggests an image.</strong> Ask Studio is a product workflow for suggestions, while the AI disclosure page is a policy and labeling workflow. The generated-suggestion route does not change the final image’s width, ratio, format, or the need to review the video’s actual content.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to audit an AI-assisted thumbnail without mixing evidence</h2>
+            <ol class="ai-steps">
+              <li>Identify the object: regular video thumbnail, Shorts thumbnail, podcast playlist art, or another YouTube image.</li>
+              <li>Measure the final image locally: width, height, ratio, format, bytes, and the export that will be handed to Studio.</li>
+              <li>Record the production path: hand-edited, AI-assisted, Ask Studio suggestion, or a combination. Do not treat the tool name as a disclosure result.</li>
+              <li>Review the video itself for realistic AI-generated or meaningfully altered content. Use YouTube’s current disclosure guidance for the account action.</li>
+              <li>Keep the local file audit and the authorized Studio disclosure state as two separate records. Do not publish private prompts, credentials, or account screenshots.</li>
+            </ol>
+            <p data-original-evidence="yes">Feed Thumbnail can prepare and measure a local image, but it cannot see the video timeline, determine whether a realistic scene was generated, sign in to YouTube Studio, or submit an AI-use disclosure. A local green check proves only the local image facts that were measured.</p>
+            <p data-original-evidence="yes">This workflow also avoids a common overcorrection: adding an “AI” badge to a thumbnail is not the same as using YouTube’s disclosure control, and omitting a badge does not establish that a disclosure is unnecessary. The official setting and the actual video content remain the relevant account-side evidence.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It does not upload the image, inspect the video, or connect the export to a channel’s disclosure state.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. A downloaded image cannot reveal whether the source video contains realistic synthetic footage, whether Ask Studio generated it, or whether a creator selected a disclosure option.</p>
+            <p data-original-evidence="yes">No account-specific YouTube Studio action was used for this guide. There was no sign-in, upload, altered-content disclosure, appeal, feature test, or channel-eligibility test. The verified claims are limited to public first-party documentation and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the AI question</h2>
+            <p data-original-evidence="yes">The opened LightX YouTube Thumbnail Resizer page focuses on upload, resize, custom dimensions, pan and scale controls, and JPG/PNG download. It is a useful image-preparation comparison, but it does not provide YouTube’s disclosure guidance or inspect a video’s altered-content state.</p>
+            <p data-original-evidence="yes">The opened Snappa YouTube thumbnail-size page focuses on 1280 × 720, 16:9, templates, and visual design workflow. It helps explain the image-production layer, not the first-party distinction between thumbnail assistance and realistic altered video content.</p>
+            <p data-original-evidence="yes">The reviewed Reddit signals include a YouTubeCreators discussion that quotes the official production-assistance example and a PartneredYoutube discussion about an AI thumbnail-generation feature. They are community question signals only; they are not used to decide disclosure, image dimensions, or content policy.</p>
+            <p data-original-evidence="yes">Direct requests to the selected YouTube Help, Feed Thumbnail, LightX, Snappa, and Reddit pages returned HTTP 200 during this run. Reachability is evidence that the pages were inspected, not an account-specific test or policy endorsement.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and AI questions</h2>
+            <h3>Does using AI to make a thumbnail change the YouTube thumbnail size?</h3>
+            <p>No. Use the object-specific thumbnail dimensions and file rules. The AI tool used to produce the image does not create a new pixel canvas.</p>
+            <h3>Do I have to disclose that AI helped make my thumbnail?</h3>
+            <p>YouTube’s AI Help page lists production assistance such as creating or improving a thumbnail among examples creators do not have to disclose by itself. Review the actual video separately for realistic AI-generated or meaningfully altered content.</p>
+            <h3>What if my AI thumbnail shows a realistic person who was not in the video?</h3>
+            <p>This guide does not make an account-side policy determination. Treat the thumbnail’s image audit and the video’s disclosure review as separate questions, and follow YouTube’s current official guidance for the content shown.</p>
+            <h3>Can Feed Thumbnail tell whether I need the altered-content setting?</h3>
+            <p>No. It can measure a local image. It cannot inspect the full video, sign in to Studio, or submit a disclosure.</p>
+            <h3>Does adding an AI badge to the thumbnail count as disclosure?</h3>
+            <p>Do not treat a graphic label in an image as a substitute for YouTube’s account-side disclosure control. The relevant question is the actual video content and the current Studio workflow.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Keep the image source and content source named</h2>
+            <p data-original-evidence="yes">The custom-thumbnail Help page supplies the regular video image recommendation, minimum width, formats, aspect ratio, route-specific file limits, and thumbnail-policy boundary. The AI-disclosure Help page supplies the distinction between production assistance and realistic AI-generated or meaningfully altered video content. These pages answer different questions and should remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, disclosure rate, or upload-success estimate was made. No account-specific YouTube upload or disclosure action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">custom thumbnails</a> and <a href="https://support.google.com/youtube/answer/14328491?hl=en" rel="noopener">disclosing use of GenAI content</a>, reviewed 2026-12-16.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
