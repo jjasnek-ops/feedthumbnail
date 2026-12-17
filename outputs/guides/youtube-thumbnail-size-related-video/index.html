@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for Related Video links: the Shorts player link is a surface setting, while the linked video keeps its own thumbnail and upload rules." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-related-video/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Related Video Links: No New Canvas | Feed Thumbnail</title>
+    <style>
+      .rv-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .rv-figure img { display: block; width: 100%; height: auto; }
+      .rv-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .rv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .rv-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .rv-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .rv-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .rv-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .rv-table { width: 100%; min-width: 760px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .rv-table th, .rv-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .rv-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .rv-table td { color: #56647a; font-size: 13px; }
+      .rv-table td strong { color: var(--ink); }
+      .rv-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .rv-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: rv-step; }
+      .rv-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: rv-step; }
+      .rv-steps li::before { content: counter(rv-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .rv-figure { padding: 9px; } .rv-grid { grid-template-columns: 1fr; } .rv-table th, .rv-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · RELATED VIDEO SURFACE CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for Related Video links: no new canvas</h1>
+            <p class="answer-lede"><strong>Keep the link and the image separate.</strong> YouTube’s Related Video setting adds a clickable link in the Shorts player to content from the same channel. It does not ask you to upload a second thumbnail for that link. Audit the Short and its player surface as one object, then audit the linked video, Short, or live content using that item’s own thumbnail and visibility rules.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/14075157?hl=en" rel="noopener">Add a related video to your YouTube Shorts</a>, <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-17.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">What does Related Video change about YouTube thumbnail size?</h2>
+            <div class="rv-grid">
+              <div><strong>Short source</strong><span>The Short has its own video and thumbnail workflow. Its selected frame or custom image is not replaced by the link setting.</span></div>
+              <div><strong>Player link</strong><span>Related Video is a clickable link below the channel handle in the Shorts player. YouTube does not describe it as a second image upload.</span></div>
+              <div><strong>Linked content</strong><span>The selected video, Short, or live content keeps its own identity, visibility, and thumbnail evidence. Review that object separately.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube’s Related Video Help page says that a creator can add a related video after uploading a Short. The feature can showcase Videos, Shorts, and Live in the Shorts player, and viewers see a clickable link below the channel handle. The page does not introduce a Related Video image file, pixel dimension, or upload canvas.</p>
+            <p data-original-evidence="yes">YouTube’s edit-settings page describes Related Video as a video from the channel that appears as a link in the Shorts player to direct viewers to other YouTube content. It also says that Videos, Shorts, and Live content can be linked. That object relationship is different from replacing the Short’s source image or creating a new thumbnail asset for the player control.</p>
+            <p data-original-evidence="yes">The useful answer to a YouTube thumbnail size question is therefore conditional: measure the Short’s own image as a Short asset, measure the linked item according to its own object type, and record the link as a Studio setting. Do not invent a 1:1, 16:9, 9:16, or 1280 × 720 rule for the link itself.</p>
+            <div class="rv-callout">A Related Video link can change how viewers move from a Short to another piece of channel content. It does not create a new thumbnail file that Feed Thumbnail can resize or that Studio asks you to upload.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE OBJECTS, THREE CHECKS</div>
+            <h2 id="matrix-title">Do not merge the Short, the link, and the linked item</h2>
+            <p data-original-evidence="yes">The Related Video control is easy to confuse with a thumbnail because it appears in the same creator workflow as title, audience, and thumbnail settings. The first-party wording supports a three-row audit instead: the Short is the source content, Related Video is the navigation setting, and the selected content is a second YouTube object.</p>
+            <div class="rv-table-wrap">
+              <table class="rv-table">
+                <thead><tr><th>Object</th><th>What first-party documentation says</th><th>Record locally</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>The Short</strong></td><td>The Short is the video being edited and can have its own thumbnail or selected frame workflow.</td><td>Source image, object type, dimensions, format, bytes, and the route used to prepare it.</td><td>That the linked item shares the same image or crop.</td></tr>
+                  <tr><td><strong>Related Video</strong></td><td>A clickable link in the Shorts player that directs viewers to other content from the channel.</td><td>Whether the setting was saved, which channel item was selected, and where the link was observed.</td><td>A new image upload, a new pixel rule, or a second thumbnail file.</td></tr>
+                  <tr><td><strong>Linked content</strong></td><td>Videos, Shorts, and Live content can be selected; the chosen item must be public or unlisted and follow Community Guidelines.</td><td>Target URL or ID, content type, visibility, and that item’s own image audit.</td><td>That the target is public, eligible, or visible merely because a link was entered.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="rv-figure">
+              <img src="/assets/youtube-thumbnail-size-related-video.svg" alt="Diagram separating a Short, the Related Video link in the Shorts player, and the linked item's own thumbnail audit." width="1200" height="700" />
+              <figcaption>Original local diagram. The navigation link sits between the Short and the selected content; it is not an additional thumbnail canvas.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">This distinction matters when a linked long-form video has a different thumbnail from the Short that points to it. The viewer can start in the Shorts player, select the related link, and arrive at a target whose title, image, visibility, and content type are all separate evidence. A local copy of the Short’s image cannot prove any of those target-side facts.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="source-title" id="thumbnail-source">
+            <div class="section-kicker">IMAGE SOURCE RULES</div>
+            <h2 id="source-title">Which thumbnail should you measure?</h2>
+            <p data-original-evidence="yes">For a regular linked video, start with YouTube’s custom-thumbnail guidance for videos: the Help page describes a 3840 × 2160 recommendation, a 16:9 aspect ratio, JPG or PNG formats, and a 640-pixel minimum width for videos. These are image-file facts for the video object, not specifications for the Related Video link.</p>
+            <p data-original-evidence="yes">If the creator selects another Short as the target, do not silently copy the regular-video checklist. The target is a Short and should be checked against the current Shorts upload or frame-selection route. If the target is live content, record that it is live content and inspect the relevant current thumbnail behavior. The Related Video page confirms that all three object types can be linked, but it does not collapse them into one canvas.</p>
+            <p data-original-evidence="yes">The target’s visibility also matters. YouTube says the selected video has to be public or unlisted and must follow Community Guidelines. A link field that is available in Studio is not proof that the target has the intended viewer access after saving. Treat the saved setting, the target’s visibility, and the target’s image as separate checks.</p>
+            <p data-original-evidence="yes">A useful file handoff names the object in the filename or log: for example, a Short source image and a linked long-form image should not be stored under one generic “related-video-thumbnail” label. Naming the object makes it less likely that a 16:9 file is mistaken for the Short’s frame, or that the target’s image is mistaken for a new player asset.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to audit a Related Video path</h2>
+            <ol class="rv-steps">
+              <li>Identify the source object: record the Short URL or ID and confirm that the image being prepared belongs to that Short.</li>
+              <li>Measure the source image locally: width, height, ratio, format, bytes, crop choice, and export result. Do not use the link setting as a substitute for this check.</li>
+              <li>Open the authorized Studio edit flow and choose Related Video only if the channel has the required advanced feature access. Do not attempt account actions without the channel owner’s authorization.</li>
+              <li>Record the selected target object and type: regular Video, Short, or Live. Capture the target’s intended public or unlisted state without saving credentials or private screenshots.</li>
+              <li>Measure or retrieve the target image separately. Apply the target’s own thumbnail guidance, not a made-up “Related Video size.”</li>
+              <li>Check the viewer surface after saving: the link should be treated as a navigation control in the Shorts player, not as proof that a second thumbnail was uploaded.</li>
+            </ol>
+            <p data-original-evidence="yes">Feed Thumbnail can prepare and measure a local image, but it cannot sign in to YouTube Studio, grant advanced feature access, choose a target on a private channel, or prove that a viewer sees the link in every Shorts player variant. A local green check proves only the image facts that were measured.</p>
+            <p data-original-evidence="yes">This boundary also prevents a common testing error. If the target title or image does not appear as expected, changing the source file’s dimensions is not automatically the fix. First determine whether the problem is the saved Related Video setting, target visibility, player rollout, content type, or the separate image file.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="surface-title" id="surface">
+            <div class="section-kicker">SURFACE VS FILE</div>
+            <h2 id="surface-title">Why a correct thumbnail can still look wrong in the player</h2>
+            <p data-original-evidence="yes">A thumbnail is a file that can be inspected. A Related Video link is a viewer-surface relationship that depends on the Short, the selected target, the channel’s feature access, the target’s visibility, and the current Shorts player experience. Those evidence paths can disagree without either image being incorrectly sized.</p>
+            <p data-original-evidence="yes">The official Related Video page says viewers see a clickable link below the channel handle and describes the feature as a way to direct viewers to other content. It does not promise a thumbnail preview, a fixed card width, a universal player placement, or a particular click-through outcome. A creator should not turn a community screenshot into a pixel specification.</p>
+            <p data-original-evidence="yes">When testing, keep a timestamped record of the source URL, target URL, object types, visibility state, Studio save result, and player surface. If a viewer reports that a link is missing, compare those records before exporting a new image. The file audit and the surface audit answer different questions.</p>
+            <div class="rv-callout">Do not promise that a target thumbnail will appear inside the link control. The documented guarantee is a clickable Related Video link; the target remains its own YouTube object.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. That is useful for preparing an image file, but it does not add a Related Video link or decide whether the target is public, unlisted, or eligible.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. It can help inspect a target image when a public direct image is available, but it cannot prove the link was saved in Studio or recreate the Shorts player’s viewer state.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, Related Video selection, advanced-feature check, upload, visibility change, or account-specific player test was used for this guide. The verified claims are limited to public first-party documentation and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page focuses on uploading an image, resizing it, choosing custom dimensions, panning and scaling, and downloading JPG or PNG output. That is useful for the file-preparation layer, but it does not create a YouTube Related Video relationship or establish how the Shorts player renders one.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> focuses on common 1280 × 720 and 16:9 design guidance, templates, and visual composition. It helps benchmark the image workflow, not the first-party distinction between a link setting and a thumbnail file.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/NewTubers/comments/1aq7cpw/does_anyone_have_experience_with_the_related/" rel="noopener">Reddit discussion about Related Video for Shorts</a> is a community signal about linking a Short to other channel content and viewer response. Community reports can suggest questions to test, but they are not authority for dimensions, feature access, visibility, or a guaranteed player layout.</p>
+            <p data-original-evidence="yes">The comparison result is deliberately narrow: LightX and Snappa help describe image preparation, Reddit helps surface creator questions, and YouTube Help defines the Related Video relationship and the object types that can be linked. None of the benchmark pages supplies a new pixel rule for the link itself.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and Related Video questions</h2>
+            <h3>What is the Related Video thumbnail size?</h3>
+            <p>YouTube documents Related Video as a clickable link in the Shorts player, not as a separate thumbnail upload. Measure the source Short and the selected target as their own objects.</p>
+            <h3>Does the linked video use the Short’s thumbnail?</h3>
+            <p>No conclusion should be made from the link alone. The target is a separate Video, Short, or Live object with its own title, visibility, content, and thumbnail evidence.</p>
+            <h3>Can I link a private video?</h3>
+            <p>YouTube’s Related Video Help page says the selected item has to be public or unlisted and follow Community Guidelines. A private target is outside that documented selection condition.</p>
+            <h3>Does Related Video add a thumbnail card inside Shorts?</h3>
+            <p>The documented behavior is a clickable link below the channel handle. Do not promise a fixed thumbnail card, preview image, size, or placement that the official page does not specify.</p>
+            <h3>Can Feed Thumbnail add the Related Video link?</h3>
+            <p>No. The link is an authorized YouTube Studio action and requires advanced feature access. Feed Thumbnail can prepare a local image, not operate an account or save a Studio setting.</p>
+            <h3>Should I export a 1280 × 720 file for the link?</h3>
+            <p>Do not export for an invented link canvas. Export for the actual image object you are preparing, then audit the Related Video setting and the target separately.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Name the source object in every thumbnail log</h2>
+            <p data-original-evidence="yes">The Related Video Help page supplies the link behavior, the available target types, the advanced-feature condition, and the public-or-unlisted requirement. The edit-settings page supplies the same relationship in the broader Studio settings list. The custom-thumbnail page supplies the regular video image guidance. These pages answer related but different questions and should remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, or link-click estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/14075157?hl=en" rel="noopener">Add a related video to your YouTube Shorts</a>, <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-17.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
