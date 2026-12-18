@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size does not change when a video is age-restricted. Separate the image file from YouTube's thumbnail policy, viewer access, and experiment eligibility." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-age-restriction/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Age-Restricted Videos: Policy Is Not a New Canvas | Feed Thumbnail</title>
+    <style>
+      .ar-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .ar-figure img { display: block; width: 100%; height: auto; }
+      .ar-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .ar-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .ar-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .ar-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .ar-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .ar-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .ar-table { width: 100%; min-width: 760px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .ar-table th, .ar-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .ar-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .ar-table td { color: #56647a; font-size: 13px; }
+      .ar-table td strong { color: var(--ink); }
+      .ar-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .ar-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: ar-step; }
+      .ar-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: ar-step; }
+      .ar-steps li::before { content: counter(ar-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .ar-figure { padding: 9px; } .ar-grid { grid-template-columns: 1fr; } .ar-table th, .ar-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · AGE-RESTRICTION CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for age-restricted videos: policy is not a new canvas</h1>
+            <p class="answer-lede"><strong>Keep the image and the policy state separate.</strong> An age restriction does not create a special thumbnail resolution. For a regular video, YouTube's current custom-thumbnail guidance still recommends 3840 × 2160, 16:9, JPG or PNG, and at least 640 pixels wide. Age restriction is a separate policy and access decision that can affect signed-out viewers, embeds, thumbnail treatment, and experiment eligibility.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/2802167?hl=en" rel="noopener">Age-restricted content</a>, <a href="https://support.google.com/youtube/answer/9229980?hl=en" rel="noopener">Thumbnails policy</a>, <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, and <a href="https://support.google.com/youtube/answer/16391400?hl=en" rel="noopener">A/B test titles and thumbnails</a>, reviewed 2026-12-18.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Does age restriction change YouTube thumbnail size?</h2>
+            <div class="ar-grid">
+              <div><strong>File rule</strong><span>The regular video image still has its own dimensions, ratio, format, and byte audit. Age restriction is not a replacement canvas.</span></div>
+              <div><strong>Policy rule</strong><span>YouTube may age-restrict a video or remove a thumbnail when an image is not appropriate for all audiences, even when the situation is distinct from a Community Guidelines strike.</span></div>
+              <div><strong>Surface rule</strong><span>Age-restricted videos are not viewable to under-18 or signed-out users and are restricted on most third-party websites. These are access outcomes, not pixel measurements.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's custom-thumbnail Help page describes a regular video recommendation of 3840 × 2160, a 16:9 ratio, JPG or PNG formats, and a 640-pixel minimum width for videos. Nothing in that image-size row says that an age-restricted video gets a different thumbnail canvas.</p>
+            <p data-original-evidence="yes">YouTube's Age-restricted content page says the policy can apply to videos, video descriptions, custom thumbnails, live streams, and other YouTube products or features. It gives heavy profanity in a title, thumbnail, or associated metadata as one example of content that may be age-restricted. The policy question is about content and context, not an alternate file size.</p>
+            <p data-original-evidence="yes">The practical answer to a YouTube thumbnail size question is therefore two records: measure the image file, then review the video's policy and account state. A local image that is 3840 × 2160 can still be part of a video that is age-restricted, and changing the pixels is not a guaranteed way to change that decision.</p>
+            <div class="ar-callout">A green size check proves dimensions, format, and bytes only. It does not prove that YouTube will classify the thumbnail or the video as suitable for every audience.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE EVIDENCE PATHS</div>
+            <h2 id="matrix-title">Separate the file, policy review, and viewer outcome</h2>
+            <p data-original-evidence="yes">The thumbnail control appears beside many other video settings in Studio, which can make a size check feel like a policy clearance. The official pages support a narrower model: the image is one object, policy review is another, and viewer or experiment behavior is a third.</p>
+            <div class="ar-table-wrap">
+              <table class="ar-table">
+                <thead><tr><th>Evidence path</th><th>Current first-party evidence</th><th>Record</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Thumbnail file</strong></td><td>Regular video guidance: 3840 × 2160 recommendation, 16:9, JPG or PNG, and 640-pixel minimum width.</td><td>Width, height, ratio, format, bytes, crop, and export time.</td><td>That the video is not age-restricted.</td></tr>
+                  <tr><td><strong>Thumbnail policy</strong></td><td>A thumbnail may be removed or the video may be age-restricted when the image is not appropriate for all audiences; policy factors include focal imagery, text, title, description, tags, and intent.</td><td>Official notice, policy reason, affected asset, and any available appeal route.</td><td>That a compliant dimension clears the policy.</td></tr>
+                  <tr><td><strong>Viewer and experiment surface</strong></td><td>Age-restricted videos are unavailable to under-18 or signed-out users, restricted on most third-party websites, and excluded from Dynamic Thumbnails and A/B tests.</td><td>Account state, viewer state, embed route, experiment status, and timestamp.</td><td>That a missing preview or test is an image-size failure.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="ar-figure">
+              <img src="/assets/youtube-thumbnail-size-age-restriction.svg" alt="Diagram separating the YouTube thumbnail image file, policy review, and viewer or experiment outcomes for age-restricted content." width="1200" height="700" />
+              <figcaption>Original local diagram. The image file, policy review, and surface outcome are separate evidence paths.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">YouTube's Thumbnails policy says that sometimes a thumbnail may not be appropriate for all audiences even when it does not violate Community Guidelines. In that situation YouTube may age-restrict the video or remove the thumbnail, and if it removes the thumbnail it tells the creator so another thumbnail can be uploaded. The documented remedy is a policy-aware replacement or appeal route, not a new size standard.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="policy-title" id="policy">
+            <div class="section-kicker">POLICY IS NOT A PIXEL FIX</div>
+            <h2 id="policy-title">What YouTube says can trigger the review</h2>
+            <p data-original-evidence="yes">The Thumbnails policy lists examples that should not be posted, including pornographic imagery, sexual acts, nudity, unwanted sexualization, graphic or disturbing blood or gore, vulgar or lewd language, and thumbnails that mislead viewers about what they are about to watch. The list is not a substitute for a universal classifier and is not a dimension checklist.</p>
+            <p data-original-evidence="yes">For thumbnails that are not appropriate for all audiences but do not violate the Community Guidelines, YouTube says it considers whether breasts, buttocks, or genitals are the focal point, whether a pose or clothing is intended to sexually arouse viewers, whether violent or gory imagery is the focal point, and whether written text is intended to shock or disgust viewers. It also considers title, description, tags, or other data that indicate intent.</p>
+            <p data-original-evidence="yes">The Age-restricted content page gives a related content-level example: heavy profanity in the title, thumbnail, or associated metadata may contribute to an age restriction. That wording is a reason to audit the whole presentation, not a reason to claim that a single word or a single pixel automatically produces one result.</p>
+            <p data-original-evidence="yes">A creator should not use a local resizer to hide a policy problem by shrinking, padding, or stretching an image. Those operations change pixels and bytes; they do not change what an image depicts, what the video contains, or what the title and metadata communicate.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="experiment-title" id="experiments">
+            <div class="section-kicker">EXPERIMENT ELIGIBILITY</div>
+            <h2 id="experiment-title">Why an age-restricted video may lose thumbnail experiments</h2>
+            <p data-original-evidence="yes">YouTube's Dynamic Thumbnails page says that age-restricted videos are not eligible. The same eligibility list excludes Shorts, ongoing live streams, and Made for Kids videos, while allowing new and existing long-form videos and past live streams under the stated conditions. This is an experiment eligibility rule, not a new image dimension.</p>
+            <p data-original-evidence="yes">YouTube's A/B test page says that a marked age-restricted video cannot run an A/B test. It also warns that uploading age-restricted content to the testing tool without marking it as age-restricted can result in loss of feature access. The correct record is the account-side experiment state; a local file check cannot turn the test on.</p>
+            <p data-original-evidence="yes">The A/B test page also recommends high-resolution thumbnails and says that an experiment thumbnail below 720p, or 1280 × 720, will be downscaled to 480p, or 854 × 480. That experiment-specific downscale rule belongs to the testing workflow. It should not be confused with the separate policy exclusion for age-restricted videos or with the regular video source recommendation.</p>
+            <p data-original-evidence="yes">If an experiment is missing, first identify the restriction and eligibility reason shown by Studio. Do not conclude that the image is too large or too small just because an experiment control is absent. An age restriction can be the relevant state even when the source image passes every local measurement.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to audit an age-restricted thumbnail path</h2>
+            <ol class="ar-steps">
+              <li>Identify the object: regular video, Short, podcast playlist, or another image type. Apply the correct source guidance before discussing policy.</li>
+              <li>Measure the final local file: width, height, ratio, format, bytes, crop, and export result. Save the measurement without private prompts or credentials.</li>
+              <li>Review the image, title, description, tags, and video context for policy signals. Do not treat a dimension pass as a policy decision.</li>
+              <li>Check YouTube Studio for an age-restriction notice or the Age-Restriction filter. Record the account-side status and the date instead of guessing from a viewer screenshot.</li>
+              <li>If a thumbnail was removed or the restriction appears mistaken, follow the official replacement or appeal route available to the account. Do not try to evade enforcement with a disguised asset.</li>
+              <li>Test viewer and experiment surfaces separately: signed-out access, third-party embed behavior, A/B testing, and Dynamic Thumbnails have their own conditions.</li>
+            </ol>
+            <p data-original-evidence="yes">Feed Thumbnail can prepare and measure a local image, but it cannot sign in to YouTube Studio, inspect a channel's notices, determine a policy classification, submit an appeal, or enable an experiment. No account-specific action was used for this guide.</p>
+            <p data-original-evidence="yes">This workflow also protects the editorial record. If a replacement thumbnail is uploaded, keep the old file's measurement and the new file's measurement, then note the policy notice and the surface result. Otherwise a later improvement in visibility can be incorrectly attributed to a dimension change.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="surface-title" id="surface">
+            <div class="section-kicker">VIEWER SURFACES</div>
+            <h2 id="surface-title">What age restriction changes for viewers</h2>
+            <p data-original-evidence="yes">YouTube says age-restricted videos are not viewable to users under 18 or to signed-out users. It also says most third-party websites cannot play them and will send the viewer to YouTube, where the viewer must be signed in and over 18. Those conditions can make a correct thumbnail appear absent, unavailable, or different on a tested surface.</p>
+            <p data-original-evidence="yes">The current custom-thumbnail page says YouTube may turn off custom thumbnails for certain search results when they are considered inappropriate for viewers. This is another reason to distinguish the stored source file from what a specific viewer sees in search or another surface. The page does not describe that outcome as a new image resolution.</p>
+            <p data-original-evidence="yes">A signed-in adult's watch-page observation is not a complete public-surface test. Record whether the viewer was signed in, the age state, the device, the embed or direct URL, and whether the thumbnail was loaded from a search result, Home, watch page, or another surface.</p>
+            <div class="ar-callout">If a thumbnail is blurred, missing, or an experiment is unavailable, diagnose viewer state and policy state before exporting another canvas.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It can document image facts, but it cannot determine whether the image is appropriate for all audiences or whether the video is age-restricted.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. A downloaded thumbnail cannot reveal Studio notices, the viewer's age or sign-in state, a policy classifier decision, or an experiment's eligibility result.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, upload, age-restriction change, appeal, feature test, Dynamic Thumbnails setup, or account-specific viewer test was performed. The verified claims are limited to public first-party documentation and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page focuses on uploading an image, resizing it, choosing custom dimensions, panning and scaling, and downloading JPG or PNG output. It is useful for the file-preparation layer, but it does not decide YouTube's age-restriction state.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> focuses on common 1280 × 720 and 16:9 design guidance, templates, and visual composition. It helps benchmark image preparation, not YouTube's policy or experiment eligibility.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/YouTubeCreators/comments/1rd3bat/all_of_a_sudden_cant_use_custom_thumbnails/" rel="noopener">Reddit discussion about losing custom thumbnails after an age restriction</a> is a community signal about account symptoms and feature access. It is not authority for policy, dimensions, or a guaranteed fix. A second <a href="https://www.reddit.com/r/NewTubers/comments/1f7jicn" rel="noopener">NewTubers discussion</a> surfaces creator questions about changing titles and thumbnails after an age restriction; it is likewise treated as a question signal only.</p>
+            <p data-original-evidence="yes">The benchmark conclusion is deliberately narrow: LightX and Snappa help describe local image preparation, Reddit surfaces creator questions, and YouTube Help defines the policy, access, and experiment rules. None of the comparison pages creates a special age-restricted thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and age-restriction questions</h2>
+            <h3>What size should an age-restricted YouTube thumbnail be?</h3>
+            <p>For a regular video, use the current regular-video image guidance: 3840 × 2160 recommendation, 16:9, JPG or PNG, and at least 640 pixels wide. Age restriction does not create a new canvas.</p>
+            <h3>Can changing the thumbnail remove an age restriction?</h3>
+            <p>Do not promise that. YouTube may consider the thumbnail, title, description, tags, and video context. Follow the account's current notice and official appeal or replacement route.</p>
+            <h3>Why is my thumbnail missing when I am signed out?</h3>
+            <p>YouTube says age-restricted videos are not viewable to signed-out users. A missing or unavailable surface may be an access-state result, not a bad image export.</p>
+            <h3>Can an age-restricted video use A/B testing or Dynamic Thumbnails?</h3>
+            <p>The current Help pages say age-restricted videos are not eligible for Dynamic Thumbnails and an A/B test will not run on a marked age-restricted video.</p>
+            <h3>Can Feed Thumbnail check whether a thumbnail will be age-restricted?</h3>
+            <p>No. It can measure a local file. It cannot predict YouTube's policy classification, inspect Studio notices, submit an appeal, or test an account-specific viewer state.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Keep the file source and policy source named</h2>
+            <p data-original-evidence="yes">The custom-thumbnail Help page supplies the regular image recommendation and the distinction between file preparation and custom-thumbnail policy. The Age-restricted content page supplies the viewer restrictions, Studio check, and content examples. The Thumbnails policy page supplies the thumbnail-specific removal and age-restriction factors. The A/B test and Dynamic Thumbnails pages supply experiment eligibility. These pages answer different questions and remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, policy-classification rate, or experiment-success estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/2802167?hl=en" rel="noopener">Age-restricted content</a>, <a href="https://support.google.com/youtube/answer/9229980?hl=en" rel="noopener">Thumbnails policy</a>, <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, <a href="https://support.google.com/youtube/answer/16391400?hl=en" rel="noopener">A/B testing</a>, and <a href="https://support.google.com/youtube/answer/18997321?hl=en" rel="noopener">Dynamic Thumbnails</a>, reviewed 2026-12-18.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
