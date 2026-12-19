@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size and Featured places are separate checks: keep the thumbnail file apart from place signals in the description, transcript, and video frames." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-featured-places/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size vs Featured Places: No New Image Canvas | Feed Thumbnail</title>
+    <style>
+      .fp-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .fp-figure img { display: block; width: 100%; height: auto; }
+      .fp-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .fp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .fp-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .fp-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .fp-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .fp-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .fp-table { width: 100%; min-width: 760px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .fp-table th, .fp-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .fp-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .fp-table td { color: #56647a; font-size: 13px; }
+      .fp-table td strong { color: var(--ink); }
+      .fp-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .fp-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: fp-step; }
+      .fp-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: fp-step; }
+      .fp-steps li::before { content: counter(fp-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .fp-figure { padding: 9px; } .fp-grid { grid-template-columns: 1fr; } .fp-table th, .fp-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · FEATURED PLACES SURFACE CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size vs Featured places: no new image canvas</h1>
+            <p class="answer-lede"><strong>Keep the thumbnail and the place highlight separate.</strong> YouTube's current Studio settings describe Featured places as a feature that uses destinations highlighted in a video's description, transcript, and video frames to highlight key places in the description or Shorts Player. It does not publish a Featured places thumbnail size. Prepare the actual video or Short thumbnail under its own image guidance, then treat place signals and the viewer surface as a separate check.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, <a href="https://support.google.com/youtube/answer/57407?hl=en" rel="noopener">Upload YouTube videos</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-19.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Does Featured places change YouTube thumbnail size?</h2>
+            <div class="fp-grid">
+              <div><strong>Thumbnail file</strong><span>The video or Short still has its own image dimensions, ratio, format, bytes, and upload route. Featured places does not replace that file.</span></div>
+              <div><strong>Place signals</strong><span>YouTube says the feature uses destinations highlighted in the description, transcript, and video frames when available and eligible.</span></div>
+              <div><strong>Viewer surface</strong><span>The place highlight can appear in the description or Shorts Player. That surface behavior is not a new image canvas or a guaranteed thumbnail card.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's Edit video settings page lists Thumbnail as the image viewers see before choosing a video. It lists Featured places separately and says the feature uses destinations highlighted in the description, video transcript, and video frames to highlight key places in the description of a video or in the Shorts Player.</p>
+            <p data-original-evidence="yes">The same page says Featured places is available when available and eligible, can be opted out of by unselecting Allow automatic Featured places, and does not use device location data or affect what ads are shown in the video. Those statements describe a content-signal and presentation feature, not a second upload field beside Thumbnail.</p>
+            <p data-original-evidence="yes">The practical answer to a YouTube thumbnail size question is therefore conditional on the image object: measure a regular video thumbnail as a regular video image, measure a Short using its current Shorts route, and keep Featured places in the metadata, transcript, frame, and surface record. Do not invent a place-specific 1:1, 16:9, or 9:16 export rule.</p>
+            <div class="fp-callout">A place highlight can change what viewers can discover around a video. It does not create a new thumbnail file that Feed Thumbnail can resize or that Studio asks you to upload.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE OBJECTS, THREE CHECKS</div>
+            <h2 id="matrix-title">Do not merge the image, the place signals, and the surface</h2>
+            <p data-original-evidence="yes">Featured places sits near title, description, thumbnail, language, and other settings in the Studio workflow. That proximity can make a place highlight look like an image feature. The first-party wording supports a three-row audit instead: the thumbnail is an image file, the place evidence is drawn from content and metadata, and the highlight is a viewer surface.</p>
+            <div class="fp-table-wrap">
+              <table class="fp-table">
+                <thead><tr><th>Object</th><th>Current first-party evidence</th><th>Record</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Thumbnail file</strong></td><td>The custom-thumbnail page gives image recommendations for videos and Shorts, including dimensions, formats, ratio, and file limits.</td><td>Width, height, ratio, format, bytes, crop, export, and upload object.</td><td>That the file contains a recognized place.</td></tr>
+                  <tr><td><strong>Place evidence</strong></td><td>Featured places uses destinations highlighted in the description, transcript, and video frames when available and eligible.</td><td>Exact place wording, transcript line, frame timestamp, description position, and opt-out setting.</td><td>That a thumbnail graphic alone triggers a place highlight.</td></tr>
+                  <tr><td><strong>Viewer surface</strong></td><td>YouTube describes key places being highlighted in the description or Shorts Player; it does not promise a universal card, map, or fixed thumbnail preview.</td><td>Device, app or browser, URL, viewer state, surface, and timestamp.</td><td>That a missing highlight means the thumbnail has the wrong size.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="fp-figure">
+              <img src="/assets/youtube-thumbnail-size-featured-places.svg" alt="Diagram separating the thumbnail file, place signals in the description transcript and video frames, and the Featured places viewer surface." width="1200" height="700" />
+              <figcaption>Original local diagram. Featured places is a signal path from content and metadata to a surface; it is not a thumbnail canvas.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The word “featured” should not be read as a promise that YouTube will feature an uploaded image. The official page names destinations and the source signals it uses. It does not publish a pixel dimension, aspect-ratio rule, file format, or thumbnail upload step for the feature.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="source-title" id="thumbnail-source">
+            <div class="section-kicker">IMAGE SOURCE RULES</div>
+            <h2 id="source-title">Which image should you measure?</h2>
+            <p data-original-evidence="yes">For a regular video, YouTube's custom-thumbnail guidance recommends 3840 × 2160, 16:9, JPG or PNG, and a 640-pixel minimum width for videos. For Shorts, the same page recommends 2160 × 3840, 9:16, and a 640-pixel minimum height for Shorts. These are image-file facts and remain separate from Featured places.</p>
+            <p data-original-evidence="yes">If the video includes a recognizable location, the image can support the video's visual story, but the place highlight is described as using the description, transcript, and video frames. Do not claim that placing a city name or map pin inside the thumbnail guarantees Featured places recognition. The official page does not say that the thumbnail is one of the listed signal sources.</p>
+            <p data-original-evidence="yes">If the creator opts out of automatic Featured places, record that Studio setting separately from the thumbnail export. If the feature is unavailable or ineligible, record the surface and account context instead of exporting a new canvas. A local file can be correct while a place highlight remains absent for reasons outside the file.</p>
+            <p data-original-evidence="yes">A useful handoff names both objects: store the thumbnail's dimensions and the place evidence log under separate labels. For example, `video-thumbnail-3840x2160.jpg` and a place note containing the description phrase, transcript phrase, and frame timestamp are different records with different verification methods.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to audit a Featured places path</h2>
+            <ol class="fp-steps">
+              <li>Identify the image object: regular video thumbnail, Short thumbnail, podcast playlist artwork, or another YouTube image type.</li>
+              <li>Measure the final local image: width, height, ratio, format, bytes, crop, and export result. Keep the image record independent of Studio settings.</li>
+              <li>Record the place evidence: the exact destination wording in the description, the relevant transcript line, and any frame timestamp that names or shows the place.</li>
+              <li>Check the authorized Studio setting for Allow automatic Featured places. Do not attempt account actions without the channel owner's authorization.</li>
+              <li>Test the intended surface: video description, Shorts Player, device, app or browser, account state, and timestamp. Treat “available and eligible” as a condition, not a guarantee.</li>
+              <li>Compare the result with the evidence log. If the place highlight is absent, troubleshoot signals and surface state before changing a valid thumbnail size.</li>
+            </ol>
+            <p data-original-evidence="yes">Feed Thumbnail can prepare and measure a local image, but it cannot sign in to YouTube Studio, toggle Featured places, inspect a channel's eligibility, or prove that a viewer sees the highlight in every description or Shorts Player variant. A local green check proves only the image facts that were measured.</p>
+            <p data-original-evidence="yes">This workflow avoids a common attribution error. If adding a description phrase or changing a transcript makes a place highlight appear, that is evidence about the place-signal path, not evidence that the thumbnail needed a different size. If a thumbnail change improves clicks, that is a separate design outcome and not proof that Featured places was triggered.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="surface-title" id="surface">
+            <div class="section-kicker">SURFACE VS FILE</div>
+            <h2 id="surface-title">Why a correct thumbnail can coexist with no place highlight</h2>
+            <p data-original-evidence="yes">A thumbnail is a file that can be inspected deterministically. Featured places is a platform feature described as available and eligible, with signals drawn from the description, transcript, and video frames. The evidence can be correct on the file side while the place highlight is absent, delayed, or shown only on a particular surface.</p>
+            <p data-original-evidence="yes">YouTube's wording names the description and Shorts Player as places where key places may be highlighted. It does not promise a fixed position, a universal map button, a thumbnail overlay, a result on every device, or a particular search ranking. A community screenshot should not be converted into a pixel specification.</p>
+            <p data-original-evidence="yes">When testing, keep a timestamped record of the video URL, thumbnail dimensions, description text, transcript version, frame timestamp, automatic-feature setting, device, app or browser, and viewer surface. If the highlight is missing, compare those records before exporting a new image.</p>
+            <div class="fp-callout">Do not promise that Featured places will appear because a thumbnail contains a landmark. The documented signal sources are description, transcript, and video frames.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It can prepare a thumbnail file, but it cannot add place wording to a description, edit a transcript, or decide whether Featured places is available.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. It can help inspect an image, but it cannot read Studio's automatic-feature setting, evaluate place recognition, or verify the description and Shorts Player surfaces.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, thumbnail upload, description edit, transcript edit, Featured places toggle, account eligibility check, or account-specific surface test was used for this guide. The verified claims are limited to public first-party documentation and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page focuses on uploading an image, resizing it, choosing custom dimensions, panning and scaling, and downloading JPG or PNG output. It is useful for the image-preparation layer, but it does not publish Featured places guidance.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> focuses on common 1280 × 720 and 16:9 design guidance, templates, and visual composition. It helps benchmark the thumbnail file, not place signals or YouTube's eligibility conditions.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/whitespark/comments/1t5fm70/this_trick_connects_youtube_to_google_maps/" rel="noopener">Reddit discussion about connecting YouTube to Google Maps</a> is a community signal about Featured places, descriptions, and local-business workflows. It is not authority for thumbnail dimensions, place recognition, account settings, or guaranteed visibility.</p>
+            <p data-original-evidence="yes">The comparison result is deliberately narrow: LightX and Snappa help describe image preparation, Reddit surfaces a local-business question, and YouTube Help defines the current Featured places setting and its listed signals. None of the benchmark pages supplies a new Featured places thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and Featured places questions</h2>
+            <h3>What is the Featured places thumbnail size?</h3>
+            <p>YouTube does not publish a Featured places thumbnail canvas in the reviewed Studio settings. Measure the actual video or Short thumbnail under its own current guidance.</p>
+            <h3>Does putting a map or city name in a thumbnail trigger Featured places?</h3>
+            <p>Do not promise that. The official page names destinations highlighted in the description, transcript, and video frames. It does not list the thumbnail as a guaranteed signal.</p>
+            <h3>Does Featured places use my device location?</h3>
+            <p>YouTube's Edit video settings page says Featured places does not use your device location data. Keep that fact separate from any place wording or frame evidence in the video.</p>
+            <h3>Where can Featured places appear?</h3>
+            <p>The current page says key places may be highlighted in the description of a video or in the Shorts Player when the feature is available and eligible. It does not promise the same surface on every device.</p>
+            <h3>Can Feed Thumbnail turn on Featured places?</h3>
+            <p>No. Feed Thumbnail can prepare a local image, not sign in to Studio, edit a description or transcript, toggle an automatic-feature setting, or verify account-specific eligibility.</p>
+            <h3>Should I export a special size for a place highlight?</h3>
+            <p>No special place-specific canvas is documented. Export for the image object you are preparing, then audit the place signals and viewer surface separately.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Keep the image source and place source named</h2>
+            <p data-original-evidence="yes">The Edit video settings and Upload YouTube videos pages supply the current Featured places wording: destinations can be highlighted from description, transcript, and video frames in the description or Shorts Player when available and eligible, with an opt-out setting and no device-location or ad effect. The custom-thumbnail page supplies the regular video and Shorts image guidance. These pages answer different questions and remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, place-recognition rate, or feature-appearance estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, <a href="https://support.google.com/youtube/answer/57407?hl=en" rel="noopener">Upload YouTube videos</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-19.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>

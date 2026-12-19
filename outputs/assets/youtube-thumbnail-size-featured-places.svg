@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Featured places and YouTube thumbnail size are separate evidence paths</title>
+  <desc id="desc">A diagram separating a thumbnail image file, place signals in video metadata and frames, and the Featured places viewer surface.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f8ff"/><stop offset="1" stop-color="#fff3ee"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#17213b" flood-opacity=".14"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ff765f"/></marker>
+  </defs>
+  <rect width="1200" height="700" rx="34" fill="url(#bg)"/>
+  <text x="70" y="78" fill="#15213b" font-family="Arial, sans-serif" font-size="34" font-weight="700">Featured places is a signal path, not a thumbnail canvas</text>
+  <text x="70" y="116" fill="#66748b" font-family="Arial, sans-serif" font-size="18">Keep the image file, place evidence, and viewer surface in separate records.</text>
+  <g filter="url(#shadow)">
+    <rect x="70" y="180" width="300" height="360" rx="24" fill="#fff" stroke="#d9e0eb" stroke-width="2"/>
+    <rect x="100" y="222" width="240" height="135" rx="15" fill="#5062bd"/>
+    <rect x="120" y="244" width="200" height="91" rx="10" fill="#ff765f"/>
+    <circle cx="220" cy="289" r="28" fill="#fff" opacity=".9"/>
+    <path d="M211 272L238 289L211 306Z" fill="#ff765f"/>
+    <text x="220" y="412" text-anchor="middle" fill="#15213b" font-family="Arial, sans-serif" font-size="23" font-weight="700">Thumbnail file</text>
+    <text x="220" y="448" text-anchor="middle" fill="#66748b" font-family="Arial, sans-serif" font-size="16">width · ratio · format · bytes</text>
+    <rect x="120" y="482" width="200" height="28" rx="14" fill="#edf1ff"/>
+    <text x="220" y="501" text-anchor="middle" fill="#5062bd" font-family="Arial, sans-serif" font-size="13" font-weight="700">image audit</text>
+  </g>
+  <path d="M380 360H458" stroke="#ff765f" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="419" y="335" text-anchor="middle" fill="#ff765f" font-family="Arial, sans-serif" font-size="14" font-weight="700">separate</text>
+  <g filter="url(#shadow)">
+    <rect x="480" y="180" width="300" height="360" rx="24" fill="#15213b"/>
+    <rect x="535" y="228" width="190" height="42" rx="12" fill="#3c496e"/>
+    <text x="630" y="255" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700">DESCRIPTION</text>
+    <rect x="535" y="286" width="190" height="42" rx="12" fill="#3c496e"/>
+    <text x="630" y="313" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700">TRANSCRIPT</text>
+    <rect x="535" y="344" width="190" height="42" rx="12" fill="#ff765f"/>
+    <text x="630" y="371" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700">VIDEO FRAMES</text>
+    <path d="M630 405V448" stroke="#ff765f" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <text x="630" y="493" text-anchor="middle" fill="#d5dced" font-family="Arial, sans-serif" font-size="16">place signals</text>
+  </g>
+  <path d="M790 360H868" stroke="#ff765f" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="829" y="335" text-anchor="middle" fill="#ff765f" font-family="Arial, sans-serif" font-size="14" font-weight="700">eligible</text>
+  <g filter="url(#shadow)">
+    <rect x="890" y="180" width="240" height="360" rx="24" fill="#fff" stroke="#d9e0eb" stroke-width="2"/>
+    <circle cx="1010" cy="287" r="58" fill="#fff0eb" stroke="#ff765f" stroke-width="6"/>
+    <path d="M1010 247C988 247 974 263 974 282C974 307 1010 333 1010 333C1010 333 1046 307 1046 282C1046 263 1032 247 1010 247Z" fill="#ff765f"/>
+    <circle cx="1010" cy="280" r="10" fill="#fff"/>
+    <text x="1010" y="411" text-anchor="middle" fill="#15213b" font-family="Arial, sans-serif" font-size="22" font-weight="700">Featured places</text>
+    <text x="1010" y="447" text-anchor="middle" fill="#66748b" font-family="Arial, sans-serif" font-size="15">description or Shorts Player</text>
+    <rect x="930" y="482" width="160" height="28" rx="14" fill="#fff0eb"/>
+    <text x="1010" y="501" text-anchor="middle" fill="#c95d4e" font-family="Arial, sans-serif" font-size="13" font-weight="700">surface outcome</text>
+  </g>
+  <text x="600" y="614" text-anchor="middle" fill="#15213b" font-family="Arial, sans-serif" font-size="18" font-weight="700">A place highlight does not replace the thumbnail or define its dimensions.</text>
+</svg>
