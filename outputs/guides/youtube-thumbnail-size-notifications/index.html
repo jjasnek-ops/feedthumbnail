@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for upload notifications: the notification and subscriptions-feed settings control delivery, not a separate thumbnail image canvas." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-notifications/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Upload Notifications: No Separate Canvas | Feed Thumbnail</title>
+    <style>
+      .nt-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .nt-figure img { display: block; width: 100%; height: auto; }
+      .nt-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .nt-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .nt-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .nt-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .nt-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .nt-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .nt-table { width: 100%; min-width: 760px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .nt-table th, .nt-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .nt-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .nt-table td { color: #56647a; font-size: 13px; }
+      .nt-table td strong { color: var(--ink); }
+      .nt-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .nt-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: nt-step; }
+      .nt-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: nt-step; }
+      .nt-steps li::before { content: counter(nt-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .nt-figure { padding: 9px; } .nt-grid { grid-template-columns: 1fr; } .nt-table th, .nt-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · UPLOAD NOTIFICATION CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for upload notifications: no separate canvas</h1>
+            <p class="answer-lede"><strong>Keep the image and delivery settings separate.</strong> YouTube's upload-notification guidance describes whether a video is published to the Subscriptions feed and whether subscribers are notified. It does not introduce a notification-specific thumbnail file, resolution, or aspect ratio. Prepare the actual video or Short thumbnail under its own image guidance, then troubleshoot notification delivery as a separate account, device, and timing path.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/7457584?hl=en" rel="noopener">Skip sending upload notifications</a>, <a href="https://support.google.com/youtube/answer/7389684?hl=en" rel="noopener">Fix subscriber notification problems</a>, <a href="https://support.google.com/youtube/answer/3382248?hl=en" rel="noopener">Manage YouTube notifications</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-20.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Does upload notification delivery change YouTube thumbnail size?</h2>
+            <div class="nt-grid">
+              <div><strong>Thumbnail file</strong><span>The video or Short keeps its own image dimensions, ratio, format, bytes, and upload route. Notifications do not replace that file.</span></div>
+              <div><strong>Publish choice</strong><span>YouTube lets creators publish to the Subscriptions feed and notify subscribers, or skip that delivery for an upload. This is a distribution setting.</span></div>
+              <div><strong>Viewer delivery</strong><span>Notification settings, personalized timing, device state, posting frequency, and audience settings affect delivery. None is a new thumbnail canvas.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's custom-thumbnail Help page describes the image viewers see before choosing a video and publishes image recommendations for videos and Shorts. Its upload-notification Help page describes a separate choice under License: keep “Publish to subscriptions feed and notify subscribers” enabled or uncheck it to skip notifications.</p>
+            <p data-original-evidence="yes">The notification page says that if the creator disables the setting, subscribers will not get notifications or see the upload in their Subscriptions feed. It does not describe a different notification image file, a notification-specific pixel dimension, or an alternate thumbnail upload field.</p>
+            <p data-original-evidence="yes">The practical answer to a YouTube thumbnail size question is therefore two records: measure the source image using the actual video or Short rules, then record whether the upload was published to the Subscriptions feed and whether notification delivery was expected. A missing notification is a delivery-state question, not proof that the source image has the wrong dimensions.</p>
+            <div class="nt-callout">A notification setting can change whether subscribers receive a message or see an upload in their feed. It does not create a separate thumbnail canvas that Feed Thumbnail can resize.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE EVIDENCE PATHS</div>
+            <h2 id="matrix-title">Separate the image, the publish choice, and the viewer state</h2>
+            <p data-original-evidence="yes">The notification checkbox is part of the same upload workflow as title, description, thumbnail, and visibility. That proximity can make a delivery problem look like an image problem. The first-party pages support a three-row audit instead: the image is a file, the publish choice is an upload setting, and the notification result is a viewer-side outcome.</p>
+            <div class="nt-table-wrap">
+              <table class="nt-table">
+                <thead><tr><th>Evidence path</th><th>Current first-party evidence</th><th>Record</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Thumbnail file</strong></td><td>The custom-thumbnail page gives the current image recommendations, formats, ratios, and device-specific file limits.</td><td>Width, height, ratio, format, bytes, crop, export, and object type.</td><td>That subscribers were notified.</td></tr>
+                  <tr><td><strong>Publish choice</strong></td><td>Creators can publish to the Subscriptions feed and notify subscribers, or skip that delivery for an upload.</td><td>Checkbox state, visibility, publish time, and whether the upload was sent to the feed.</td><td>A checked box guarantees every viewer receives a notification.</td></tr>
+                  <tr><td><strong>Viewer delivery</strong></td><td>Notification settings, personalized timing, device settings, posting frequency, and audience settings affect delivery.</td><td>Viewer account, bell state, device, app, delivery time, and notification type.</td><td>That a missing message is a thumbnail-size failure.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="nt-figure">
+              <img src="/assets/youtube-thumbnail-size-notifications.svg" alt="Diagram separating the YouTube thumbnail file, the subscriptions-feed and notify publish choice, and the viewer notification surface." width="1200" height="700" />
+              <figcaption>Original local diagram. The thumbnail, publish choice, and notification delivery are separate evidence paths.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">YouTube's notification troubleshooting page says viewers can receive a maximum of three new video notifications from a channel in a 24-hour period. It also says publishing more than three videos in a short time can temporarily stop notifications for 24 hours. Those limits affect delivery volume and timing, not the size of the uploaded image.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="delivery-title" id="delivery">
+            <div class="section-kicker">DELIVERY CONDITIONS</div>
+            <h2 id="delivery-title">Why a correct thumbnail can coexist with no notification</h2>
+            <p data-original-evidence="yes">YouTube says viewer notification settings cause almost all notification issues. Subscribers can choose All, Personalized, or None at the channel or account level, and device settings can override app or browser delivery. A creator's correct thumbnail file cannot override a viewer's notification preference.</p>
+            <p data-original-evidence="yes">The notification troubleshooting page says personalized notifications may be delivered at the time YouTube thinks the subscriber is most likely to watch. Subscribers who choose all notifications are typically told within minutes, but delivery still depends on the account and device state. A delayed message is not evidence that a thumbnail needs a new ratio.</p>
+            <p data-original-evidence="yes">The same page says creators should keep videos public after publishing because quickly changing a video's privacy to Private stops notifications. It also describes a maximum of three new video notifications per channel in 24 hours and a temporary hold after bulk publishing. These are publication and delivery conditions around the image, not image-file rules.</p>
+            <p data-original-evidence="yes">YouTube also says notifications are turned off on content set as Made for Kids. That audience setting can change delivery behavior while the source image remains a valid thumbnail file. Keep the audience setting and notification result in their own records.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="surfaces-title" id="surfaces">
+            <div class="section-kicker">SUBSCRIPTIONS FEED VS NOTIFICATION</div>
+            <h2 id="surfaces-title">A feed entry and a notification are not the same test</h2>
+            <p data-original-evidence="yes">The upload-notification page explicitly links the choice to two outcomes: subscribers will not get notifications or see the upload in their Subscriptions feed when the option is disabled. That is useful evidence for the publish path, but it still does not define a separate thumbnail image for the notification itself.</p>
+            <p data-original-evidence="yes">YouTube's Manage notifications page says subscribers can receive mobile, web, or inbox notifications for long-form uploads and live streams, and some personalized notifications for Shorts. It also says not every new upload will result in a notification. A creator should test the intended surface and viewer account rather than using one absent notification as proof of an image failure.</p>
+            <p data-original-evidence="yes">When a viewer reports that a notification has no thumbnail, record the app or browser, device, account state, notification type, delivery time, and whether the video is visible in the Subscriptions feed. The official pages do not publish a notification-thumbnail canvas, so a new export cannot be the first diagnosis.</p>
+            <div class="nt-callout">Do not promise that every notification contains the same image presentation. The documented controls concern delivery and feed visibility; the thumbnail remains the source image owned by the video or Short.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to audit an upload notification path</h2>
+            <ol class="nt-steps">
+              <li>Identify the image object: regular video thumbnail, Short thumbnail, podcast artwork, or another YouTube image type.</li>
+              <li>Measure the final local image: width, height, ratio, format, bytes, crop, and export result. Keep the file record independent of notifications.</li>
+              <li>Record the upload choices: visibility, publish time, and whether “Publish to subscriptions feed and notify subscribers” was enabled.</li>
+              <li>Check posting frequency and audience conditions. Note whether the channel published more than three new videos in 24 hours or the content is Made for Kids.</li>
+              <li>Test a consenting viewer account separately: subscription state, bell setting, device, app or browser, and the time the message was received.</li>
+              <li>Compare notification and Subscriptions-feed evidence before exporting a new image. Treat the thumbnail size check and delivery check as different conclusions.</li>
+            </ol>
+            <p data-original-evidence="yes">Feed Thumbnail can prepare and measure a local image, but it cannot sign in to YouTube Studio, choose the notification checkbox, inspect a subscriber's bell setting, or send a test notification. A local green check proves only the image facts that were measured.</p>
+            <p data-original-evidence="yes">This workflow also prevents a misleading success claim. If a subscriber receives a notification after a delay, that is evidence about personalized delivery timing, not a proof that the thumbnail was resized. If no notification arrives, the creator should inspect settings, frequency, privacy, and audience state before changing the file.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It can prepare an image file, but it cannot publish the video, enable notifications, or inspect a viewer's account.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. It can help inspect a source thumbnail, but it cannot reveal whether a notification was sent, whether the upload appeared in a Subscriptions feed, or why a viewer's device did not display a message.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, thumbnail upload, notification toggle, visibility change, subscriber test, or account-specific delivery test was used for this guide. The verified claims are limited to public first-party documentation and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page focuses on uploading an image, resizing it, choosing custom dimensions, panning and scaling, and downloading JPG or PNG output. It is useful for the image-preparation layer, but it does not publish notification-delivery rules.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> focuses on common 1280 × 720 and 16:9 design guidance, templates, and visual composition. It helps benchmark the thumbnail file, not subscriber notification settings or delivery timing.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/youtube/comments/1yk8c7t/thumbnails_not_appearing/" rel="noopener">Reddit discussion about thumbnails not appearing in a notification</a> is a community signal about an observed notification presentation. It is not authority for dimensions, delivery guarantees, app behavior, or a fix. The official notification and custom-thumbnail Help pages remain the source for the documented boundaries.</p>
+            <p data-original-evidence="yes">The comparison result is deliberately narrow: LightX and Snappa help describe local image preparation, Reddit surfaces a viewer symptom, and YouTube Help defines the publish and notification controls. None of the comparison pages supplies a separate notification-thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and notification questions</h2>
+            <h3>What is the YouTube thumbnail size for upload notifications?</h3>
+            <p>YouTube does not publish a separate upload-notification canvas in the reviewed Help pages. Measure the actual video or Short thumbnail under its own current image guidance.</p>
+            <h3>Will disabling notifications remove the thumbnail?</h3>
+            <p>The official page says subscribers will not get notifications or see the upload in their Subscriptions feed when the option is disabled. It does not define a separate image file for the notification path.</p>
+            <h3>Why did some subscribers not receive my upload notification?</h3>
+            <p>Check viewer notification settings, personalized timing, device settings, posting frequency, privacy after publishing, audience state, and known issues. Do not start with a new thumbnail size.</p>
+            <h3>Does a checked notification box guarantee delivery?</h3>
+            <p>No. YouTube says not every upload results in a notification and delivery depends on viewer and device settings. A checked publish choice is not a guarantee for every subscriber.</p>
+            <h3>Can Feed Thumbnail test a notification?</h3>
+            <p>No. It can measure a local image, not operate Studio, inspect a subscriber's account, or send and verify a notification.</p>
+            <h3>Should I export a notification-specific 1280 × 720 image?</h3>
+            <p>Do not export for an invented notification canvas. Export for the actual image object, then audit publication and delivery separately.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Keep the image source and delivery source named</h2>
+            <p data-original-evidence="yes">The custom-thumbnail Help page supplies the image recommendations and upload rules. The Skip sending upload notifications page supplies the subscriptions-feed and notify choice. The notification troubleshooting and viewer-notification pages supply delivery limits, personalized timing, audience restrictions, account settings, and device conditions. These pages answer different questions and remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, notification-delivery rate, or thumbnail-appearance estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/7457584?hl=en" rel="noopener">Skip sending upload notifications</a>, <a href="https://support.google.com/youtube/answer/7389684?hl=en" rel="noopener">Fix subscriber notification problems</a>, <a href="https://support.google.com/youtube/answer/3382248?hl=en" rel="noopener">Manage YouTube notifications</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-20.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
