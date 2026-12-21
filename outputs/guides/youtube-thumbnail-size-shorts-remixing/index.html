@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for Shorts remixing: keep the source thumbnail, remix permission, and a remixed Short's own image workflow separate." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-shorts-remixing/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Shorts Remixing: No Separate Canvas | Feed Thumbnail</title>
+    <style>
+      .sr-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .sr-figure img { display: block; width: 100%; height: auto; }
+      .sr-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .sr-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .sr-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .sr-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .sr-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .sr-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .sr-table { width: 100%; min-width: 780px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .sr-table th, .sr-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .sr-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .sr-table td { color: #56647a; font-size: 13px; }
+      .sr-table td strong { color: var(--ink); }
+      .sr-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #6d65ff; border-radius: 12px; background: #f0efff; color: #49466c; font-size: 14px; line-height: 1.7; }
+      .sr-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: sr-step; }
+      .sr-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: sr-step; }
+      .sr-steps li::before { content: counter(sr-step, decimal-leading-zero); color: #6d65ff; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .sr-figure { padding: 9px; } .sr-grid { grid-template-columns: 1fr; } .sr-table th, .sr-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · SHORTS REMIXING CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for Shorts remixing: no separate canvas</h1>
+            <p class="answer-lede"><strong>Keep the image, permission, and new Short separate.</strong> YouTube documents Shorts remixing as a setting that lets others create Shorts using the audio of a video. It does not publish a remix-specific thumbnail file, resolution, or aspect ratio. Audit the source video's thumbnail under the normal image rules. If you create or upload a new Short from remixed material, audit that new Short's own thumbnail path.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, <a href="https://support.google.com/youtube/answer/10623810?hl=en" rel="noopener">Create YouTube Shorts with remixed content</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-21.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Does Shorts remixing change YouTube thumbnail size?</h2>
+            <div class="sr-grid">
+              <div><strong>Source thumbnail</strong><span>The source video or Short keeps its own image dimensions, ratio, format, bytes, crop, and upload route. Remix permission does not replace that file.</span></div>
+              <div><strong>Remix permission</strong><span>Shorts remixing controls whether other creators can reuse audio or, where available, remix video content. It is a content-use setting, not an image canvas.</span></div>
+              <div><strong>New Short</strong><span>A creator who publishes a new Short has a new upload to audit. Use the current custom-Short thumbnail guidance for that object instead of inventing a remix size.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's Edit video settings page lists Thumbnail as one video detail and Shorts remixing as a separate advanced setting. The Shorts remixing row says it allows others to create Shorts using the audio of the video. That wording describes reuse permission, not a second thumbnail upload field.</p>
+            <p data-original-evidence="yes">YouTube's remixed-content page explains that Shorts made with remixed content are attributed back to the original work. It describes audio credit in the Sound Library and a link to the source video for visual remixes in the Shorts player. Those are attribution and discovery surfaces, not a published image dimension for a remix.</p>
+            <p data-original-evidence="yes">The custom-thumbnail page supplies the image rules: it recommends 3840 × 2160 for videos and 2160 × 3840 for Shorts, with a minimum width of 640 pixels for videos and a minimum height of 640 pixels for Shorts. It also recommends 16:9 for videos and 9:16 for Shorts. The page does not add a different size for a Short that uses remixed audio or video.</p>
+            <div class="sr-callout">A remixed sound is not a remix thumbnail. Do not resize the source image because someone used its audio, and do not assume the source thumbnail becomes the new creator's upload file.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE OBJECTS TO RECORD</div>
+            <h2 id="matrix-title">Separate the source, the permission, and the published Short</h2>
+            <p data-original-evidence="yes">The settings page places the thumbnail row and the Shorts remixing row in the same editing workflow. That visual proximity can make the two controls look like one image pipeline. A reproducible audit names each object and records only the evidence that belongs to it.</p>
+            <div class="sr-table-wrap">
+              <table class="sr-table">
+                <thead><tr><th>Object</th><th>First-party evidence</th><th>Thumbnail audit</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Source video or Short</strong></td><td>The source has its own Thumbnail detail and may be available for audio or video remixing.</td><td>Width, height, aspect ratio, format, byte limit, crop, object type, and upload device.</td><td>That a remix uses a copy of the source thumbnail.</td></tr>
+                  <tr><td><strong>Shorts remixing setting</strong></td><td>YouTube describes the setting as allowing others to create Shorts using the video's audio; eligible content can also be remixed through documented Shorts tools.</td><td>Record whether remixing is allowed, limited, or opted out where the account exposes that control.</td><td>That permission defines a new pixel size or guarantees a particular viewer surface.</td></tr>
+                  <tr><td><strong>Published remixed Short</strong></td><td>YouTube says remixed Shorts are attributed to the original work and can link back to the source.</td><td>Audit the new Short's own custom thumbnail route and use its current Short image guidance.</td><td>That source dimensions, source crop, or source thumbnail file automatically satisfy the new upload.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="sr-figure">
+              <img src="/assets/youtube-thumbnail-size-shorts-remixing.svg" alt="Diagram separating the source thumbnail, Shorts remixing permission, and a new remixed Short thumbnail." width="1200" height="700" />
+              <figcaption>Original local diagram. Remix permission connects content objects, but it does not create a separate thumbnail canvas.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The official remixed-content page says creators can remix audio from many Shorts and long-form videos, or use video segments with tools such as Cut, Green Screen, and Collab. It also says some videos may be unavailable because of privacy settings or copyright ownership. Availability and copyright are separate checks from the source image's dimensions.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="image-title" id="image-audit">
+            <div class="section-kicker">IMAGE AUDIT</div>
+            <h2 id="image-title">Choose the size from the published object</h2>
+            <p data-original-evidence="yes">For the source video, use the video thumbnail row in YouTube's current guidance: the recommendation is 3840 × 2160, the minimum width is 640 pixels, the preferred ratio is 16:9, and JPG or PNG are listed formats. A source video that is open to remixing still follows those image rules.</p>
+            <p data-original-evidence="yes">For a new Short, use the Short thumbnail row: the recommendation is 2160 × 3840, the minimum height is 640 pixels, and the preferred ratio is 9:16. YouTube's custom-thumbnail page says a creator can upload a custom Short thumbnail from a device in the Shorts editing path. The fact that the Short uses someone else's sound does not add another dimension.</p>
+            <p data-original-evidence="yes">If a remixed Short is created entirely inside YouTube's mobile creation tools, the creator may select a frame or follow the available Short upload path instead of uploading an external image. That is an upload-interface choice. It is not evidence that an audio remix has a special thumbnail canvas.</p>
+            <p data-original-evidence="yes">Keep the records in this order: identify the published object, measure or select its image, record the remix and copyright state, then test the viewer surface. This order prevents a permission problem or an attribution surface from being misdiagnosed as a YouTube thumbnail size problem.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to prepare a source or remixed Short</h2>
+            <ol class="sr-steps">
+              <li>Identify the source object: long-form video, Short, music video, or another eligible video. Record its URL and whether you are measuring the source or publishing a new object.</li>
+              <li>Measure the source image locally: width, height, ratio, format, bytes, crop, and export result. Keep this file record independent from the remix setting.</li>
+              <li>Open the published video's settings and record the Shorts remixing state. If the control is unavailable, record that fact instead of assuming permission.</li>
+              <li>Use YouTube's documented Remix, Use this sound, Cut, Green Screen, or Collab route when available. Do not download protected material and re-upload it merely because an audio or video remix surface exists.</li>
+              <li>If you publish a new Short, treat it as a new image object. Prepare a 9:16 Short thumbnail under the current custom-thumbnail guidance, or document the frame-selection path you used.</li>
+              <li>Record attribution and copyright evidence. YouTube says remixed content is attributed to the original work, but content used outside the creation tools can still create Content ID or takedown risk.</li>
+              <li>Test the viewer surface separately: source watch page, Sound Library or remix link, and the new Short. A surface result is not a replacement for the local file record.</li>
+            </ol>
+            <p data-original-evidence="yes">Feed Thumbnail can prepare and measure a local image, but it cannot sign in to YouTube Studio, change Shorts remixing permissions, invoke the YouTube mobile remix UI, verify a copyright license, or publish a Short. A local green check proves only the image facts that were measured.</p>
+            <p data-original-evidence="yes">If an audio remix is available but the source thumbnail looks unchanged, that is expected evidence: permission and image file are separate. If a new Short has a poor crop, fix the new Short's image path rather than changing the source image solely because it was remixed.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It is useful for a standard video thumbnail workflow, but it cannot toggle remixing or publish the result into a Short.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. It can help inspect a source thumbnail, but it cannot tell whether the audio is eligible for remixing, whether a source owner opted out, or which new Short a viewer will create.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, remix permission change, mobile remix action, account-specific copyright check, or Short publication was used for this guide. The verified claims are limited to public first-party documentation, the fixed comparison pages, and public local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page exposes upload and drag-and-drop entry points, a 1280 × 720 preset, custom width and height units, pan and scale controls, and JPG or PNG output. It is useful for preparing an image file; it does not expose YouTube remix permission or a remix-specific thumbnail size.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> currently presents a 3840 × 2160 video recommendation, a 2160 × 3840 Shorts recommendation, 16:9 and 9:16 ratios, and a preview workflow. It is a design and preview benchmark, not authority for whether a source can be remixed or how a copyright permission state works.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/NewTubers/comments/1klp2qb/want_to_use_youtube_audio_not_sure_how_to/" rel="noopener">Reddit discussion about using YouTube audio</a> shows a creator asking about the “Shorts remixing this video” surface, audio reuse, copyright claims, and monetization. It is useful community language for the discovery problem, but it is not authority for dimensions, rights, eligibility, or delivery behavior.</p>
+            <p data-original-evidence="yes">The comparison result is narrow: LightX covers local resizing, Snappa covers design guidance and preview, Reddit surfaces creator confusion around audio reuse, and YouTube Help defines the permission, attribution, copyright, and thumbnail boundaries. None of the benchmark pages supplies a separate remix-thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and Shorts remixing questions</h2>
+            <h3>What is the YouTube thumbnail size for Shorts remixing?</h3>
+            <p>YouTube does not publish a separate remix-thumbnail canvas in the reviewed Help pages. Use the source video's or the new Short's own current thumbnail guidance.</p>
+            <h3>Does using my audio copy my thumbnail to the remixer?</h3>
+            <p>Do not assume that. YouTube documents audio attribution and a source link, not a copied thumbnail file. The new creator should audit the published Short's own image path.</p>
+            <h3>Should a source video use 16:9 or 9:16?</h3>
+            <p>Use the image rule for the source object. YouTube's current guidance recommends 16:9 for videos and 9:16 for Shorts. Remix permission does not choose the ratio.</p>
+            <h3>Can I disable Shorts remixing by resizing the thumbnail?</h3>
+            <p>No. YouTube lists Shorts remixing as a setting in video details. A thumbnail export cannot change that permission state.</p>
+            <h3>Can Feed Thumbnail enable or test a remix?</h3>
+            <p>No. It can inspect and prepare local images, not sign in to Studio, change remix settings, operate the mobile remix flow, or verify a copyright permission.</p>
+            <h3>Why does a remixed Short have a different crop?</h3>
+            <p>A new Short has its own creation and image path. Check its own frame or custom thumbnail and its 9:16 preparation before changing the source thumbnail.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Name the image source and the remix source separately</h2>
+            <p data-original-evidence="yes">The Edit video settings page supplies the distinction between Thumbnail and Shorts remixing. The remixed-content page supplies the documented creation paths, attribution language, copyright warnings, and permission controls. The custom-thumbnail page supplies the current image recommendations and device-dependent limits. These pages answer different questions and remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, remix rate, copyright-clearance rate, or thumbnail-appearance estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, <a href="https://support.google.com/youtube/answer/10623810?hl=en" rel="noopener">Create YouTube Shorts with remixed content</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, reviewed 2026-12-21.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
