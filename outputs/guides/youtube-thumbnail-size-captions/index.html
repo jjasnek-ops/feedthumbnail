@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for subtitles and captions: keep the thumbnail image, caption text track, and viewer caption settings as separate paths." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-captions/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Subtitles and Captions: No Separate Canvas | Feed Thumbnail</title>
+    <style>
+      .cc-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .cc-figure img { display: block; width: 100%; height: auto; }
+      .cc-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .cc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .cc-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .cc-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .cc-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .cc-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .cc-table { width: 100%; min-width: 780px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .cc-table th, .cc-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .cc-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .cc-table td { color: #56647a; font-size: 13px; }
+      .cc-table td strong { color: var(--ink); }
+      .cc-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #24a58c; border-radius: 12px; background: #eaf9f5; color: #3f615d; font-size: 14px; line-height: 1.7; }
+      .cc-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: cc-step; }
+      .cc-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: cc-step; }
+      .cc-steps li::before { content: counter(cc-step, decimal-leading-zero); color: #24a58c; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .cc-figure { padding: 9px; } .cc-grid { grid-template-columns: 1fr; } .cc-table th, .cc-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · SUBTITLES AND CAPTIONS CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for subtitles and captions: no separate canvas</h1>
+            <p class="answer-lede"><strong>Keep the image, caption track, and viewer settings separate.</strong> YouTube describes subtitles and captions as text with timing information that is added to a video. It does not publish a caption-specific thumbnail file, resolution, or aspect ratio. Prepare the video or Short thumbnail under its own current image guidance, then audit captions as a separate accessibility and playback path.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/2734796?hl=en" rel="noopener">Add subtitles &amp; captions</a>, <a href="https://support.google.com/youtube/answer/100078?hl=en" rel="noopener">Manage caption settings</a>, <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-22.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Do subtitles or captions change YouTube thumbnail size?</h2>
+            <div class="cc-grid">
+              <div><strong>Thumbnail image</strong><span>The video or Short keeps its own dimensions, ratio, format, bytes, crop, and upload route. Caption text does not replace the image file.</span></div>
+              <div><strong>Caption track</strong><span>Subtitle and caption files contain words, timestamps, and sometimes position or style information. They are a timed text layer attached to the video.</span></div>
+              <div><strong>Viewer settings</strong><span>Viewers can turn captions on or off and change font, color, opacity, size, background, window, and edge style. Those controls do not resize the thumbnail.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's Edit video settings page lists Thumbnail as the image viewers see before choosing a video and lists Subtitles and captions as a separate video setting. This placement supports a practical boundary: the thumbnail is an image object, while captions are a timed text path.</p>
+            <p data-original-evidence="yes">The Add subtitles &amp; captions page says subtitle and caption files contain the text of what is said in the video and timestamps for when each line should be displayed. Some files also include position and style information. The page does not describe those files as thumbnails or add image dimensions to the caption workflow.</p>
+            <p data-original-evidence="yes">The Manage caption settings page describes a viewer's caption controls: font, color, opacity, size, background color and opacity, window color and opacity, and character edge style. These are player presentation controls. They are not a new upload canvas for the video or its thumbnail.</p>
+            <div class="cc-callout">Caption size in the player is not YouTube thumbnail size. If the captions look too large or too small, check the caption settings or text track; do not export a different thumbnail as the first fix.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE OBJECTS TO RECORD</div>
+            <h2 id="matrix-title">Separate the thumbnail, text track, and player state</h2>
+            <p data-original-evidence="yes">The upload and edit workflow puts thumbnail, language, caption certification, and subtitles near one another. That convenience can make an accessibility issue look like an image issue. A reproducible audit names each object and records only the evidence that belongs to it.</p>
+            <div class="cc-table-wrap">
+              <table class="cc-table">
+                <thead><tr><th>Object</th><th>First-party evidence</th><th>Record</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Thumbnail image</strong></td><td>YouTube's custom-thumbnail page supplies video and Short image recommendations, formats, ratios, and device limits.</td><td>Width, height, ratio, format, bytes, crop, export, object type, and upload device.</td><td>That a caption file changed the image or its pixel dimensions.</td></tr>
+                  <tr><td><strong>Caption track</strong></td><td>YouTube says subtitle and caption files contain text and display timestamps; some files include position and style data.</td><td>Language, file type, timing, transcript, speaker or sound labels, and publication status.</td><td>That timed text is baked into the custom thumbnail.</td></tr>
+                  <tr><td><strong>Viewer player</strong></td><td>Viewers can toggle captions and customize font, color, opacity, size, backgrounds, windows, and edges.</td><td>CC availability, on/off state, device, app or browser, and viewer caption style.</td><td>That a viewer caption setting is a source-thumbnail failure.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="cc-figure">
+              <img src="/assets/youtube-thumbnail-size-captions.svg" alt="Diagram separating a YouTube thumbnail image, a timed caption track, and viewer caption settings in the player." width="1200" height="700" />
+              <figcaption>Original local diagram. A caption track and viewer style can change playback text without creating a caption-specific thumbnail canvas.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">YouTube's subtitle workflow lets a creator upload a file with or without timing, auto-sync a transcript, or type text manually. The page says timing can take a few minutes and that a synchronized transcription can be published to the video. This publication state is separate from the thumbnail file state.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="image-title" id="image-audit">
+            <div class="section-kicker">IMAGE AUDIT</div>
+            <h2 id="image-title">Choose the thumbnail size from the published object</h2>
+            <p data-original-evidence="yes">For a regular video, YouTube's custom-thumbnail page recommends a 3840 × 2160 image, a minimum width of 640 pixels, a JPG or PNG format, and a 16:9 ratio. Caption availability does not add a different video-thumbnail resolution.</p>
+            <p data-original-evidence="yes">For a Short, the same page recommends 2160 × 3840, a minimum height of 640 pixels, JPG or PNG, and a 9:16 ratio for the uploaded custom image. Subtitles, captions, or embedded text do not turn the Short into a different thumbnail object.</p>
+            <p data-original-evidence="yes">The thumbnail guidance also says that thumbnails are used as the preview image in the embedded player and lists device-dependent file limits. Those image rules answer the thumbnail question. Caption files have their own supported file and timing workflow, so a creator should not use the thumbnail byte limit as a caption-file limit.</p>
+            <p data-original-evidence="yes">There is an important production distinction between a caption track and text burned into video frames. A closed-caption track can be toggled and styled by the player. Text embedded into the pixels becomes part of the video frame and may appear in a selected Short thumbnail frame, but that does not create a new caption-specific thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to audit a thumbnail and caption path</h2>
+            <ol class="cc-steps">
+              <li>Identify the published object: regular video, Short, podcast, or another YouTube image type. Record whether you are measuring a thumbnail or testing playback text.</li>
+              <li>Measure the final local image: width, height, ratio, format, bytes, crop, and export result. Keep the image record independent from captions.</li>
+              <li>Set or confirm the video's language and caption certification in the video details. Record the language and the certification state separately from the image.</li>
+              <li>Open YouTube Studio's Subtitles path and choose an upload file, auto-sync transcript, or manual entry. Record timing, file type, language, and publication status.</li>
+              <li>Test a consenting viewer account with captions off and on. Record device, app or browser, caption availability, font style, size, color, opacity, and whether the track is readable.</li>
+              <li>Check the thumbnail surface separately: watch page, feed, embedded player, or Short surface. A caption playback result is not proof that the thumbnail file is correct or incorrect.</li>
+              <li>If text needs to appear in the image, design it intentionally in the thumbnail or video frame. Do not confuse burned-in text with a YouTube caption track.</li>
+            </ol>
+            <p data-original-evidence="yes">Feed Thumbnail can prepare and measure a local image, but it cannot sign in to YouTube Studio, upload a subtitle file, set a language, publish captions, or inspect a viewer's caption preferences. A local green check proves only the image facts that were measured.</p>
+            <p data-original-evidence="yes">If captions are missing, delayed, or styled unexpectedly, inspect the language, file, timing, publication status, viewer CC state, and device settings before changing the thumbnail. If the thumbnail is blurry or cropped, inspect the image object and surface separately from the caption track.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It can prepare a thumbnail image, but it cannot create a caption file or preview YouTube's real caption player.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. It can help inspect a source thumbnail, but it cannot reveal the caption language, track timing, viewer CC state, or whether captions were published in Studio.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, thumbnail upload, subtitle upload, language edit, caption publication, or account-specific viewer test was used for this guide. The verified claims are limited to public first-party documentation, the fixed comparison pages, and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page exposes upload and drag-and-drop entry points, a 1280 × 720 preset, custom width and height units, pan and scale controls, and JPG or PNG output. It helps prepare the image layer; it does not create or validate a caption track.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> presents current video and Shorts size guidance, 16:9 and 9:16 ratios, and a preview workflow. It is a design benchmark, not authority for captions, accessibility text tracks, language settings, or viewer caption styling.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/YouTubeCreators/comments/1v77g20/how_do_you_handle_short_thumbnails/" rel="noopener">Reddit discussion about Shorts thumbnails with embedded subtitles</a> describes a creator trying to select a clean Short frame when embedded subtitles make the frame awkward. It is a useful community symptom signal, but it is not authority for thumbnail dimensions, caption tracks, or YouTube's upload rules.</p>
+            <p data-original-evidence="yes">The comparison result is narrow: LightX covers local image preparation, Snappa covers design and preview, Reddit surfaces the embedded-text versus selected-frame problem, and YouTube Help defines the caption file and viewer settings. None of the comparison pages supplies a separate thumbnail size for subtitles or captions.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and caption questions</h2>
+            <h3>What is the YouTube thumbnail size for subtitles?</h3>
+            <p>YouTube does not publish a subtitle-specific thumbnail canvas in the reviewed Help pages. Use the current video or Short thumbnail guidance for the image object.</p>
+            <h3>Do captions get included in the thumbnail?</h3>
+            <p>A caption track is timed text for playback and can be toggled by the viewer. Text burned into a video frame may appear when that frame is selected, but that is different from a caption track.</p>
+            <h3>Does changing caption font size resize my thumbnail?</h3>
+            <p>No. Font, color, opacity, size, background, window, and edge settings belong to the viewer's caption presentation, not the uploaded thumbnail file.</p>
+            <h3>Should I export a larger thumbnail because captions are enabled?</h3>
+            <p>No. Export for the actual video or Short image object. If caption readability is the problem, inspect the track and player settings separately.</p>
+            <h3>Can Feed Thumbnail upload or test captions?</h3>
+            <p>No. It can measure and prepare a local image, not operate Studio, upload a subtitle file, publish a track, or inspect a viewer's caption settings.</p>
+            <h3>Why does a Short thumbnail show half a subtitle line?</h3>
+            <p>The selected image may be a video frame with burned-in text. Choose or prepare a cleaner frame for the Short image path; do not treat that frame as proof of a caption-track size rule.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Name the image source and text source separately</h2>
+            <p data-original-evidence="yes">The Edit video settings page supplies the distinction between Thumbnail and Subtitles and captions. The Add subtitles &amp; captions page supplies the text, timing, upload, auto-sync, and manual-entry workflow. The Manage caption settings page supplies viewer presentation controls. The custom-thumbnail page supplies image recommendations and device-dependent limits. These pages answer different questions and remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, caption-availability rate, accessibility score, or thumbnail-appearance estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/2734796?hl=en" rel="noopener">Add subtitles &amp; captions</a>, <a href="https://support.google.com/youtube/answer/100078?hl=en" rel="noopener">Manage caption settings</a>, <a href="https://support.google.com/youtube/answer/57404?hl=en" rel="noopener">Edit video settings</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, reviewed 2026-12-22.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
