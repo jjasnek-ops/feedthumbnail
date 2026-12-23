@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for localized thumbnails: use the normal video thumbnail canvas for each language image and keep locale routing separate." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-localized/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Localized Thumbnails: Same Canvas, Separate Language Files | Feed Thumbnail</title>
+    <style>
+      .lt-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .lt-figure img { display: block; width: 100%; height: auto; }
+      .lt-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .lt-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .lt-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .lt-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .lt-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .lt-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .lt-table { width: 100%; min-width: 780px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .lt-table th, .lt-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .lt-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .lt-table td { color: #56647a; font-size: 13px; }
+      .lt-table td strong { color: var(--ink); }
+      .lt-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #ff795f; border-radius: 12px; background: #fff1eb; color: #674b46; font-size: 14px; line-height: 1.7; }
+      .lt-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: lt-step; }
+      .lt-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: lt-step; }
+      .lt-steps li::before { content: counter(lt-step, decimal-leading-zero); color: #ff795f; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .lt-figure { padding: 9px; } .lt-grid { grid-template-columns: 1fr; } .lt-table th, .lt-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · LOCALIZED THUMBNAIL CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for localized thumbnails: same canvas, separate language files</h1>
+            <p class="answer-lede"><strong>Localize the file, not the size rule.</strong> YouTube's multi-language Help page says long-form videos can have thumbnails in different languages, and that viewers can be shown a thumbnail matching their language setting. It does not publish a locale-specific pixel size. Prepare each language variant as a normal video thumbnail, keep the language assignment separate, and test the viewer-facing fallback independently.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/13338784?hl=en" rel="noopener">Add Multi-language features to your videos</a>, <a href="https://support.google.com/youtube/answer/6304325?hl=en" rel="noopener">Change the language of your uploaded video</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-23.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">What is the YouTube thumbnail size for localized thumbnails?</h2>
+            <div class="lt-grid">
+              <div><strong>Base video image</strong><span>Use the normal custom-thumbnail guidance for the long-form video: 3840 × 2160 recommended, 16:9, JPG or PNG, and the applicable device limit.</span></div>
+              <div><strong>Language variant</strong><span>Upload a separate image for a selected language in the Languages path. The official multi-language page does not add a different pixel canvas for each locale.</span></div>
+              <div><strong>Viewer surface</strong><span>YouTube says localized thumbnails can match a viewer's language setting. Locale selection, fallback, and actual display are separate tests from local file dimensions.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's Add Multi-language features page says that, for long-form videos, creators can upload thumbnails in different languages. It later calls these localized thumbnails and says viewers will be shown thumbnails that match their language setting. The documented feature is a set of language-specific image assets attached to one video, not a new thumbnail dimension.</p>
+            <p data-original-evidence="yes">The same page gives the Studio route: upload the base thumbnail, open Languages, choose a language, select Add next to Thumbnail, choose an image, and click Update. The steps identify the language association and the file upload, but they do not prescribe a locale-specific width, height, ratio, or byte limit.</p>
+            <p data-original-evidence="yes">YouTube's custom-thumbnail page supplies the image rules that remain available for the video object: 3840 × 2160 for videos, minimum width 640 pixels, JPG or PNG, 16:9 for videos, and device-dependent limits. Use those rules for each localized long-form thumbnail unless YouTube presents a more specific account or upload instruction.</p>
+            <div class="lt-callout">A localized thumbnail is a different language asset, not a different geometry. Make the words fit the same video canvas; do not invent a Spanish, Swedish, or Italian pixel size.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE OBJECTS TO RECORD</div>
+            <h2 id="matrix-title">Separate the image, language assignment, and viewer result</h2>
+            <p data-original-evidence="yes">The multi-language workflow sits beside audio, title, description, and subtitle controls. That makes it easy to treat a missing localized image as a file-size problem. A reproducible audit names the image, the language record, and the viewer surface separately.</p>
+            <div class="lt-table-wrap">
+              <table class="lt-table">
+                <thead><tr><th>Object</th><th>First-party evidence</th><th>Record</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Base thumbnail</strong></td><td>The custom-thumbnail page gives current video recommendations, formats, ratio, minimum, and device limits.</td><td>Width, height, ratio, format, bytes, crop, export, source language, and upload device.</td><td>That one base file is the only image shown to every language.</td></tr>
+                  <tr><td><strong>Localized asset</strong></td><td>The multi-language page says a long-form video can have thumbnails in different languages and gives the Languages upload path.</td><td>Language label, image file, dimensions, format, bytes, upload date, and Studio save state.</td><td>That the locale label changes the image's required pixel size.</td></tr>
+                  <tr><td><strong>Viewer presentation</strong></td><td>YouTube says localized thumbnails can match the viewer's language setting.</td><td>Viewer language, account state, device, app or browser, displayed variant, and fallback result.</td><td>That a missing variant proves the local image is invalid or that YouTube auto-translated it.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="lt-figure">
+              <img src="/assets/youtube-thumbnail-size-localized.svg" alt="Diagram separating one base video thumbnail, language-specific thumbnail variants, and the viewer language surface." width="1200" height="700" />
+              <figcaption>Original local diagram. Localized thumbnails branch by language, but every file still needs its own normal image audit.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The official page describes localized thumbnails as creator-uploaded images. It does not say that YouTube automatically translates the words inside a thumbnail, and it does not promise that every viewer will see a variant. Treat any observed language mismatch, disappearance, or fallback as a surface result that needs a separate account and device test.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="size-title" id="size-audit">
+            <div class="section-kicker">IMAGE AUDIT</div>
+            <h2 id="size-title">Use the regular video thumbnail rules for each language file</h2>
+            <p data-original-evidence="yes">For a long-form video, prepare the base and language variants on the same 16:9 canvas. YouTube recommends 3840 × 2160 for videos, accepts JPG or PNG formats, and lists a minimum width of 640 pixels. The mobile and desktop file-limit rows still apply to the device used to upload the image.</p>
+            <p data-original-evidence="yes">The custom-thumbnail page does not define a smaller or larger canvas for localized thumbnails. It describes the image as the preview used in the embedded player and gives the general video-thumbnail guidance. A translated headline may need different typography or line breaks, but that is a design decision inside the same image geometry.</p>
+            <p data-original-evidence="yes">Do not apply the localized-thumbnail page to Shorts by assumption. Its specific wording says long-form videos can upload thumbnails in different languages. Shorts have their own custom-thumbnail guidance, including a 9:16 recommendation, and this guide does not claim that the multi-language feature creates per-language Short thumbnails.</p>
+            <p data-original-evidence="yes">A good handoff keeps a base export and each localized export named by language. Record the measured dimensions and bytes for every file before opening Studio. If a locale image is not shown later, the record lets you distinguish a local file problem from a language-routing or Studio-state problem.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to prepare and test localized thumbnails</h2>
+            <ol class="lt-steps">
+              <li>Confirm the object: this documented localized-thumbnail path is for a long-form video. Do not silently extend the claim to Shorts or podcast artwork.</li>
+              <li>Prepare the base image on the normal 16:9 video canvas. Record width, height, ratio, format, bytes, crop, and export result.</li>
+              <li>Duplicate the design for each target language. Translate visible text deliberately, preserve the visual hierarchy, and keep the same canvas geometry unless the editor requires a local design adjustment.</li>
+              <li>Record every file by language before uploading. Keep an evidence table with the locale, filename, dimensions, format, bytes, and review status.</li>
+              <li>In YouTube Studio, upload the base thumbnail, open Languages, choose the target language, add its thumbnail, and save or update the language asset.</li>
+              <li>Test with a consenting viewer account whose language setting is known. Record the device, app or browser, displayed thumbnail, fallback, and whether a fresh session differs.</li>
+              <li>If a variant is missing, do not immediately resize it. Recheck the language label, Studio save state, account eligibility, cache or session, and the displayed surface before changing the file.</li>
+            </ol>
+            <p data-original-evidence="yes">Feed Thumbnail can prepare and measure each local language image, but it cannot sign in to YouTube Studio, select a language, upload a localized thumbnail, verify account access, or observe the viewer's language routing. A local green check proves only the file facts that were measured.</p>
+            <p data-original-evidence="yes">If a viewer sees the base image instead of a localized variant, that is not automatically a dimension failure. YouTube's public page describes the feature and its intended language match, but it does not expose an anonymous diagnostic for account routing or Studio persistence.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It can prepare one image at a time, but it cannot create a locale association or publish a thumbnail variant in Studio.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. It can help inspect a public base thumbnail, but it cannot reveal which language asset a viewer received, whether a localized upload was saved, or whether a Studio session is showing stale state.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, localized thumbnail upload, language assignment, viewer-language change, or account-specific surface test was used for this guide. The verified claims are limited to public first-party documentation, the fixed comparison pages, and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page exposes upload and drag-and-drop entry points, a 1280 × 720 preset, custom width and height units, pan and scale controls, and JPG or PNG output. It helps prepare each language image; it does not assign a language-specific YouTube asset.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> presents current 3840 × 2160 video guidance, a 16:9 ratio, a preview workflow, and design advice. It is a design benchmark, not authority for localized thumbnail routing or viewer language behavior.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/NewTubers/comments/1rniiay/multilingual_thumbnail_not_saving_on_youtube/" rel="noopener">Reddit discussion about a multilingual thumbnail not saving</a> reports that a creator's language-specific image appeared and then disappeared from the Studio view. It is a community symptom signal only; it does not establish a universal bug, fix, dimension, or save guarantee.</p>
+            <p data-original-evidence="yes">The comparison result is narrow: LightX covers local resizing, Snappa covers design and preview, Reddit surfaces a persistence and visibility symptom, and YouTube Help defines localized thumbnail creation and general image rules. None of the comparison pages supplies a locale-specific thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and localized thumbnail questions</h2>
+            <h3>What is the YouTube thumbnail size for localized thumbnails?</h3>
+            <p>Use the normal long-form video thumbnail guidance: 3840 × 2160 recommended, 16:9, JPG or PNG, and the applicable device limit. YouTube's multi-language page does not publish a separate locale canvas.</p>
+            <h3>Can I upload a different thumbnail for each language?</h3>
+            <p>YouTube's multi-language Help page says long-form videos can have thumbnails in different languages and gives the Languages upload path. The account must expose the relevant Studio feature.</p>
+            <h3>Does YouTube automatically translate the words in my thumbnail?</h3>
+            <p>The official page documents creator-uploaded localized images. It does not say that it automatically translates text inside a thumbnail, so do not promise that behavior.</p>
+            <h3>Why did my localized thumbnail disappear?</h3>
+            <p>Public documentation does not provide an anonymous diagnostic. Recheck the file, language selection, Studio save state, account access, session, viewer language, and surface before changing dimensions.</p>
+            <h3>Do localized thumbnail rules apply to Shorts?</h3>
+            <p>This guide does not claim that. The multi-language page specifically discusses long-form video thumbnails; Shorts have their own custom-thumbnail guidance.</p>
+            <h3>Can Feed Thumbnail upload a localized thumbnail?</h3>
+            <p>No. It can measure and prepare local image files, not operate Studio, attach a language, verify access, or test viewer routing.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Name the image source and language source separately</h2>
+            <p data-original-evidence="yes">The Multi-language features page supplies the documented localized-thumbnail feature, long-form scope, language upload path, and viewer-language behavior. The Change video language page supplies the relationship between original language, translated subtitles, and Studio language settings. The custom-thumbnail page supplies image recommendations, formats, ratios, and device-dependent limits. These pages answer different questions and remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, locale match rate, save rate, or thumbnail-appearance estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/13338784?hl=en" rel="noopener">Add Multi-language features to your videos</a>, <a href="https://support.google.com/youtube/answer/6304325?hl=en" rel="noopener">Change the language of your uploaded video</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, reviewed 2026-12-23.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
