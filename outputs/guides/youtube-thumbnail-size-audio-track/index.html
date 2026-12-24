@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for multi-language audio: keep the video or Short image rules separate from audio tracks, language selection, and viewer playback." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-audio-track/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Multi-language Audio: No Separate Canvas | Feed Thumbnail</title>
+    <style>
+      .at-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .at-figure img { display: block; width: 100%; height: auto; }
+      .at-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .at-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .at-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .at-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .at-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .at-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .at-table { width: 100%; min-width: 780px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .at-table th, .at-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .at-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .at-table td { color: #56647a; font-size: 13px; }
+      .at-table td strong { color: var(--ink); }
+      .at-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #6d65ff; border-radius: 12px; background: #f0efff; color: #49466c; font-size: 14px; line-height: 1.7; }
+      .at-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: at-step; }
+      .at-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: at-step; }
+      .at-steps li::before { content: counter(at-step, decimal-leading-zero); color: #6d65ff; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .at-figure { padding: 9px; } .at-grid { grid-template-columns: 1fr; } .at-table th, .at-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · MULTI-LANGUAGE AUDIO CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for multi-language audio: no separate canvas</h1>
+            <p class="answer-lede"><strong>Keep the image, audio track, and playback language separate.</strong> YouTube's multi-language Help page lets creators attach additional audio tracks in different languages to one video or Short. It does not introduce an audio-track thumbnail file, resolution, or aspect ratio. Prepare the video or Short image under its normal thumbnail rules, then audit audio files, language selection, and viewer playback as a separate path.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/13338784?hl=en" rel="noopener">Add Multi-language features to your videos</a>, <a href="https://support.google.com/youtube/answer/13339776?hl=en" rel="noopener">Watch videos in your preferred language</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-24.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Does a multi-language audio track change YouTube thumbnail size?</h2>
+            <div class="at-grid">
+              <div><strong>Video or Short image</strong><span>The published object keeps its own thumbnail dimensions, ratio, format, bytes, crop, and upload route. Adding an audio track does not replace the image file.</span></div>
+              <div><strong>Audio track</strong><span>Multi-language audio is an additional audio-only file attached to the video or Short. It has its own language, format, length, copyright, and Studio publication record.</span></div>
+              <div><strong>Viewer playback</strong><span>YouTube can default audio to a viewer's preferred language, and viewers can switch tracks in player settings. Playback selection is not an image-size rule.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's Add Multi-language features page says creators can upload audio tracks in different languages to a single video or Short. It describes the extra audio as a track attached to the existing object, not as a new video image or a second thumbnail upload.</p>
+            <p data-original-evidence="yes">The same page says the viewer's preferred language can determine the default audio and that viewers can change languages in their settings or the video player. It also says creators must record or obtain dubbed audio; the feature does not automatically create the tracks. These are language and audio rules, not thumbnail rules.</p>
+            <p data-original-evidence="yes">YouTube's custom-thumbnail page supplies the image rules: 3840 × 2160 for videos and 2160 × 3840 for Shorts, with the applicable minimums, formats, ratios, and device-dependent limits. The custom-thumbnail page does not add a different size when a video or Short has multiple audio tracks.</p>
+            <div class="at-callout">An audio track is not an image variant. Do not resize the thumbnail because a dubbed track was added, and do not use the audio file's format or length as evidence about the thumbnail file.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE OBJECTS TO RECORD</div>
+            <h2 id="matrix-title">Separate the image, audio asset, and language surface</h2>
+            <p data-original-evidence="yes">The multi-language page places audio tracks and localized thumbnails in one feature family, which can make the two assets look like one localization bundle. They are different records: a localized thumbnail is an image asset for a long-form video, while a multi-language audio track is an audio asset for a video or Short.</p>
+            <div class="at-table-wrap">
+              <table class="at-table">
+                <thead><tr><th>Object</th><th>First-party evidence</th><th>Record</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Thumbnail image</strong></td><td>The custom-thumbnail page gives the current video and Short recommendations, formats, ratios, minimums, and device limits.</td><td>Width, height, ratio, format, bytes, crop, object type, and upload device.</td><td>That a dubbed track requires a new image canvas.</td></tr>
+                  <tr><td><strong>Language audio file</strong></td><td>YouTube says multi-language audio files must use a supported audio-only format and be roughly the same length as the video.</td><td>Language, audio-only format, duration, source, copyright state, upload, and publish status.</td><td>That an audio file's length or format is a thumbnail limit.</td></tr>
+                  <tr><td><strong>Viewer language surface</strong></td><td>Viewers can set preferred languages and choose Audio track in the player when additional languages are available.</td><td>Preferred language, player choice, device, app or browser, selected track, and fallback.</td><td>That the selected audio determines which thumbnail pixels must be used.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="at-figure">
+              <img src="/assets/youtube-thumbnail-size-audio-track.svg" alt="Diagram separating a YouTube thumbnail image, multi-language audio tracks, and the viewer audio-language surface." width="1200" height="700" />
+              <figcaption>Original local diagram. Audio-language routing changes playback selection without creating an audio-specific thumbnail canvas.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The official page says secondary audio content may be removed if YouTube detects that its copyrighted content differs from the original audio. That is a copyright and audio-file condition. It does not say that the thumbnail is removed, resized, or re-rendered because the audio track changed.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="image-title" id="image-audit">
+            <div class="section-kicker">IMAGE AUDIT</div>
+            <h2 id="image-title">Choose the thumbnail size from the published object</h2>
+            <p data-original-evidence="yes">For a regular video with multiple audio tracks, use the video thumbnail row: YouTube recommends 3840 × 2160, a minimum width of 640 pixels, JPG or PNG, and a 16:9 ratio. The audio language does not select a different video thumbnail geometry.</p>
+            <p data-original-evidence="yes">For a Short with multiple audio tracks, use the Short thumbnail row: YouTube recommends 2160 × 3840, a minimum height of 640 pixels, JPG or PNG, and a 9:16 ratio. The presence of a dubbed track does not turn a Short into a landscape image object.</p>
+            <p data-original-evidence="yes">The multi-language audio page says the uploaded file must be an audio-only format and roughly the same length as the video. Do not run that file through an image resizer, and do not use the thumbnail's 50 MB device row as an audio-upload requirement. These are separate file contracts.</p>
+            <p data-original-evidence="yes">The official page documents localized thumbnails in a separate section for long-form videos. Do not assume that a viewer who receives a Spanish audio track also receives a Spanish thumbnail, or that a localized thumbnail changes when the viewer switches audio. Test those surfaces independently.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to audit an image and multi-language audio path</h2>
+            <ol class="at-steps">
+              <li>Identify the published object: long-form video or Short. Record which thumbnail rule applies before looking at the audio settings.</li>
+              <li>Measure the final local image: width, height, ratio, format, bytes, crop, and export result. Keep this record independent from language audio.</li>
+              <li>Prepare each dubbed track as an audio-only file in a supported format and check that its length is roughly aligned with the video.</li>
+              <li>In YouTube Studio on desktop, open Languages, select the video, choose Add Language, add the Dub file, and record the language and publication state.</li>
+              <li>Check whether an automatic dub already exists for the selected language. The official page says it may need to be deleted before uploading a creator-provided version.</li>
+              <li>Test with a consenting viewer account: preferred language, player Audio track choice, device, app or browser, selected audio, and fallback result.</li>
+              <li>Check the thumbnail surface separately. If the image is wrong, audit the image object; if the voice is wrong, audit the audio object. Do not use one result as proof of the other.</li>
+            </ol>
+            <p data-original-evidence="yes">Feed Thumbnail can prepare and measure a local image, but it cannot sign in to YouTube Studio, upload an audio track, set preferred languages, inspect Advanced features, verify a copyright match, or observe the player language selection. A local green check proves only the image facts that were measured.</p>
+            <p data-original-evidence="yes">If a viewer hears the original language while seeing an expected thumbnail, that is evidence about audio preference, track availability, or player state, not proof that the thumbnail size is wrong. If the image is cropped, fix the image path without changing audio settings.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It can prepare a thumbnail image, but it cannot create, inspect, or publish an audio track.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. It can help inspect a public thumbnail, but it cannot reveal the available audio languages, viewer preference, Advanced features eligibility, copyright state, or which track the player selected.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, thumbnail upload, audio upload, language preference change, automatic-dubbing change, copyright check, or account-specific viewer test was used for this guide. The verified claims are limited to public first-party documentation, the fixed comparison pages, and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page exposes upload and drag-and-drop entry points, a 1280 × 720 preset, custom width and height units, pan and scale controls, and JPG or PNG output. It helps prepare the image layer; it does not inspect audio tracks or viewer language.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> presents current video and Shorts guidance, 16:9 and 9:16 ratios, and a preview workflow. It is a design benchmark, not authority for multi-language audio eligibility, audio-only files, or player selection.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/youtube/comments/1sq16sj/anyone_else_seeing_zero_reach_on_multilanguage/" rel="noopener">Reddit discussion about Multi-Language Audio reach</a> describes a creator who localized audio, titles, descriptions, and thumbnails but reported no views outside the original language. It is a community performance symptom, not authority for thumbnail dimensions, audio eligibility, indexing, or reach guarantees.</p>
+            <p data-original-evidence="yes">The comparison result is narrow: LightX covers local image preparation, Snappa covers design and preview, Reddit surfaces a distribution symptom, and YouTube Help defines audio-file, language, viewer, and thumbnail boundaries. None of the comparison pages supplies an audio-specific thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and multi-language audio questions</h2>
+            <h3>What is the YouTube thumbnail size for multiple audio tracks?</h3>
+            <p>Use the normal rule for the published object: 3840 × 2160 and 16:9 for a video, or 2160 × 3840 and 9:16 for a Short. The audio track does not add a new image canvas.</p>
+            <h3>Does a dubbed audio track need a different thumbnail?</h3>
+            <p>Not because of the audio file itself. YouTube documents localized thumbnails separately for long-form videos; do not assume that adding audio automatically creates or selects a localized image.</p>
+            <h3>Can I use an image file as the audio track?</h3>
+            <p>No. The multi-language audio page describes a supported audio-only file with roughly the same length as the video. Keep image and audio files in their own workflows.</p>
+            <h3>Why is the original language playing?</h3>
+            <p>Check preferred language, the player Audio track menu, the track's publication state, account access, and device or app state. Do not start with a new thumbnail size.</p>
+            <h3>Can Feed Thumbnail upload or test dubbed audio?</h3>
+            <p>No. It can measure and prepare local image files, not operate Studio, upload audio, inspect eligibility, or test viewer language routing.</p>
+            <h3>Does multi-language audio apply to Shorts?</h3>
+            <p>YouTube's multi-language page says additional audio tracks can be uploaded to a video or Short. The thumbnail still follows the object's own image guidance; this is separate from localized thumbnails, which the page specifically discusses for long-form videos.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Name the image source and audio source separately</h2>
+            <p data-original-evidence="yes">The Multi-language features page supplies the audio-track scope, viewer default language, Studio upload path, audio-only format requirement, length guidance, copyright warning, and Advanced features boundary. The preferred-language page supplies the viewer Audio track control. The custom-thumbnail page supplies the current image recommendations, formats, ratios, minimums, and device limits. These pages answer different questions and remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, audio-language match rate, dubbing quality score, or thumbnail-appearance estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/13338784?hl=en" rel="noopener">Add Multi-language features to your videos</a>, <a href="https://support.google.com/youtube/answer/13339776?hl=en" rel="noopener">Watch videos in your preferred language</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, reviewed 2026-12-24.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Audio tracks and thumbnail image objects</title>
+  <desc id="desc">A diagram separates a thumbnail image, multi-language audio tracks, and the viewer audio-language surface.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f6ff"/>
+      <stop offset="1" stop-color="#effaf8"/>
+    </linearGradient>
+    <linearGradient id="image" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d65ff"/>
+      <stop offset="1" stop-color="#9a8cff"/>
+    </linearGradient>
+    <linearGradient id="audio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff795f"/>
+      <stop offset="1" stop-color="#ffb46e"/>
+    </linearGradient>
+    <linearGradient id="viewer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24a58c"/>
+      <stop offset="1" stop-color="#7bd5bc"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#2d3558" flood-opacity=".13"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#ff795f"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="700" rx="34" fill="url(#bg)"/>
+  <text x="70" y="78" fill="#1d2741" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Audio tracks are not thumbnail canvases</text>
+  <text x="70" y="116" fill="#65718a" font-family="Arial, Helvetica, sans-serif" font-size="18">Keep the image, language audio, and player selection as separate evidence paths.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="190" width="300" height="250" rx="24" fill="#ffffff"/>
+    <rect x="100" y="225" width="240" height="135" rx="16" fill="url(#image)"/>
+    <circle cx="164" cy="280" r="26" fill="#ffffff" opacity=".9"/>
+    <path d="M153 280 l9 9 18 -21" fill="none" stroke="#6d65ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="218" y="256" width="92" height="13" rx="6" fill="#ffffff" opacity=".76"/>
+    <rect x="218" y="282" width="70" height="13" rx="6" fill="#ffffff" opacity=".55"/>
+    <text x="100" y="397" fill="#1d2741" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Thumbnail image</text>
+    <text x="100" y="426" fill="#65718a" font-family="Arial, Helvetica, sans-serif" font-size="16">Video or Short rule</text>
+  </g>
+
+  <path d="M370 315 C420 315 430 250 485 250" fill="none" stroke="#ff795f" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M370 315 C420 315 430 380 485 380" fill="none" stroke="#ff795f" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="485" y="178" width="238" height="124" rx="22" fill="url(#audio)"/>
+    <path d="M532 250 v-28 M548 262 v-52 M564 248 v-25 M580 266 v-58 M596 251 v-31" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".94"/>
+    <text x="630" y="235" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">English audio</text>
+    <text x="630" y="262" fill="#fff0e8" font-family="Arial, Helvetica, sans-serif" font-size="14">audio-only file</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="485" y="354" width="238" height="124" rx="22" fill="url(#audio)"/>
+    <path d="M532 426 v-28 M548 438 v-52 M564 424 v-25 M580 442 v-58 M596 427 v-31" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".94"/>
+    <text x="630" y="411" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Spanish audio</text>
+    <text x="630" y="438" fill="#fff0e8" font-family="Arial, Helvetica, sans-serif" font-size="14">separate language track</text>
+  </g>
+
+  <path d="M723 240 C770 240 782 315 830 315" fill="none" stroke="#ff795f" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M723 416 C770 416 782 315 830 315" fill="none" stroke="#ff795f" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="830" y="190" width="300" height="250" rx="24" fill="#ffffff"/>
+    <rect x="886" y="225" width="188" height="135" rx="16" fill="url(#viewer)"/>
+    <circle cx="946" cy="292" r="28" fill="#ffffff" opacity=".9"/>
+    <path d="M936 292 l10 10 19 -23" fill="none" stroke="#24a58c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="992" y="268" width="54" height="12" rx="6" fill="#ffffff" opacity=".72"/>
+    <rect x="992" y="294" width="38" height="12" rx="6" fill="#ffffff" opacity=".52"/>
+    <text x="980" y="397" text-anchor="middle" fill="#1d2741" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Player selection</text>
+    <text x="980" y="426" text-anchor="middle" fill="#65718a" font-family="Arial, Helvetica, sans-serif" font-size="16">preferred language</text>
+  </g>
+
+  <rect x="70" y="515" width="1060" height="104" rx="20" fill="#ffffff" opacity=".82" stroke="#dedcf3"/>
+  <circle cx="108" cy="567" r="21" fill="#ff795f"/>
+  <path d="M108 554 v19 M108 582 v2" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <text x="150" y="558" fill="#1d2741" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Audit rule</text>
+  <text x="150" y="588" fill="#65718a" font-family="Arial, Helvetica, sans-serif" font-size="17">Audio-language routing changes playback selection, not the image dimensions of the thumbnail.</text>
+</svg>
