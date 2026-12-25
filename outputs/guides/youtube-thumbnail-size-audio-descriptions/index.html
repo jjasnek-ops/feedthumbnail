@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for audio descriptions: keep the video or Short image rules separate from the descriptive audio track, language, file, and viewer tests." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-audio-descriptions/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Audio Descriptions: No Separate Canvas | Feed Thumbnail</title>
+    <style>
+      .ad-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .ad-figure img { display: block; width: 100%; height: auto; }
+      .ad-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .ad-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .ad-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .ad-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .ad-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .ad-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .ad-table { width: 100%; min-width: 780px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .ad-table th, .ad-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .ad-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .ad-table td { color: #56647a; font-size: 13px; }
+      .ad-table td strong { color: var(--ink); }
+      .ad-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #6d65ff; border-radius: 12px; background: #f0efff; color: #49466c; font-size: 14px; line-height: 1.7; }
+      .ad-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: ad-step; }
+      .ad-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: ad-step; }
+      .ad-steps li::before { content: counter(ad-step, decimal-leading-zero); color: #6d65ff; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .ad-figure { padding: 9px; } .ad-grid { grid-template-columns: 1fr; } .ad-table th, .ad-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · AUDIO DESCRIPTION CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for audio descriptions: no separate canvas</h1>
+            <p class="answer-lede"><strong>Keep the thumbnail and descriptive-audio track as separate file contracts.</strong> YouTube's audio-description help page defines a narration track that explains what is happening on screen during natural pauses. It does not introduce an audio-description thumbnail file, resolution, or aspect ratio. Choose the normal image geometry for the video or Short, then prepare, upload, and test descriptive audio on its own path.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/16166822?hl=en" rel="noopener">Add audio descriptions</a>, <a href="https://support.google.com/youtube/answer/13339776?hl=en" rel="noopener">Watch videos in your preferred language</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-25.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Does audio description change YouTube thumbnail size?</h2>
+            <div class="ad-grid">
+              <div><strong>Thumbnail image</strong><span>The published video or Short keeps its own dimensions, ratio, format, bytes, crop, and upload route. Adding narration does not replace the image file.</span></div>
+              <div><strong>Descriptive audio</strong><span>Audio description is a narration track for accessibility. It has its own language, audio-only format, duration, publication state, and copyright considerations.</span></div>
+              <div><strong>Viewer playback</strong><span>A viewer may use the player Audio track control or preferred-language setting. Playback selection is not an image-size rule and does not choose a new canvas.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube defines audio description as a narration track that describes what is happening on screen during natural pauses in the audio. The purpose is to make video content more accessible, so the track carries spoken information about the picture; it is not a picture file and it is not a second thumbnail upload.</p>
+            <p data-original-evidence="yes">The official upload path is in YouTube Studio under Languages. After a creator selects the video and language, YouTube exposes Add next to Descriptive audio, then asks for a file and a final Publish action. The path is a language-and-audio record, not a thumbnail editor.</p>
+            <p data-original-evidence="yes">YouTube says a descriptive track requires an original or dubbed audio track already uploaded in the language of the descriptive audio. It also says the selected file must use a supported audio-only format and be roughly the same length as the video. Those checks belong to the audio asset and cannot be used as evidence about image dimensions.</p>
+            <p data-original-evidence="yes">The custom-thumbnail page supplies the image contract: use the current video or Short recommendation for the published object, including its ratio, format, minimums, and device-specific upload limits. The presence of narration does not turn a landscape video thumbnail into an accessibility-specific image type.</p>
+            <div class="ad-callout">Descriptive audio is not a thumbnail variant. Do not resize the thumbnail because a narration track was added, and do not send an image through an audio upload field.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE OBJECTS TO RECORD</div>
+            <h2 id="matrix-title">Separate the image, narration, and viewer surface</h2>
+            <p data-original-evidence="yes">The word “language” appears in both thumbnail localization and audio-description setup, which can make the features look like one asset bundle. A thumbnail is an image record; descriptive audio is a narration record; the viewer's player selection is a playback state. Keep their measurements and test results in separate rows.</p>
+            <div class="ad-table-wrap">
+              <table class="ad-table">
+                <thead><tr><th>Object</th><th>First-party evidence</th><th>Record</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Thumbnail image</strong></td><td>The custom-thumbnail page documents the current video and Short recommendations, formats, ratios, minimums, and device limits.</td><td>Width, height, ratio, format, bytes, crop, object type, and upload device.</td><td>That an audio-description track requires a new image canvas.</td></tr>
+                  <tr><td><strong>Descriptive audio file</strong></td><td>YouTube describes a narration track, requires an existing original or dubbed track in the same language, and asks for a supported audio-only file of roughly the video's length.</td><td>Language, narration script, audio-only format, duration, source, copyright state, upload, and publish status.</td><td>That the audio format or duration is a thumbnail limit.</td></tr>
+                  <tr><td><strong>Viewer playback surface</strong></td><td>Viewers can use preferred languages and choose Audio track in the player when additional language tracks are available.</td><td>Preferred language, player choice, device, app or browser, selected track, and fallback.</td><td>That the selected narration determines which thumbnail pixels must be used.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="ad-figure">
+              <img src="/assets/youtube-thumbnail-size-audio-descriptions.svg" alt="Diagram separating a YouTube thumbnail image, a descriptive audio narration track, and viewer audio-track playback." width="1200" height="700" />
+              <figcaption>Original local diagram. Audio description adds narration and a player route without creating an audio-specific thumbnail canvas.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">A useful audit has three independent outcomes: the image passed its local geometry check, the descriptive track passed its language-and-file check, and the viewer could select the intended track. A failure in one row should not be “fixed” by changing an unrelated row.</p>
+            <p data-original-evidence="yes">YouTube's audio-description page also explains that creators may replace an uploaded track by deleting the language's existing Descriptive Audio file and uploading another. That replacement operation changes the audio record. It does not say that the thumbnail should be re-exported, re-cropped, or re-uploaded.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="image-title" id="image-audit">
+            <div class="section-kicker">IMAGE AUDIT</div>
+            <h2 id="image-title">Choose the thumbnail size from the published object</h2>
+            <p data-original-evidence="yes">For a regular video with audio description, use the video thumbnail row: YouTube recommends 3840 × 2160, a minimum width of 640 pixels, JPG or PNG, and a 16:9 ratio. The accessibility narration does not select a different video thumbnail geometry.</p>
+            <p data-original-evidence="yes">For a Short with audio description, use the Short thumbnail row: YouTube recommends 2160 × 3840, a minimum height of 640 pixels, JPG or PNG, and a 9:16 ratio. The presence of spoken description does not turn a Short into a landscape image object.</p>
+            <p data-original-evidence="yes">Keep the image's file-size row separate from the audio file's supported-format and length guidance. A device limit for a custom thumbnail is not an audio-upload limit, and an audio-only file being roughly the same length as the video says nothing about the number of thumbnail bytes.</p>
+            <p data-original-evidence="yes">If you create a localized thumbnail for a long-form video, record that image as its own language asset. Do not assume that an audio-description language automatically selects a matching thumbnail, or that a viewer hearing a narration track is seeing a language-specific image.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to audit an image and audio-description path</h2>
+            <ol class="ad-steps">
+              <li>Identify the published object: long-form video or Short. Write down which thumbnail geometry applies before opening audio settings.</li>
+              <li>Measure the final local image: width, height, ratio, format, bytes, crop, and export result. Keep this record independent from narration.</li>
+              <li>Write and review the description track so it explains meaningful visual information during natural pauses without replacing the primary dialogue or important sound.</li>
+              <li>Confirm that the original or dubbed audio track in the descriptive-audio language is already uploaded, because YouTube requires that language track first.</li>
+              <li>In YouTube Studio on desktop, open Languages, select the video and language, choose Add beside Descriptive audio, select the supported audio-only file, and record the publish state.</li>
+              <li>Check the file contract: supported audio-only format, roughly the same length as the video, correct language, clean narration, and a copyright state that the channel can resolve.</li>
+              <li>Test with a consenting viewer account: preferred language, player Audio track choice, device, app or browser, selected track, and fallback result.</li>
+              <li>Check the thumbnail surface separately. If the image is wrong, audit the image object; if the narration is missing or wrong, audit the audio object.</li>
+            </ol>
+            <p data-original-evidence="yes">This workflow intentionally separates creator-side evidence from viewer-side evidence. A local image measurement proves width, height, ratio, format, and bytes. It cannot prove that a descriptive track was published, that a viewer's language preference selected it, or that the player exposes the intended route.</p>
+            <p data-original-evidence="yes">The official page limits audio-description availability to creators with Advanced features. Treat that as an eligibility gate before diagnosing a file or a thumbnail. An unavailable menu is not evidence that the image has the wrong size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It can prepare a video-thumbnail image, but it cannot write, inspect, synchronize, or publish a descriptive-audio file.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. It can help inspect a public thumbnail, but it cannot reveal Advanced features eligibility, the audio-description language record, narration quality, copyright state, or which audio track the player selected.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, thumbnail upload, descriptive-audio upload, language preference change, copyright check, or account-specific viewer test was used for this guide. The verified claims are limited to public first-party documentation, the fixed comparison pages, and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page exposes upload and drag-and-drop entry points, a 1280 × 720 preset, custom width and height controls, pan and scale controls, and JPG or PNG output. It helps prepare the image layer; it does not inspect descriptive audio or viewer language.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> presents thumbnail dimensions, aspect-ratio guidance, and a preview-oriented design workflow. It is a design benchmark, not authority for audio-description eligibility, audio-only files, Advanced features, or player selection.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/Blind/comments/1h55lek/im_an_audio_description_producer_and_have_made_a_few_youtube_videos_about_the_process" rel="noopener">Reddit discussion from an audio-description producer</a> points to the writing, narration, and quality-control work behind descriptive audio. It is useful community context for the production workflow, not authority for YouTube thumbnail dimensions, upload eligibility, copyright, or reach.</p>
+            <p data-original-evidence="yes">The comparison is therefore narrow: LightX covers local image preparation, Snappa covers design and preview, Reddit surfaces the human writing and narration process, and YouTube Help defines the image, audio, language, and eligibility boundaries. None of these comparison pages supplies an audio-description-specific thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and audio-description questions</h2>
+            <h3>What is the YouTube thumbnail size for audio-described videos?</h3>
+            <p>Use the normal rule for the published object: 3840 × 2160 and 16:9 for a video, or 2160 × 3840 and 9:16 for a Short. Audio description does not add an image canvas.</p>
+            <h3>Does an audio-description track need a different thumbnail?</h3>
+            <p>Not because of the narration file. Keep the thumbnail under the published object's image guidance and record descriptive audio as a separate language-and-file asset.</p>
+            <h3>Can I upload a JPG as the descriptive-audio file?</h3>
+            <p>No. YouTube's audio-description page calls for a supported audio-only file that is roughly the same length as the video. An image belongs in the thumbnail workflow.</p>
+            <h3>Do I need an original or dubbed track first?</h3>
+            <p>Yes. YouTube says the original or dubbed audio track in the language of the descriptive audio must already be uploaded before you add the descriptive track.</p>
+            <h3>Why is the narration missing for a viewer?</h3>
+            <p>Check Advanced features access, language and publication state, the viewer's preferred language, the player Audio track menu, and device or app state. Do not begin with a new thumbnail size.</p>
+            <h3>Can Feed Thumbnail upload or test descriptive audio?</h3>
+            <p>No. It can measure and prepare local image files, not operate Studio, upload narration, inspect eligibility, run a copyright check, or test viewer audio routing.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Name the image source and audio source separately</h2>
+            <p data-original-evidence="yes">The Add audio descriptions page supplies the narration definition, Advanced features boundary, Studio Languages route, requirement for an original or dubbed track in the same language, supported audio-only format, approximate-length guidance, and replacement path. The preferred-language page supplies the viewer language and Audio track control. The custom-thumbnail page supplies the current image recommendations, formats, ratios, minimums, and device limits. These pages answer different questions and remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, accessibility score, narration-quality score, or thumbnail-appearance estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/16166822?hl=en" rel="noopener">Add audio descriptions</a>, <a href="https://support.google.com/youtube/answer/13339776?hl=en" rel="noopener">Watch videos in your preferred language</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, reviewed 2026-12-25.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
