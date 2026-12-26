@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="YouTube thumbnail size for translated titles and descriptions: keep text metadata separate from the image canvas, upload route, language, and viewer display." />
+    <link rel="canonical" href="https://feedthumbnail.com/guides/youtube-thumbnail-size-translated-metadata/" />
+    <link rel="stylesheet" href="/styles.css?v=20260930-nav-wrap" />
+    <title>YouTube Thumbnail Size for Translated Titles and Descriptions: No New Canvas | Feed Thumbnail</title>
+    <style>
+      .tm-figure { margin: 22px 0; padding: 14px; border: 1px solid rgba(20,27,45,.1); border-radius: 20px; background: rgba(255,255,255,.72); }
+      .tm-figure img { display: block; width: 100%; height: auto; }
+      .tm-figure figcaption { margin: 9px 5px 0; color: #68758a; font-size: 11px; line-height: 1.55; }
+      .tm-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+      .tm-grid > div { min-width: 0; padding: 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.65); }
+      .tm-grid strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; }
+      .tm-grid span { display: block; color: #637085; font-size: 12px; line-height: 1.6; }
+      .tm-table-wrap { overflow-x: auto; margin-top: 18px; }
+      .tm-table { width: 100%; min-width: 780px; border-collapse: collapse; background: rgba(255,255,255,.72); }
+      .tm-table th, .tm-table td { padding: 12px 13px; border-bottom: 1px solid #dce2eb; text-align: left; vertical-align: top; line-height: 1.55; }
+      .tm-table th { color: var(--ink); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
+      .tm-table td { color: #56647a; font-size: 13px; }
+      .tm-table td strong { color: var(--ink); }
+      .tm-callout { margin: 18px 0; padding: 15px 16px; border-left: 4px solid #6d65ff; border-radius: 12px; background: #f0efff; color: #49466c; font-size: 14px; line-height: 1.7; }
+      .tm-steps { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; counter-reset: tm-step; }
+      .tm-steps li { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 12px; padding: 13px 0; border-top: 1px solid rgba(20,27,45,.1); color: #5d6b80; font-size: 14px; line-height: 1.65; counter-increment: tm-step; }
+      .tm-steps li::before { content: counter(tm-step, decimal-leading-zero); color: #6d65ff; font-size: 11px; font-weight: 950; letter-spacing: .08em; }
+      @media (max-width: 700px) { .tm-figure { padding: 9px; } .tm-grid { grid-template-columns: 1fr; } .tm-table th, .tm-table td { padding: 10px 9px; } }
+    </style>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar site-header">
+        <a class="brand" href="/" aria-label="Feed Thumbnail home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>FEED THUMBNAIL</span></a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a>
+        </nav>
+      </header>
+      <main class="guide-page">
+        <article>
+          <section class="guide-hero" aria-labelledby="article-title">
+            <div class="eyebrow">YOUTUBE THUMBNAIL SIZE · TRANSLATED METADATA CHECK</div>
+            <h1 id="article-title">YouTube thumbnail size for translated titles and descriptions: no new canvas</h1>
+            <p class="answer-lede"><strong>Translate the text record without changing the image contract.</strong> YouTube lets creators add translated video titles and descriptions through the Studio Subtitles area so the right language can be shown to the right users. That workflow publishes metadata; it does not create a translated thumbnail file, resolution, or aspect ratio. Measure and upload the thumbnail under the normal video or Short rules, then audit translation and display separately.</p>
+            <p class="source-line">Official sources: <a href="https://support.google.com/youtube/answer/6289575?hl=en" rel="noopener">Translate your own video titles &amp; descriptions</a>, <a href="https://support.google.com/youtube/answer/4792576?hl=en-GB" rel="noopener">YouTube tools to translate your content</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails</a>, reviewed 2026-12-26.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="short-title" id="short-answer">
+            <div class="section-kicker">THE SHORT ANSWER</div>
+            <h2 id="short-title">Does translated metadata change YouTube thumbnail size?</h2>
+            <div class="tm-grid">
+              <div><strong>Thumbnail image</strong><span>The published video or Short keeps its own dimensions, ratio, format, bytes, crop, and upload route. A translated title does not replace the image file.</span></div>
+              <div><strong>Title and description</strong><span>Translated metadata is text attached to the video language record. It has a language, text version, publication state, and viewer-display path.</span></div>
+              <div><strong>Viewer surface</strong><span>YouTube may show the translated title and description to the right users and in search. That text selection is not a new image canvas or a thumbnail-size rule.</span></div>
+            </div>
+            <p data-original-evidence="yes">YouTube's translation page says creators can add translated video titles and descriptions so fans can find videos in their own language. It presents translation as a text and discovery workflow, not as an image upload or a second thumbnail file.</p>
+            <p data-original-evidence="yes">The documented Studio path is Subtitles, select a video, choose or confirm the video's language, select Add language, open Title and description, enter the translation, and select Publish. The route has no Thumbnail field in the title-and-description step.</p>
+            <p data-original-evidence="yes">YouTube's broader translation-tools page says translated metadata may increase reach and discoverability, and that translated titles and descriptions can appear in YouTube search for viewers who speak those languages. A search or viewer language result is evidence about metadata routing; it is not evidence that a different image dimension is required.</p>
+            <p data-original-evidence="yes">The custom-thumbnail page documents a separate image route in Studio Content: select the video, use Upload file or Get suggestions under Thumbnail, and save. It also describes a distinct Shorts thumbnail path and its recommended aspect ratio. The text translation workflow does not replace either image route.</p>
+            <div class="tm-callout">Translated metadata is not a translated thumbnail canvas. Keep the image measurement, text translation, and viewer display test in separate records.</div>
+          </section>
+
+          <section class="guide-section" aria-labelledby="matrix-title" id="matrix">
+            <div class="section-kicker">THREE OBJECTS TO RECORD</div>
+            <h2 id="matrix-title">Separate the image, text, and display result</h2>
+            <p data-original-evidence="yes">A multilingual publishing checklist often mixes the thumbnail text, the translated title, and the language a viewer sees. They can be related editorially while remaining different technical records. A thumbnail is an image asset; a translation is a text version; the viewer display is the result of YouTube's language and discovery routing.</p>
+            <div class="tm-table-wrap">
+              <table class="tm-table">
+                <thead><tr><th>Object</th><th>First-party evidence</th><th>Record</th><th>Do not infer</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Thumbnail image</strong></td><td>The custom-thumbnail page documents video and Short image routes, ratios, formats, minimums, and device limits.</td><td>Width, height, ratio, format, bytes, crop, object type, and upload device.</td><td>That a translated title requires a new image size.</td></tr>
+                  <tr><td><strong>Translated metadata</strong></td><td>YouTube lets creators choose a language, add a translated title and description, and publish the text version from Studio Subtitles.</td><td>Source language, target language, title text, description text, translator, version, and publish state.</td><td>That published text proves the thumbnail was localized or resized.</td></tr>
+                  <tr><td><strong>Viewer or search surface</strong></td><td>YouTube says translated metadata can show to the right users and can appear in search results for viewers who speak the language.</td><td>Account or browser language conditions, search query, displayed title, displayed description, thumbnail, device, and timestamp.</td><td>That a missing translation is an image-file failure.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figure class="tm-figure">
+              <img src="/assets/youtube-thumbnail-size-translated-metadata.svg" alt="Diagram separating a YouTube thumbnail image, translated title and description text, and viewer display routing." width="1200" height="700" />
+              <figcaption>Original local diagram. A translated title or description changes the text record and display route without creating a new thumbnail canvas.</figcaption>
+            </figure>
+            <p data-original-evidence="yes">The word “language” belongs in both the image and metadata audit, but it does not make the records interchangeable. If a thumbnail contains Spanish text, that is an image-design choice. If Studio publishes a Spanish title and description, that is a metadata record. Neither outcome proves the other was published.</p>
+            <p data-original-evidence="yes">When a translated title appears but the thumbnail still contains the source language, that can be an intentional image choice or a separate thumbnail-localization state. When a translated title does not appear, do not start by changing pixels; first inspect the source language, target language, publication state, viewer conditions, and display surface.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="image-title" id="image-audit">
+            <div class="section-kicker">IMAGE AUDIT</div>
+            <h2 id="image-title">Choose the thumbnail size from the published object</h2>
+            <p data-original-evidence="yes">For a regular video with translated metadata, use the video thumbnail row: YouTube recommends 3840 × 2160, a minimum width of 640 pixels, JPG or PNG, and a 16:9 ratio. A translated title or description does not select a different video thumbnail geometry.</p>
+            <p data-original-evidence="yes">For a Short with translated metadata, use the Short thumbnail row and its recommended 9:16 aspect ratio. The text language does not turn a Short into a landscape image object or move the image into the title-and-description editor.</p>
+            <p data-original-evidence="yes">Keep the image's file-size row, format, crop, and device upload path independent from translation text length. A long translated description is not an image-byte limit, and a short title is not evidence that the image can be exported at a smaller width.</p>
+            <p data-original-evidence="yes">If text is baked into a thumbnail, review that graphic for every target audience as an editorial asset. If title and description translations are published in Studio, review those strings as metadata. You can choose to align them, but YouTube's title-and-description workflow does not automatically rewrite the pixels in your uploaded thumbnail.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="workflow-title" id="workflow">
+            <div class="section-kicker">A REPRODUCIBLE WORKFLOW</div>
+            <h2 id="workflow-title">How to audit a thumbnail and translated metadata path</h2>
+            <ol class="tm-steps">
+              <li>Identify the published object: long-form video or Short. Write down which thumbnail geometry applies before editing language metadata.</li>
+              <li>Measure the final local image: width, height, ratio, format, bytes, crop, and export result. Record any language-specific text as part of the image review.</li>
+              <li>Confirm the video's source language in Studio. YouTube says an unset video language may need to be selected and confirmed before adding a translation.</li>
+              <li>Open Subtitles, select the video, choose Add language, open Title and description, enter the translated strings, and select Publish.</li>
+              <li>Record the target language, exact title and description strings, reviewer, publication state, and any Content Manager or CSV path used by the authorized channel.</li>
+              <li>Test a known viewer or browser condition: search result, video page title, description, thumbnail, device, and timestamp. Keep the text observation separate from the image observation.</li>
+              <li>If the title or description is wrong, inspect language and metadata state. If the image is wrong, inspect the thumbnail file and upload route. Do not use one result as proof of the other.</li>
+            </ol>
+            <p data-original-evidence="yes">This workflow keeps a local image check distinct from a Studio metadata check. A green local result can prove the measured image facts, but it cannot prove that a translated title was published, that YouTube selected it for a particular viewer, or that search indexed the translation.</p>
+            <p data-original-evidence="yes">The official translation page says the title-and-description action ends with Publish. Treat that state as creator-side evidence, then perform a viewer-side check if the question is what language a user actually sees. A published translation row is not by itself a guarantee about every surface.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="tool-title" id="tool-boundary">
+            <div class="section-kicker">TOOL BOUNDARY</div>
+            <h2 id="tool-title">What Feed Thumbnail can and cannot verify</h2>
+            <p data-original-evidence="yes">The public resizer reads a local PNG, JPG, or WEBP image, places it on a browser-local 1280 × 720 canvas, offers crop, fit, padding, or stretch choices, and exports a JPG. It can prepare a thumbnail image, including one with language-specific design text, but it cannot enter Studio or publish translated metadata.</p>
+            <p data-original-evidence="yes">The public downloader resolves supported public video URL forms and reports dimensions for direct image files that load. It can help inspect a public thumbnail, but it cannot reveal the source or target metadata language, the exact translated title and description record, viewer language conditions, or search-index timing.</p>
+            <p data-original-evidence="yes">No YouTube Studio sign-in, thumbnail upload, title translation, description translation, Content Manager CSV upload, viewer-language change, search-index test, or account-specific surface test was used for this guide. The verified claims are limited to public first-party documentation, the fixed comparison pages, and publicly reachable local tools.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="benchmark-title" id="benchmarks">
+            <div class="section-kicker">FIXED BENCHMARK CHECK</div>
+            <h2 id="benchmark-title">What LightX, Snappa, and Reddit add to the question</h2>
+            <p data-original-evidence="yes">The opened <a href="https://www.lightxeditor.com/photo-editing/youtube-thumbnail-resizer/" rel="noopener">LightX Editor YouTube Thumbnail Resizer</a> page exposes upload and drag-and-drop entry points, a 1280 × 720 preset, custom width and height controls, pan and scale controls, and JPG or PNG output. It helps prepare image pixels; it does not inspect translated title or description records.</p>
+            <p data-original-evidence="yes">The opened <a href="https://snappa.com/blog/youtube-thumbnail-size/" rel="noopener">Snappa YouTube thumbnail-size article</a> presents thumbnail dimensions, aspect-ratio guidance, and a preview-oriented design workflow. It is a design benchmark, not authority for Studio translation state, search-language routing, or metadata publication.</p>
+            <p data-original-evidence="yes">The reviewed <a href="https://www.reddit.com/r/NewTubers/comments/1pusnyk/translated_video_titles_not_showing_up/" rel="noopener">Reddit discussion about translated titles not showing up</a> describes a creator who published a translated title and then tested language settings, while some videos still displayed the English title. It is a community troubleshooting symptom, not authority for thumbnail dimensions, publication guarantees, or indexing behavior.</p>
+            <p data-original-evidence="yes">The comparison is narrow: LightX covers local image preparation, Snappa covers design and preview, Reddit surfaces a metadata-display symptom, and YouTube Help defines the title-and-description workflow and thumbnail upload boundary. None of the comparison pages supplies a translated-metadata-specific thumbnail size.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="faq-title" id="faq">
+            <div class="section-kicker">FAQ</div>
+            <h2 id="faq-title">YouTube thumbnail size and translated metadata questions</h2>
+            <h3>What is the YouTube thumbnail size when a title is translated?</h3>
+            <p>Use the normal rule for the published object: the video thumbnail row for a regular video or the 9:16 Short row for a Short. A translated title does not add an image canvas.</p>
+            <h3>Does translating a description resize the thumbnail?</h3>
+            <p>No. A description translation is text metadata. Keep image width, height, ratio, format, bytes, crop, and upload route in the thumbnail audit.</p>
+            <h3>Where do I add a translated title and description?</h3>
+            <p>YouTube's documented path is Studio, Subtitles, select a video, Add language, Title and description, Add, enter the translated strings, and Publish.</p>
+            <h3>Why is the translated title published but not showing?</h3>
+            <p>Check the source language, target language, publication state, viewer or browser language conditions, search or video surface, and timing. A community report is a symptom, not proof of the cause.</p>
+            <h3>Does a translated title automatically translate text inside my thumbnail?</h3>
+            <p>Do not infer that from the title-and-description workflow. Text baked into the image is a separate design asset; review and export it through the thumbnail path.</p>
+            <h3>Can Feed Thumbnail publish translated metadata?</h3>
+            <p>No. It can measure and prepare local image files, not sign in to Studio, add languages, publish title or description translations, upload a Content Manager file, or test a viewer's search result.</p>
+          </section>
+
+          <section class="guide-section" aria-labelledby="sources-title" id="sources">
+            <div class="section-kicker">SOURCES AND SCOPE</div>
+            <h2 id="sources-title">Name the image source and metadata source separately</h2>
+            <p data-original-evidence="yes">The translated-titles page supplies the Studio Subtitles route, source-language confirmation, Add language step, Title and description editor, and Publish action. The translation-tools page supplies the right-language and search-discoverability context. The custom-thumbnail page supplies the current image recommendations, formats, ratios, minimums, and device limits. These pages answer different questions and remain separately cited.</p>
+            <p data-original-evidence="yes">LightX, Snappa, Reddit, and Feed Thumbnail pages were used as comparison or implementation evidence only. No search volume, ranking, click-through rate, traffic, conversion, revenue, reach, translation accuracy score, indexing estimate, or thumbnail-appearance estimate was made. No account-specific YouTube action was performed.</p>
+            <p class="source-line">Primary references: <a href="https://support.google.com/youtube/answer/6289575?hl=en" rel="noopener">Translate your own video titles &amp; descriptions</a>, <a href="https://support.google.com/youtube/answer/4792576?hl=en-GB" rel="noopener">YouTube tools to translate your content</a>, and <a href="https://support.google.com/youtube/answer/72431?hl=en" rel="noopener">Add custom thumbnails on YouTube</a>, reviewed 2026-12-26.</p>
+          </section>
+        </article>
+        <p class="source-line"><a href="/guides/">All Feed Thumbnail guides</a>.</p>
+      </main>
+      <footer class="footer-note"><span>Feed Thumbnail</span><nav class="footer-nav" aria-label="Footer navigation"><a href="/">Tool</a><a href="/youtube-thumbnail-size">Thumbnail size</a><a href="/youtube-banner-size">Banner size</a><a href="/youtube-thumbnail-downloader">Downloader</a><a href="/youtube-thumbnail-maker">Thumbnail maker</a><a href="/youtube-banner-maker">Banner maker</a><a href="/youtube-profile-picture-size">Profile picture size</a><a href="/youtube-profile-picture-maker">Profile picture maker</a><a href="/youtube-thumbnail-resizer">Thumbnail resizer</a><a href="/youtube-end-screen-template">End screen template</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact">Contact</a></nav><a href="/guides/">Guides</a></footer>
+    </div>
+  </body>
+</html>
